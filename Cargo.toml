@@ -1,9 +1,9 @@
 [package]
 name = "sokol-ocr"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.95"
-description = "Local OCR for Mac screens with line, word and language metadata"
+description = "Local OCR for Windows and Mac screens with line, word and language metadata"
 repository = "https://github.com/EmpyEmpt/sokol-ocr"
 readme = "README.md"
 license = "MIT"
@@ -26,7 +26,7 @@ required-features = ["training-data"]
 
 [features]
 default = ["cli"]
-cli = ["dep:clap", "dep:libdeflate-sys", "dep:image", "dep:png", "dep:serde_json", "dep:zune-jpeg"]
+cli = ["dep:sokol-gdi", "dep:clap", "dep:libdeflate-sys", "dep:image", "dep:png", "dep:serde_json", "dep:zune-jpeg"]
 training-data = ["cli"]
 sme-router = []
 
@@ -42,6 +42,9 @@ serde_json = { version = "1", optional = true }
 [target.'cfg(target_os = "macos")'.dependencies]
 sha2 = "0.10"
 zune-jpeg = { version = "0.5.19", optional = true }
+
+[target.'cfg(windows)'.dependencies]
+sokol-gdi = { path = "windows/gdi", optional = true }
 
 [target.'cfg(not(target_os = "macos"))'.dependencies]
 matrixmultiply = "0.3"

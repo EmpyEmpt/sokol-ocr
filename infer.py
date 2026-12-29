@@ -5,6 +5,7 @@ import argparse
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 
 
@@ -51,6 +52,10 @@ def main():
         command.extend(["--region", args.region])
     command.extend(["--angles", "--", args.image])
     try:
+        if os.name == "nt":
+            # The Windows execv implementation joins arguments without quoting
+            # spaces. Let subprocess construct the command line and wait for OCR.
+            sys.exit(subprocess.run(command).returncode)
         os.execv(command[0], command)
     except OSError as exc:
         parser.exit(1, f"Could not start Sokol: {exc}\n")

@@ -630,14 +630,16 @@ fn candidates(
         if rows.len() + 2 > MAX_STRIPS || arcs >= 8 {
             break;
         }
-        let Some((axis, mut patches)) = curve::curved(frame, g, &mut budget) else {
+        let Some((axis, patches)) = curve::curved(frame, g, &mut budget) else {
             continue;
         };
         #[cfg(target_os = "macos")]
-        {
+        let patches = {
+            let mut patches = patches;
             patches[0].strip.heading = Heading::Paired(rows.len() + 1);
             patches[1].strip.heading = Heading::Paired(rows.len());
-        }
+            patches
+        };
         for mut patch in patches {
             let y = patch.strip.pixels.content.y;
             patch.strip.pixels.content.y = candidates.len() as u32;

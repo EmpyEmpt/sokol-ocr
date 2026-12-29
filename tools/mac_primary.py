@@ -87,6 +87,8 @@ def stage(dest, directory, expected):
     for name in (
         "Cargo.toml",
         "Cargo.lock",
+        "windows/gdi/Cargo.toml",
+        "windows/gdi/src/lib.rs",
         "LICENSE",
         "THIRD_PARTY.md",
         "build.rs",

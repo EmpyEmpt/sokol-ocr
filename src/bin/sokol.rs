@@ -25,7 +25,22 @@ type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
     long_version = concat!(env!("CARGO_PKG_VERSION"), " (embedded model step ", env!("SOKOL_MODEL_STEP"), ")"),
     about = "Read multilingual text in local screenshots"
 )]
-#[command(after_help = r#"Examples:
+#[cfg_attr(
+    windows,
+    command(after_help = r#"Windows examples (embedded CPU reader):
+  sokol.exe window.png --json
+  sokol.exe window.png --region 24,60,320,36 --line --literal
+  sokol.exe window.png --angles --overlay boxes.png
+  sokol.exe first.png second.png --incremental --json
+  sokol.exe --stream --incremental
+
+In stream mode send one UTF-8 JSON object per line, for example {"id":1,"path":"window.png","reset":true}.
+Use reset when switching sources. Each request yields one JSON reply. EOF closes the engine.
+Coordinates are in original image pixels, measured from the top left."#)
+)]
+#[cfg_attr(
+    not(windows),
+    command(after_help = r#"Examples:
   sokol window.png --json
   sokol window.png --compact --json
   sokol scan.png --page --json
@@ -53,7 +68,8 @@ Stream protocol:
 Bundled SokolPacks are used automatically on macOS with auto or Core ML. Use --embedded to opt out.
 Coordinates are pixels in the original image, with an upper-left origin and exclusive right/bottom edges.
 Timing includes initialization on the first successful frame and excludes stream idle time, overlays and output.
-The runs_ms array times each OCR call after image decoding. The profile describes the last independent run."#)]
+The runs_ms array times each OCR call after image decoding. The profile describes the last independent run."#)
+)]
 struct Args {
     /// PNG, JPEG, WebP or TIFF files in order, or - for one image on stdin
     #[arg(value_name = "IMAGE", required_unless_present_any = ["stream", "calibrate"])]
@@ -75,18 +91,21 @@ struct Args {
     large_progressive: bool,
 
     /// Read a scan or dense page with the packaged wide reader and line detector (Mac V4)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, conflicts_with_all = ["line", "detect", "incremental", "compact", "embedded",
         "language", "scene_en", "model", "world_packs", "detector", "dense_lines",
         "join_fragments", "fast_rows", "calibrate"])]
     page: bool,
 
     /// Experimentally read short text crops, using the page profile on larger inputs (Mac V4)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, conflicts_with_all = ["page", "line", "detect", "incremental", "compact", "embedded",
         "language", "scene_en", "model", "world_packs", "detector", "dense_lines", "notation",
         "join_fragments", "fast_rows", "calibrate"])]
     crop: bool,
 
     /// Use the packaged four-width reader for repeated screen or line requests (Mac V4)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, conflicts_with_all = ["detect", "compact", "embedded", "language", "scene_en",
         "model", "world_packs", "detector", "document", "document_read", "dense_lines", "calibrate"])]
     fast_rows: bool,
@@ -96,6 +115,7 @@ struct Args {
     stream: bool,
 
     /// Prepare packed readers up front, increasing startup time and memory (Mac, --device coreml)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, requires = "stream", conflicts_with_all = ["compact", "detect", "language", "scene_en"])]
     warm: bool,
 
@@ -129,10 +149,12 @@ struct Args {
     detect: bool,
 
     /// Compute backend (auto, cpu, metal, coreml, coreml-cpu, coreml-gpu, coreml-neural)
+    #[cfg_attr(windows, arg(help = "Compute backend (auto or cpu)"))]
     #[arg(long, default_value_t = Compute::Auto)]
     device: Compute,
 
     /// Load custom .bin, .mlpackage or .mlmodelc weights
+    #[cfg_attr(windows, arg(help = "Load custom .bin weights"))]
     #[arg(long, value_name = "PATH")]
     model: Option<PathBuf>,
 
@@ -141,15 +163,18 @@ struct Args {
     embedded: bool,
 
     /// Route scripts to the embedded model and optional local Core ML readers (Mac)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, value_name = "DIR", conflicts_with_all = ["detect","calibrate"])]
     world_packs: Option<PathBuf>,
 
     /// Force one pack (zh, ja, ko, ar, hi, bn, th, he, latin, latin-mobile).
     /// With sokol-cjk.mlpackage and sokol-cjk.json, zh/ja/ko use the joint reader.
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, conflicts_with_all = ["model", "compact", "calibrate", "scene_en", "detect"])]
     language: Option<String>,
 
     /// Use PARSeq Tiny for one tightly cropped English scene word (Mac)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, value_name = "DIR", conflicts_with_all = ["model","world_packs","incremental","detect","calibrate"])]
     scene_en: Option<PathBuf>,
 
@@ -170,18 +195,22 @@ struct Args {
     document_read: bool,
 
     /// Locate text in scenes using a local PP-OCRv6 detector package (Mac)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, value_name = "DIR", conflicts_with_all = ["line", "incremental", "scene_en", "calibrate"])]
     detector: Option<PathBuf>,
 
     /// Locate horizontal document lines using a local line-core-v1 Core ML model (Mac)
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, value_name = "MODEL", conflicts_with_all = ["line", "incremental", "scene_en", "calibrate", "detector", "compact"])]
     dense_lines: Option<PathBuf>,
 
     /// Also consider nonoverlapping geometric proposals on a document page
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, requires = "dense_lines")]
     dense_mix: bool,
 
     /// Measure local backends and save the fastest correct configuration
+    #[cfg_attr(windows, arg(hide = true))]
     #[arg(long, conflicts_with_all = ["images", "stream", "incremental", "region", "line",
         "literal", "detect", "device", "model", "overlay", "repeat", "profile"])]
     calibrate: bool,
@@ -529,6 +558,15 @@ impl Session {
             )
         };
         let full = image.frame()?;
+        // Keep the original pixels for overlays and storage reuse. The fast
+        // PNG decoder can leave one filter byte between consecutive rows.
+        #[cfg(windows)]
+        let repaired = sokol_gdi::repair(full.pixels, full.width, full.stride);
+        #[cfg(windows)]
+        let full = match repaired.as_deref() {
+            Some(data) => Frame::new(data, full.width, full.height, full.stride)?,
+            None => full,
+        };
         let (width, height) = (full.width, full.height);
         let region = req
             .region

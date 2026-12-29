@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
-  <strong>Read 24 languages in one screenshot. Get text, word boxes and language tags offline.</strong>
+  <strong>Read 16 languages on Windows and 24 on Mac. Get text, word boxes and language tags offline.</strong>
 </p>
 
 <p align="center">
+  <a href="https://github.com/EmpyEmpt/sokol-ocr/releases/latest/download/Sokol-OCR-Windows-x64.zip"><strong>Download for Windows x64</strong></a> ·
   <a href="https://github.com/EmpyEmpt/sokol-ocr/releases/latest/download/Sokol-OCR-macOS-world.zip"><strong>Download for Mac</strong></a> ·
   <a href="https://github.com/EmpyEmpt/sokol-ocr/releases/latest/download/Sokol-Swift-macOS.zip">Swift package</a> ·
   <a href="MODEL_CARD.md">Model card</a> ·
@@ -15,7 +16,9 @@
   <a href="LICENSE">MIT</a>
 </p>
 
-Sokol is a Rust OCR engine for software that needs to find text on a Mac screen. Locate a menu item, extract text from a table or follow a changing window. The [weights](models/) ship with the code.
+Sokol is a Rust OCR engine for finding text on screen. Locate a menu item, extract text from a table or follow a changing window. The [weights](models/) ship with the code.
+
+[Windows builds](docs/windows.md) include a 16-language CPU reader. The 24-language package and the measurements below are for macOS.
 
 ## Why use Sokol on a Mac?
 

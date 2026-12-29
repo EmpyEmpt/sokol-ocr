@@ -210,7 +210,7 @@ dependencies = [
 
 [[package]]
 name = "sokol-ocr"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cc",
  "crc32fast",
