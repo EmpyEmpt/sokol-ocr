@@ -1,0 +1,114 @@
+{
+  "NotoSerifCJKtc-Regular.otf": {
+    "family": "Noto Serif CJK TC",
+    "style": "Regular",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Regular.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSerifCJKtc-Bold.otf": {
+    "family": "Noto Serif CJK TC",
+    "style": "Bold",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Bold.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSansCJKtc-Medium.otf": {
+    "family": "Noto Sans CJK TC Medium",
+    "style": "Regular",
+    "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Medium.otf",
+    "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Sans-OFL.txt"
+  },
+  "NotoSerifCJKsc-Regular.otf": {
+    "family": "Noto Serif CJK SC",
+    "style": "Regular",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSerifCJKsc-Black.otf": {
+    "family": "Noto Serif CJK SC Black",
+    "style": "Regular",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Black.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSansCJKsc-Bold.otf": {
+    "family": "Noto Sans CJK SC",
+    "style": "Bold",
+    "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Bold.otf",
+    "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Sans-OFL.txt"
+  },
+  "NotoSerifCJKjp-Bold.otf": {
+    "family": "Noto Serif CJK JP",
+    "style": "Bold",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/Japanese/NotoSerifCJKjp-Bold.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSansCJKjp-Regular.otf": {
+    "family": "Noto Sans CJK JP",
+    "style": "Regular",
+    "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+    "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Sans-OFL.txt"
+  },
+  "NotoSerifCJKkr-Regular.otf": {
+    "family": "Noto Serif CJK KR",
+    "style": "Regular",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/Korean/NotoSerifCJKkr-Regular.otf",
+    "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Serif-OFL.txt"
+  },
+  "NotoSansCJKkr-Bold.otf": {
+    "family": "Noto Sans CJK KR",
+    "style": "Bold",
+    "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+    "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Korean/NotoSansCJKkr-Bold.otf",
+    "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+    "license": "Noto-Sans-OFL.txt"
+  },
+  "MaShanZheng-Regular.ttf": {
+    "family": "Ma Shan Zheng",
+    "style": "Regular",
+    "version": "Version 2.003",
+    "source": "https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+    "copyright": "Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng)",
+    "license": "mashanzheng-OFL.txt"
+  },
+  "KleeOne-SemiBold.ttf": {
+    "family": "Klee One SemiBold",
+    "style": "Regular",
+    "version": "Version 1.100",
+    "source": "https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/kleeone/KleeOne-SemiBold.ttf",
+    "copyright": "Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)",
+    "license": "kleeone-OFL.txt"
+  },
+  "EastSeaDokdo-Regular.ttf": {
+    "family": "East Sea Dokdo",
+    "style": "Regular",
+    "version": "Version 1.00",
+    "source": "https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/eastseadokdo/EastSeaDokdo-Regular.ttf",
+    "copyright": "Copyright (c) YoonDesign Inc. All Rights Reserved.",
+    "license": "eastseadokdo-OFL.txt"
+  },
+  "ZCOOLXiaoWei-Regular.ttf": {
+    "family": "ZCOOL XiaoWei",
+    "style": "Regular",
+    "version": "Version 1.000",
+    "source": "https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf",
+    "copyright": "Copyright 2018 The ZCOOL XiaoWei Project Authors (https://www.github.com/googlefonts/xiaowei)",
+    "license": "zcoolxiaowei-OFL.txt"
+  }
+}

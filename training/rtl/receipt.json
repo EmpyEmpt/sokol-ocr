@@ -1,0 +1,216 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "build": "26B131",
+  "python": "3.14.10",
+  "source_sha256": {
+    "alphabet.json": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee",
+    "gen.py": "e88e3b909daace6bfee8d0cbb394f8003e83f5c3f0f94a5b52425838e213be00",
+    "render.m": "b77619287929c000880ccae39f0dcbb5dfd8bf501780ec5248d1bbea3dac98e0",
+    "NOTICE": "806881b627df3ddc4fcbdf290322cefc6e9a478bac2b1ade4607a7dd5b4f159e"
+  },
+  "licenses_sha256": {
+    "APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "CHROMIUM_LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "NOTICE": "806881b627df3ddc4fcbdf290322cefc6e9a478bac2b1ade4607a7dd5b4f159e",
+    "UNICODE_LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6"
+  },
+  "upstream_sha256": {
+    "https://downloads.tatoeba.org/exports/sentences_CC0.csv": "5ac7f364195ccee894e76185fc9505b7ed9c1a1b554e69b1a0760668a5f57106",
+    "https://www.apache.org/licenses/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6",
+    "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-iw/strings.xml": "7c256b733bb0ebe0b07945c18316deae3c2456dbece8164143008d7702c2e9fa",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/packages/SystemUI/res/values-iw/strings.xml": "0c3eae4ed2e7648d84718c04fbf106eaa7ebf778d49f97a18340f9a6b67377ab",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-iw/strings.xml": "1eba9e53bf520d78ff7ea7083993c0c3a7eabc5477127dbfdfec392b405fd341",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_iw.xtb": "d940d2b9567495cf897e2790ff496a5bbfc9d0565b7e73e2d821689757ce7db7",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/components/strings/components_strings_iw.xtb": "7ba10d01c1ff625aefc9a2be9c0883e0fb2e4b6a4e8f46596e0030c061b72ef2",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/ui/strings/translations/ui_strings_iw.xtb": "87c1f385233fff5dfd882951441591ace7fee6ac0e168b3f65a76ad15fcd52e7",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/he.xml": "3e8ef7534416cd48ba48c176391f8da21fdcb3bef379b3442e38d1b1d057f4ad",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/main/he.xml": "c2a62b5218f4ad5932e0f114553e4b6dcf44131628f0d1af9c16c3093c867355",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-ar/strings.xml": "bc53b12540f924073c3e476517e5d53734ea7b234c06595e0b962d22a4285123",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/packages/SystemUI/res/values-ar/strings.xml": "21955eff605fa718b3d1630a728af7e3146f33d1cfcf180685397b2d60fcb100",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-ar/strings.xml": "389ef54400a23c87a460270fcb90461948a674bd7a6755957edd8efaae5ea5ee",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ar.xtb": "4b36b63eaaaf80c39a7ad145e3072f0e0f93d7f9541549258524baed02c615d8",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/components/strings/components_strings_ar.xtb": "c74c90565b8e64967393b076de9c0bcd63b5d80402c510aaa965a642cc7fb884",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/ui/strings/translations/ui_strings_ar.xtb": "e058062c50ba4af6bd286a6452304609d792482f5cdad1943095fabe5cdba2ee",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/ar.xml": "7bb44beb9ba0a0bfbbf7f9ae00cd28d0021c946291bbc44570b03e525c3cabbf",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/main/ar.xml": "7feb55539d3d1b316be2a339e733fc29c29ba7d20a2f23b1f9a65259bc424662",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-fa/strings.xml": "7aca61ae88780e8429eebc708188089802a04491505eef6791051eb1aaefdfbf",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/packages/SystemUI/res/values-fa/strings.xml": "bc221798947d738b7c1b87e412eaa8b6cfe6bb00780e0cc16aa24d9dc0f533a3",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-fa/strings.xml": "9238f3d831b6e48b9bd078566b88b81dc5e7906f78ed888cb26ad9fafe9d1f1b",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_fa.xtb": "eebc507bc804b8f884b783072f6ac9430ffe86c00674caefa8b9d73b1c56b78b",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/components/strings/components_strings_fa.xtb": "652c0c53415e5c5bab48b327290e68d2a217be71f73a51b3c47ed0eee8b6b980",
+    "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/ui/strings/translations/ui_strings_fa.xtb": "949293a4c0a746355140bc2a9dd440a8f67840c5d9e3103b3d6808efa10da64e",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/fa.xml": "272dbf881d682c46c24601fb8950c93f3fda7f1859f6aea7e93aca067d3f7af9",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/main/fa.xml": "1c9ae87431027d9243b1487e4a0022be1194ddebff88e1d74c1819de98787914",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-ur/strings.xml": "05bb9a0c4bfd69267a559a69ddc471cab3788c572b5584efce9069d62cfccb53",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/packages/SystemUI/res/values-ur/strings.xml": "a6dce3266e9aebcd05f71bad6979c537b924fa1c0ddf27adf56f000275a6030b",
+    "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-ur/strings.xml": "8497e005555ece675b02ac427105db6a685201f28281fcee937ca1d41463d831",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/ur.xml": "99331330383fbd1882c009bc01a5f3d1513efff8ab5a12ce66e26653a912fff7",
+    "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/main/ur.xml": "c20380ed53b6a07ff30e259adbe7c0591dc09b51173de772119f113e62efddf8"
+  },
+  "metadata_sha256": {
+    "inputs.json": "893208d654cde75310018f1674a08b5e3391f4ff0af2cb78c4b3a7dfa00bc49e",
+    "labels.json": "27da635ac3b1aede5f0be3b4c336f78c9159b4fc835c5a242df858be0b7b912d"
+  },
+  "unique_visual_labels": 600000,
+  "observed_classes": 248,
+  "unseen_classes": "$^`{}~”‘№₽€£©®÷≠←↑↓↩⌃﷼¥¢§‰✓éֳֺֿ׀׃ׅׄ׆ׇׯװױײ؆؇؈؉؊؋؍؎؏ؘؙؚؐؒؓؔؕؖؗ؝؞ؠػؼؽؾؿٕٖٜٟٓٗ٘ٙٚٛٝٞ٬٭ٮٯٱٲٳٴٵٶٷٸٺٻټٽٿڀځڂڃڄڅڇډڊڋڌڍڎڏڐڒړڔڕږڗڙښڛڜڝڞڟڠڡڢڣڤڥڦڧڨڪګڬڭڮڰڱڲڳڴڵڶڷڸڹڻڼڽڿۄۅۆۇۈۉۊۋۍێۏېۑۓەۖۗۘۙۚۛۜ۞ۣ۟۠ۡۢۤۥۦۧۨ۩۪ۭ۫۬ۮۯۺۻۼ۽۾ۿ",
+  "codepoints": 14294385,
+  "source_pools": {
+    "he": {
+      "annotations": 10437,
+      "base": 1892,
+      "browser": 5967,
+      "components": 3687,
+      "main": 2834,
+      "settings": 4514,
+      "system": 1065,
+      "ui": 135,
+      "cc0": 27,
+      "complete": 19317,
+      "marked": 3786,
+      "excerpts": 157080,
+      "tokens": 92115,
+      "unique_tokens": 15024
+    },
+    "ar": {
+      "annotations": 15030,
+      "base": 1898,
+      "browser": 5995,
+      "components": 3818,
+      "main": 3307,
+      "settings": 4551,
+      "system": 1065,
+      "ui": 136,
+      "cc0": 2,
+      "complete": 21134,
+      "marked": 6765,
+      "excerpts": 185730,
+      "tokens": 103967,
+      "unique_tokens": 16022
+    },
+    "fa": {
+      "annotations": 11640,
+      "base": 1894,
+      "browser": 5991,
+      "components": 3818,
+      "main": 2284,
+      "settings": 4546,
+      "system": 1065,
+      "ui": 135,
+      "cc0": 0,
+      "complete": 19123,
+      "marked": 4414,
+      "excerpts": 216054,
+      "tokens": 118228,
+      "unique_tokens": 8650
+    },
+    "ur": {
+      "annotations": 13136,
+      "base": 1897,
+      "main": 2171,
+      "settings": 4508,
+      "system": 1062,
+      "cc0": 0,
+      "complete": 12922,
+      "marked": 6322,
+      "excerpts": 103223,
+      "tokens": 64783,
+      "unique_tokens": 7868
+    }
+  },
+  "render_seed": "0x91ce7125acd46000 + shard",
+  "generator_seed": 791241013,
+  "bidi": {
+    "paragraph_level": 1,
+    "write_flags": 11
+  },
+  "rows_per_shard": 5000,
+  "reserved_per_shard": 48,
+  "labels_by_locale": {
+    "he": {
+      "reserved": 2520,
+      "latin": 77289,
+      "numerals": 90233,
+      "combining": 1357,
+      "logical_differs": 263975,
+      "train": 261480
+    },
+    "ar": {
+      "reserved": 2520,
+      "latin": 70450,
+      "numerals": 89781,
+      "combining": 54083,
+      "logical_differs": 263985,
+      "train": 261480
+    },
+    "fa": {
+      "reserved": 480,
+      "latin": 12373,
+      "numerals": 16220,
+      "combining": 1399,
+      "logical_differs": 47997,
+      "train": 47520
+    },
+    "ur": {
+      "reserved": 240,
+      "latin": 6093,
+      "numerals": 7947,
+      "combining": 582,
+      "logical_differs": 24000,
+      "train": 23760
+    }
+  },
+  "kinds_by_locale": {
+    "he": {
+      "latin": 21047,
+      "marks": 13359,
+      "standalone": 87838,
+      "menu": 38341,
+      "metric": 45002,
+      "filename": 16221,
+      "detail": 24018,
+      "synonyms": 7701,
+      "code": 10473
+    },
+    "ar": {
+      "standalone": 88004,
+      "metric": 44639,
+      "synonyms": 7925,
+      "latin": 21348,
+      "menu": 38035,
+      "marks": 13347,
+      "filename": 16186,
+      "code": 10474,
+      "detail": 24042
+    },
+    "fa": {
+      "standalone": 15918,
+      "metric": 8164,
+      "code": 1991,
+      "latin": 3865,
+      "marks": 2433,
+      "menu": 7003,
+      "detail": 4358,
+      "filename": 2824,
+      "synonyms": 1444
+    },
+    "ur": {
+      "detail": 2143,
+      "menu": 3567,
+      "code": 979,
+      "standalone": 7901,
+      "filename": 1448,
+      "marks": 1263,
+      "latin": 1953,
+      "metric": 4012,
+      "synonyms": 734
+    }
+  },
+  "shards": 120,
+  "rendered_bytes": 4950965691,
+  "shards_inventory_sha256": "197f24fd22d77c0b4b69522a685a03b6580864542361b622803d23df9e242ce9"
+}

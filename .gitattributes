@@ -1,0 +1,16 @@
+# Keep exported networks, model metadata and upstream notices byte-exact.
+*.mlmodel binary
+*.pt binary
+*.bin binary
+*.f32 binary
+*.u8 binary
+models/** -text
+training/** -text
+tools/interactive/** -text
+tools/scene/** -text
+examples/**/*.tsv -text
+*.sh text eol=lf
+# Upstream model cards and licenses carry original whitespace and checksums.
+models/v4/**/licenses/** -whitespace
+models/v4/**/Notices/** -whitespace
+benchmarks/scale/*.csv text eol=lf

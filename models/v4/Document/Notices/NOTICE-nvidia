@@ -1,0 +1,9 @@
+NVIDIA OCR Synthetic Multilingual v1
+Copyright NVIDIA and contributors. Dataset under Creative Commons Attribution 4.0 International.
+https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v1/tree/69696a1cc543ef3a0f8e9892a89c17293e915263
+https://creativecommons.org/licenses/by/4.0/
+The included SOURCE.md is the original dataset card at the pinned revision.
+Sokol research derivatives used selected pages or lines with filtering, cropping,
+normalization, geometric and photometric augmentation, and converted annotation formats.
+NVIDIA does not endorse Sokol. The license of a training source does not describe
+the licenses of other inputs. Source images and transcripts are not redistributed.

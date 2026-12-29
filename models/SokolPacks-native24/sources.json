@@ -1,0 +1,45 @@
+{
+  "indic": {
+    "name": "sokol-indic",
+    "step": 305800,
+    "checkpoint_sha256": "befd917ecd4a5d292cc97730f833aa1df3bd876b2399fa1d285e7dde89f5a688",
+    "training_data": "training/indic/README.md",
+    "training_data_receipt_sha256": "dd29acc01e541a8b14652ffe68d45e25600f21e8624e80489884b37737839f2a",
+    "files": {
+      "sokol-indic.json": "0d717bbeee7d7634d4cefeeddc7059a6cb2fd9d76bf2a60f7fa63e7a75e0fb98",
+      "sokol-indic.mlpackage/Manifest.json": "2cc47c890a7376735a82a478bac4b594a004064be70b49b5313a95282c9349f7",
+      "sokol-indic.mlpackage/Data/com.apple.CoreML/model.mlmodel": "77110fbc1be11431b5d79040cca21d6ee53b5541d1e955ddc52b92b42a4acbe8",
+      "sokol-indic.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "23657c39ccc002db4d171e9d2b441b27cbb62a9a6b3aebc29dce8d41b6a2fecf"
+    },
+    "packed_batch": 1
+  },
+  "rtl": {
+    "name": "sokol-rtl",
+    "step": 291700,
+    "checkpoint_sha256": "20405fd02fbbf529671605ff1a73882c72994183dff6fc5de1b05b1b8304e8fd",
+    "training_data": "training/rtl/README.md",
+    "training_data_receipt_sha256": "bb65ecaef55bd913ca95aa223077b15ed64c3859fdce72f6018a8193bc2a8486",
+    "files": {
+      "sokol-rtl.json": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee",
+      "sokol-rtl.mlpackage/Manifest.json": "7b698a574547563ea533e02765bdbf6fe3d85598c55303c8fbc893d94de6a907",
+      "sokol-rtl.mlpackage/Data/com.apple.CoreML/model.mlmodel": "2ad59996529da4c30e8d604d30b97832981f9c13b2d0c785429ef85d834bcff6",
+      "sokol-rtl.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "e3095c84ef5296a66d8eadfb9ec75ff6de9a04b7aae959704cfbb7024e586df4"
+    },
+    "extra_training_data_receipt_sha256": "31c1f3484f8e50f22b80f40bc8a0028cbd40f9238d7b5a6e0002d308a5a3d809",
+    "packed_batch": 1
+  },
+  "cjk": {
+    "name": "sokol-cjk",
+    "step": 326200,
+    "checkpoint_sha256": "e8781c4d6b6dc40910478522b74b56f615a4ad963b28141b841f2db31a1f42f3",
+    "training_data": "training/cjk/README.md",
+    "training_data_receipt_sha256": "99069107a8af384d79883ef6885815b9f9635febb1c1f55ba07712c5258ee6aa",
+    "files": {
+      "sokol-cjk.json": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+      "sokol-cjk.mlpackage/Manifest.json": "96e3f80d68c803e0bbfd65aeaad8960264a43a15148a057ff1d530058562f6ae",
+      "sokol-cjk.mlpackage/Data/com.apple.CoreML/model.mlmodel": "dd508adc6fac5044e215ef9a8fdf7d74abed3e60f6c26319720d4abce1bcc766",
+      "sokol-cjk.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "afda8c6bb225d52fa05272542a5127f51fa38379d7e5fc2c73ee00ac7ea484c0"
+    },
+    "packed_batch": 1
+  }
+}

@@ -1,0 +1,18 @@
+Sokol OCR multilingual line supplement
+
+Common Voice sentence collections and Chinese and Bengali encyclopedia extracts
+were made available with the CC0 1.0 dedication in server/data/LICENSE.
+https://github.com/common-voice/common-voice/tree/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data
+See CC0-1.0 for the complete dedication and waiver.
+
+Generative AI for Beginners translated lessons, copyright Microsoft Corporation.
+https://github.com/microsoft/generative-ai-for-beginners/tree/899f0de456385848e639b37ec639ad6ea097f97a/translations
+Used under the MIT license. Keep MIT-Microsoft with source excerpts and copies.
+The translated documentation includes machine-assisted translations.
+
+See sources.json for exact upstream files and hashes. The local process removes
+formatting and selects contiguous normalized excerpts. RTL labels are reordered
+for the training reader. The images use local Core Text rendering with simulated
+paper, colored emphasis, justification and antialiasing. No audio, source website
+images or font files are included. Keep this notice and both licenses with the
+training material.

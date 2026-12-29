@@ -1,0 +1,11 @@
+W3 training material, candidate IDs 10400 through 11599.
+Android 15 localized strings, copyright The Android Open Source Project. Apache-2.0.
+Chromium translations, copyright The Chromium Authors. BSD-3-Clause.
+Unicode CLDR 46 annotations under Unicode-3.0.
+Tatoeba sentences in the separate sentences_CC0.csv export under CC0-1.0.
+Modified by extracting labels and contiguous phrases, normalizing Unicode and spacing, changing case, filling placeholders with fictional names and building synthetic UI context.
+Pinned inputs and checksums are listed in sources.json.
+https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/
+https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d
+https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/
+https://downloads.tatoeba.org/exports/sentences_CC0.csv

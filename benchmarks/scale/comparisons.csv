@@ -1,0 +1,7 @@
+population,reader,against,pages,refs,wins,losses,net,delta_pp,lo95_pp,hi95_pp,better,same,worse,extra_delta,lang_wins,lang_losses
+main,universal,v4,24000,983118,114,4,110,0.011189,0.00899595,0.01350323,106,23892,2,49,114,1
+main_mixed,universal,v4,2400,113631,4,0,4,0.00352,0.00087311,0.00707534,4,2396,0,14,1,0
+crowded,universal,v4,2000,82000,39,0,39,0.047561,0.03414634,0.06219512,38,1962,0,1,41,2
+crowded_15,universal,v4,1000,32000,20,0,20,0.0625,0.0375,0.0875,20,980,0,1,21,2
+crowded_24,universal,v4,1000,50000,19,0,19,0.038,0.022,0.056,18,982,0,0,20,0
+v4_confirmation,universal,v4,576,27648,7,0,7,0.025318,0.01085069,0.04340278,6,570,0,-2,8,0

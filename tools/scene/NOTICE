@@ -1,0 +1,10 @@
+Scene Text Recognition Model Hub
+Copyright 2022 Darwin Bautista
+
+PARSeq Tiny weights and reference architecture by Darwin Bautista.
+https://huggingface.co/baudm/parseq-tiny
+https://github.com/baudm/parseq
+
+Modified for Sokol OCR. This Core ML conversion uses stacked RGB input,
+parallel character prediction, and two cloze refinement passes. See
+source.json for the pinned model revision and weight digest.

@@ -1,0 +1,26 @@
+{
+  "en/train/train_001.h5": {
+    "sha256": "bba9340e463384e0d4e7f9de0572d7383bf20c903a5293b31c6ef6635421cfcc",
+    "bytes": 10612977999
+  },
+  "ru/train/train_000.h5": {
+    "sha256": "d96e70a314fb56b6b938ec141f88e8e1ea69b8133a5820e4d81d32584853eff5",
+    "bytes": 10413868372
+  },
+  "ja/train/train_000.h5": {
+    "sha256": "4cef69717c9fa0e8e9aaddb25f6cc86f8bb15aa24db87c8ab4e69b5e1141bca4",
+    "bytes": 9710452902
+  },
+  "ko/train/train_000.h5": {
+    "sha256": "3047824fece545323e54f825ce8305b2f82a961c4438f8bb3dbf8b67ef13f417",
+    "bytes": 10944237900
+  },
+  "zh_hans/train/ecjk_round0_train_000.h5": {
+    "sha256": "b6542482a2dc0c6500336bafca4faec85d6bf5e2b1747d210e337cd12975ad7c",
+    "bytes": 10612748602
+  },
+  "zh_hant/train/train_000.h5": {
+    "sha256": "823ad054f46709285cb4f6ec6eab0091e3b468342caf862bc63cd698a9ad7bdd",
+    "bytes": 10208139294
+  }
+}

@@ -1,0 +1,13 @@
+Sokol OCR mixed CJK and Latin spacing supplement
+
+The mixed strips combine independently constructed names, dates, counters,
+short technical identifiers, keyboard and interface labels, and English
+phrases. The upstream localized and English text sources are credited in
+the original Han16 and multilingual recognition notices. This preparation
+uses normalized excerpts and original layouts with varying spacing, mixed
+font runs and visual effects.
+
+Preserve the title supplement's font credits and OFL license files, the
+Han16 notice and all upstream credits. Additional installed Latin faces
+were used for rendering only. No font files, training imagery or raw
+transcript inventories are distributed with the reader.

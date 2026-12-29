@@ -1,0 +1,10 @@
+module SokolC {
+    header "SokolC.h"
+    link framework "Foundation"
+    link framework "Accelerate"
+    link framework "CoreML"
+    link framework "CoreVideo"
+    link framework "Metal"
+    link "icucore"
+    export *
+}

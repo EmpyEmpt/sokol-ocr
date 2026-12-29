@@ -1,0 +1,26 @@
+Sokol OCR 16,384-class CJK training extension
+
+The first 8,192 class IDs are carried forward unchanged from the CJK reader.
+This expansion adds 8,192 unified Han characters. Selection uses Unicode
+Unihan 16, CLDR 46 exemplars, frequency in licensed supplementary prose
+and membership in standard GB2312, Big5, Shift_JIS and EUC-KR repertoires.
+
+Training lines combine localized UI strings, excerpts, technical labels,
+dictionary displays, pronunciation and input-method candidates, stroke
+information, variants, short English definitions and related symbols.
+Additional processing includes text normalization, character selection,
+procedural assembly, local FreeType rendering, variable weights, tracking
+and mixed runs, simulated UI controls, texture, blur and grayscale resampling.
+The rasterizer uses licensed installed fonts on the originating Windows
+machine. No font files, training imagery or raw transcripts are distributed.
+
+The earlier training preparation supplied Chromium translations, Android
+15 interface strings, Unicode data and the CC0 Tatoeba export. See NOTICE-cjk,
+CHROMIUM_LICENSE, APACHE-2.0, UNICODE_LICENSE and CC0-1.0. The earlier
+renderer credits in NOTICE-cjk refer to original input preparation.
+
+Common Voice sentence data and Chinese encyclopedia extracts are available
+under CC0. Microsoft translated documentation is used under MIT. See
+supplement/NOTICE, supplement/sources.json and both license texts. This
+extension uses text only. Keep the complete notice set with dependent
+weights. No endorsement by any source or rights holder is implied.

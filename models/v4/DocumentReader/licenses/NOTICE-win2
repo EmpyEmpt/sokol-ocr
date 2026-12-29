@@ -1,0 +1,10 @@
+Android 15 localized strings, copyright The Android Open Source Project.
+Licensed under Apache-2.0. Modified by extraction, whitespace normalization,
+word-boundary excerpts, aligned languages and synthetic inline metadata.
+Chromium translations, copyright The Chromium Authors, BSD-3-Clause.
+Unicode CLDR 46 annotations and locale data (Babel 2.17.0), Unicode-3.0.
+Tatoeba sentences_CC0.csv, CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/
+https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d
+https://raw.githubusercontent.com/unicode-org/cldr/release-46/
+https://downloads.tatoeba.org/exports/sentences_CC0.csv

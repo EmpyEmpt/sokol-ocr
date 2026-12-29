@@ -1,0 +1,15 @@
+/target/
+/build/
+.DS_Store
+**/__pycache__/
+*.pyc
+.venv/
+*.pt
+*.ckpt
+*.mlmodelc/
+*.log
+/training/data/
+/runs/
+*.safetensors
+
+.ruff_cache/

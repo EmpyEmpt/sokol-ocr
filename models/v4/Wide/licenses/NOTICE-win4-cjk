@@ -1,0 +1,19 @@
+Sokol OCR multilingual CJK recognition supplement
+
+The synthetic rasterizers use licensed local Windows fonts. No fonts,
+source images or transcripts accompany model distributions. New labels
+combine multilingual technical excerpts, localized interfaces, procedural
+readouts, punctuation, file names, adjacent controls and navigation.
+
+The original input preparation uses Android 15 application strings, Chromium
+translations, CLDR 46 data and a CC0-only Tatoeba export. See NOTICE-cjk
+and its licenses. Earlier references to Core Text document input provenance.
+The additional lines are rendered with Windows GDI or FreeType. Changes
+include normalization, selection and combination of phrases, prefixing,
+script-appropriate font selection, spacing, synthetic ink, noise, shadows,
+selection regions, grayscale resampling and lossless shard packaging.
+
+The supplementary Common Voice sentences are CC0. Translated technical
+lessons are supplied by Microsoft under MIT. This run uses text only.
+See supplement/NOTICE and supplement/sources.json. Keep these credits and
+the named license texts together with weights trained on this corpus.

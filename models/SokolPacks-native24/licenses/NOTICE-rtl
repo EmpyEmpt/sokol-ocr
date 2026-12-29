@@ -1,0 +1,22 @@
+Training data notices for the right-to-left reader
+
+Original Android 15 UI strings, copyright The Android Open Source Project.
+Licensed under the Apache License, Version 2.0. See APACHE-2.0.
+https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-15.0.0_r1/
+https://android.googlesource.com/platform/packages/apps/Settings/+/refs/tags/android-15.0.0_r1/
+
+Chromium translations, copyright The Chromium Authors. See CHROMIUM_LICENSE.
+https://github.com/chromium/chromium/tree/8cc288e2bdcdb38809035e51f624c27d39556d2d
+
+Unicode CLDR 46 annotations and locale data. See UNICODE_LICENSE.
+https://github.com/unicode-org/cldr/tree/release-46/common
+
+Tatoeba sentences from the CC0-only export. See CC0-1.0.
+https://downloads.tatoeba.org/exports/sentences_CC0.csv
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Changes include extraction of localized strings and annotations, normalization of
+whitespace and characters, word-boundary excerpts, combination with other labels,
+numbers, filenames and code, Unicode bidi reordering, and rendering with macOS Core Text. Each training
+run stores the downloaded addresses and SHA-256 digests in metadata/inputs.json.
+Keep this notice and the above licenses with the generated data.

@@ -1,0 +1,20 @@
+Sokol OCR multilingual line-recognition supplement
+
+The synthetic rasterizer uses licensed Windows fonts on the originating
+machine. No fonts or source transcripts accompany model distributions.
+The new lines combine project-authored patterns, user-interface strings,
+numbers, filenames, technical documentation and natural-language excerpts.
+Changes include Unicode normalization, excerpting, line composition,
+multi-font rendering with Windows GDI, contrast and focus changes, adjacent
+controls, grayscale resampling and visual-order labels for right-to-left text.
+
+Chromium localized text and Android 15 application strings, CLDR 46 data and
+the Tatoeba CC0 sentence export provided linguistic inputs. See NOTICE-indic
+and NOTICE-rtl for source revisions and terms. Earlier data generation
+references to macOS describe the source projects. This additional training
+set rasterizes its new captions with Windows GDI. No audio is included.
+
+See supplement/NOTICE and supplement/sources.json for Common Voice sentence
+sources, Bengali public-domain encyclopedia material and MIT-licensed
+Microsoft translated documentation. Preserve both the Common Voice waiver
+and supplementary license together with the credits above.

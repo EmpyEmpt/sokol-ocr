@@ -1,0 +1,12 @@
+x	y	width	height	text
+213	12	106	17	Import Settings
+23	60	94	16	Save photos to
+56	88	176	16	Pictures / Winter 2026 / RAW
+421	88	57	16	Choose…
+23	131	161	16	When a file already exists
+45	158	91	16	Keep both files
+45	182	93	16	Skip duplicates
+45	206	120	16	Replace the original
+45	233	327	14	A number is added to the new filename, e.g. DSC_1234-2.NEF.
+343	284	42	16	Cancel
+445	284	36	16	Apply

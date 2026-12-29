@@ -1,0 +1,7 @@
+Training-source references in this flat credits directory
+
+In vendor notices, SOURCE.md refers to the same vendor's prefixed SOURCE.md file.
+In NOTICE-win4, supplement/NOTICE and supplement/sources.json refer to
+NOTICE-supplement and supplement-sources.json. The Common Voice dedication
+is supplement-CC0-1.0. See win4-sources.json for the original mapping.
+The same path mapping applies to NOTICE-win5 and win5-sources.json.

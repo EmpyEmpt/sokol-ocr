@@ -1,0 +1,10 @@
+{
+  "primary_checkpoint_sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+  "packs": {
+    "printCJK-351800": "8a736d3c8f4d0c61bc191578e9bfd6c7eb6e0dd9c148157be51c0381715dd647",
+    "hanPlusCJK-374000": "85ff92cc92da6182cf765e16ae1fb2006be5ec8655b0bc92c8f66ecedcda01f2"
+  },
+  "document_reader_digest": "8e1d7ad407ee891aeada522ad97637822935f3befda072895189f97e71d858c2",
+  "document_digest": "4c978dbe8a50149e9940771e62d8b842851537936e678c630e9ffd11e49963b9",
+  "wide_overlay_digest": "181aac50e5d7f88aebcd6558dab9d28947a29fa961c6f89b4ae7f4d12394be8a"
+}

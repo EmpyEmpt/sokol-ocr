@@ -1,0 +1,24 @@
+x	y	width	height	text
+94	10	91	32	Quarry
+218	10	44	32	File
+310	10	49	32	Edit
+404	10	61	32	View
+506	10	67	32	Tools
+618	10	101	32	Window
+766	10	58	32	Help
+250	72	193	32	New Document
+659	72	45	32	⌘N
+250	118	90	32	Open…
+658	118	46	32	⌘O
+250	164	163	32	Open Recent
+250	232	71	32	Close
+653	232	51	32	⌘W
+250	278	61	32	Save
+662	278	42	32	⌘S
+250	324	119	32	Duplicate
+636	324	68	32	⇧⌘S
+250	370	119	32	Revert To
+250	438	196	32	Export as PDF…
+637	438	67	32	⌥⌘E
+250	506	81	32	Print…
+662	506	42	32	⌘P

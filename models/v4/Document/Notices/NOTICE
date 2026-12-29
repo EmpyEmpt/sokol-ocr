@@ -1,0 +1,25 @@
+Sokol OCR multilingual line detector training sources
+
+This detector used project-authored layouts, local fonts and synthetic
+typesetting. Training examples include newly composed multilingual
+lines, control graphics, short values, window layouts and print-like
+documents with simulated contrast, shading, blur and compression.
+Windows font files and source training images are not distributed.
+
+Localized text banks and previous synthetic training candidates
+use Chromium translations, Android translations, Unicode CLDR data,
+Unihan and CC0 Tatoeba sentences. The strings were selected, combined,
+wrapped, excerpted and re-rendered with Windows GDI. See NOTICE-cjk,
+NOTICE-indic and NOTICE-rtl for upstream references, changes and terms.
+
+Project-authored browser captures use Vite documentation, Chromium,
+Bootstrap and CC0 photos. New photo backgrounds reuse the same eight
+CC0 works with cropping, flipping, resizing and grayscale conversion.
+See NOTICE-web, PHOTOS.txt, sources.json and the named licenses.
+
+NVIDIA OCR Synthetic Multilingual v1 under CC BY 4.0 supplied an
+additional subset of generated training documents. We selected pages,
+converted them to grayscale and adjusted horizontal line annotations.
+See NOTICE-nvidia, SOURCE.md, CC-BY-4.0.txt and nvidia-inputs.json.
+No endorsement by any source or rights holder is implied.
+Preserve this entire notices directory with the resulting detector.

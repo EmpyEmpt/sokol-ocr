@@ -1,0 +1,465 @@
+[
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/LICENSE",
+    "file": "licenses/en-LICENSE",
+    "sha256": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/features.md",
+    "file": "source/en-features.md",
+    "sha256": "ff90380de20ddb8a1a434b30da10a2a9d21ad0c76819b12ad6c953ebee870720",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/build.md",
+    "file": "source/en-build.md",
+    "sha256": "43c5bd685a876d2d9698f56c890ae06c8f4bf34b481403f796e4d4f1f9bbb542",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/assets.md",
+    "file": "source/en-assets.md",
+    "sha256": "62dfc3ee55e8c9b950ab1e9344380b1c4490c7b15dfa99393d717627ff5b8b3a",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/ssr.md",
+    "file": "source/en-ssr.md",
+    "sha256": "8fda25940ded3c74e99610be13a0dfc432239e2aacab4c36ae75a9a1b19052ca",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/api-plugin.md",
+    "file": "source/en-api-plugin.md",
+    "sha256": "3f761f1a2496e67ef0681d1d340e3942742c59e52918bee3cbda0d36c6aa774b",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/static-deploy.md",
+    "file": "source/en-static-deploy.md",
+    "sha256": "f1e24fcb9784ace82e94eefdd3070d514db3d7d9bd91f116c74e3503b545cdfb",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/env-and-mode.md",
+    "file": "source/en-env-and-mode.md",
+    "sha256": "3c8b6f1658eab107f079631021dd32c3d2fe9782e54b7b8ee7a09c84e50033c5",
+    "license": "MIT"
+  },
+  {
+    "lang": "en",
+    "source": "https://raw.githubusercontent.com/vitejs/vite/v6.2.0/docs/guide/why.md",
+    "file": "source/en-why.md",
+    "sha256": "8319fd0b5dbadc3ac87654345dc2667bca2dc04a86d2de3ff26ddf0b624b2bb7",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/LICENSE",
+    "file": "licenses/ja-LICENSE",
+    "sha256": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/features.md",
+    "file": "source/ja-features.md",
+    "sha256": "9f459ff1dbb70f653cbcd107e3e4887d5e33ae1f8632052d555c688e870c8144",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/build.md",
+    "file": "source/ja-build.md",
+    "sha256": "a5e21ee37c31d6dbcedf3ba29861c47695f9f188f18e8c5ff87a5e5fc6e01b9a",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/assets.md",
+    "file": "source/ja-assets.md",
+    "sha256": "aae1836c7bf7150c953a088c29c613597b1238872c498be018447f0337291d5c",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/ssr.md",
+    "file": "source/ja-ssr.md",
+    "sha256": "ece8853a3828fa0964085407f4b3023428ed554c48e03c38f65f46abd94ecdde",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/api-plugin.md",
+    "file": "source/ja-api-plugin.md",
+    "sha256": "0a47effecc7779cbccc7c99f0b63c980ff1f919598a0ef363e8a37c1334628a4",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/static-deploy.md",
+    "file": "source/ja-static-deploy.md",
+    "sha256": "e94b51d7be7065ccc4d94d82b2a2cea07c5cc38d63863548c9801dc568a2033b",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/env-and-mode.md",
+    "file": "source/ja-env-and-mode.md",
+    "sha256": "303f23281c600374019c7f82557f04fab6ad82ccc373a5231ae06e9fba5653d2",
+    "license": "MIT"
+  },
+  {
+    "lang": "ja",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ja/694781aa0af98f78eaa04c374166830f950ba793/guide/why.md",
+    "file": "source/ja-why.md",
+    "sha256": "766ba72d24d4863f39b10d39f7076dac23e1d30507149936d6b8383e1fdd7ba8",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/LICENSE",
+    "file": "licenses/ko-LICENSE",
+    "sha256": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/features.md",
+    "file": "source/ko-features.md",
+    "sha256": "a0207674c7f0d383b42b8b7738c402ef8dba762bcea3dfccaba6675d8cce707d",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/build.md",
+    "file": "source/ko-build.md",
+    "sha256": "465910ffad31c3200a48b79a896c388349f37320277fb9cb62136e74257a6b0d",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/assets.md",
+    "file": "source/ko-assets.md",
+    "sha256": "58b7bdded544ae79b2fb4deaa8f9f5a0656a41f937d9e83a7d1420bb4bc73ff5",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/ssr.md",
+    "file": "source/ko-ssr.md",
+    "sha256": "06afeba3b02d28aa2a3329b2bcc68ed4b039d6dec0dae174b2276b77ef1d0c1e",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/api-plugin.md",
+    "file": "source/ko-api-plugin.md",
+    "sha256": "63d46d524d8d0de6fba6cab008c1897286f934a26ee3efc5675e493a65831f6b",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/static-deploy.md",
+    "file": "source/ko-static-deploy.md",
+    "sha256": "b63182b890e24f05877ae758252bace251b0aaea4d417c9bdb62897fe773fe42",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/env-and-mode.md",
+    "file": "source/ko-env-and-mode.md",
+    "sha256": "e48f4640f9b5e58f3d0ba0e22f87d89cf79dc3236f16e38ed5eaace5dd135f7c",
+    "license": "MIT"
+  },
+  {
+    "lang": "ko",
+    "source": "https://raw.githubusercontent.com/vitejs/docs-ko/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide/why.md",
+    "file": "source/ko-why.md",
+    "sha256": "68af5efc1b1e59c8ec79ad63679ab24c03f6e47dc081bac87c08e400358d11f3",
+    "license": "MIT"
+  },
+  {
+    "lang": "css",
+    "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/LICENSE",
+    "file": "licenses/css-LICENSE",
+    "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+    "license": "MIT"
+  },
+  {
+    "lang": "css",
+    "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/dist/css/bootstrap-grid.min.css",
+    "file": "assets/bootstrap-grid.min.css",
+    "sha256": "8d09c629f0198c538a1f46908e742b247d2b1398e95669c4a820ab3d65c92ffc",
+    "license": "MIT"
+  },
+  {
+    "name": "Lake_Mountain_Landscape.jpg",
+    "author": "Bonnie Moreland",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Mountain_Landscape.jpg",
+    "file": "assets/photo-00.jpg",
+    "sha256": "32c63883fbedbd2da1590245b1ccaa55bdb26ffa63bf3328456202356ed307d6",
+    "license": "CC0-1.0",
+    "bytes": 2915869,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lake_Mountain_Landscape.jpg"
+  },
+  {
+    "name": "Store_tomatoes_close_up.jpg",
+    "author": "Jeffery Martin",
+    "page": "https://commons.wikimedia.org/wiki/File:Store_tomatoes_close_up.jpg",
+    "file": "assets/photo-01.jpg",
+    "sha256": "0699029ce03952b5c2923cdc17c15108d7701609f39d5c0bb5ae0b71b37a6ba9",
+    "license": "CC0-1.0",
+    "bytes": 3779752,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Store_tomatoes_close_up.jpg"
+  },
+  {
+    "name": "Coffee_cup_on_coffee_beans.jpg",
+    "author": "Toni Cuenca",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_cup_on_coffee_beans.jpg",
+    "file": "assets/photo-02.jpg",
+    "sha256": "862e3e8aea2e95e355a40a2ce5e9d7e575d54060b3656ce4249f750193fb7f6c",
+    "license": "CC0-1.0",
+    "bytes": 1865391,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Coffee_cup_on_coffee_beans.jpg"
+  },
+  {
+    "name": "Landscape_with_clouds.jpg",
+    "author": "Aammell",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_with_clouds.jpg",
+    "file": "assets/photo-04.jpg",
+    "sha256": "d266b5bfa1179a6298f1c084e8c539ef81698643f7c45d9adb34d43a30ed2758",
+    "license": "CC0-1.0",
+    "bytes": 399226,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/Landscape_with_clouds.jpg"
+  },
+  {
+    "name": "World_Financial_Center_skyline_1.jpg",
+    "author": "Storylanding",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Financial_Center_skyline_1.jpg",
+    "file": "assets/photo-05.jpg",
+    "sha256": "8cb002f85362f257a7e9983d943ca2e6ae3b2af550790de14d2407eedfe673f1",
+    "license": "CC0-1.0",
+    "bytes": 3238755,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/World_Financial_Center_skyline_1.jpg"
+  },
+  {
+    "name": "Frankfurt_Hochhaus_1.JPG",
+    "author": "Zairon",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Hochhaus_1.JPG",
+    "file": "assets/photo-07.jpg",
+    "sha256": "e8dde2337196ebe4eed6ce84365cc020e1e926596547a1ac4d24db8aacd0dbba",
+    "license": "CC0-1.0",
+    "bytes": 799678,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Frankfurt_Hochhaus_1.JPG"
+  },
+  {
+    "name": "NYC_Manhattan_Skyline.JPG",
+    "author": "Lesekreis",
+    "page": "https://commons.wikimedia.org/wiki/File:NYC_Manhattan_Skyline.JPG",
+    "file": "assets/photo-08.jpg",
+    "sha256": "6e735610c5c64062e184bcf989c12e860de15aeb4e01f0552614375f32451cac",
+    "license": "CC0-1.0",
+    "bytes": 8431088,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYC_Manhattan_Skyline.JPG"
+  },
+  {
+    "name": "Waves_Priyanshu.jpg",
+    "author": "Priyanshu07s",
+    "page": "https://commons.wikimedia.org/wiki/File:Waves_Priyanshu.jpg",
+    "file": "assets/photo-09.jpg",
+    "sha256": "3ae24f01bf4f4ba6518926d8cb31dc2093605a20af9a327784d870ce5f1b5c21",
+    "license": "CC0-1.0",
+    "bytes": 3590257,
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Waves_Priyanshu.jpg"
+  },
+  {
+    "file": "licenses/CHROMIUM_LICENSE",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/LICENSE",
+    "sha256": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "file": "licenses/CC0-1.0",
+    "source": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "source/en.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_en-GB.xtb",
+    "sha256": "9d4ebbaeeecd7a97ba2825ab7bd495abc3c42947e4d36faf10eecd81ade41385",
+    "license": "BSD-3-Clause",
+    "lang": "en"
+  },
+  {
+    "file": "source/es.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_es.xtb",
+    "sha256": "dcf8cef7267ca5fcb733219f7d6104f075115dd0ff7e1dfc2a3d4a12c2afa2e0",
+    "license": "BSD-3-Clause",
+    "lang": "es"
+  },
+  {
+    "file": "source/fr.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_fr.xtb",
+    "sha256": "c61896d31710d069ab1a93d55c9a60a79007a65215a98e8c30eb598f0e0588b5",
+    "license": "BSD-3-Clause",
+    "lang": "fr"
+  },
+  {
+    "file": "source/de.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_de.xtb",
+    "sha256": "607af2fd8368238221a89522735d7f2a85cabaaaa732d5d5d3521a9227eac0b7",
+    "license": "BSD-3-Clause",
+    "lang": "de"
+  },
+  {
+    "file": "source/pt.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_pt-BR.xtb",
+    "sha256": "3b5e4b3bbccdfe6b1d36ed6e91b5dab6b4addb1178bbc408f0aea2bf46f3397a",
+    "license": "BSD-3-Clause",
+    "lang": "pt"
+  },
+  {
+    "file": "source/it.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_it.xtb",
+    "sha256": "25481c9d8698545e105c86b5bb39efd3249c4106f675ba50a28023b889d51e1f",
+    "license": "BSD-3-Clause",
+    "lang": "it"
+  },
+  {
+    "file": "source/nl.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_nl.xtb",
+    "sha256": "a42a40bb59f6db816de447275722e912f767c259942af6b8742638f1b60650af",
+    "license": "BSD-3-Clause",
+    "lang": "nl"
+  },
+  {
+    "file": "source/tr.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_tr.xtb",
+    "sha256": "2f2519c449086d9531f84323c33ff5f2111abd0e731e08e987ff2abb4dddc9d1",
+    "license": "BSD-3-Clause",
+    "lang": "tr"
+  },
+  {
+    "file": "source/pl.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_pl.xtb",
+    "sha256": "89c0b3c2b625e1ae7014412f245e4f12a09f18d7c02dcdbbf83c68824d824423",
+    "license": "BSD-3-Clause",
+    "lang": "pl"
+  },
+  {
+    "file": "source/vi.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_vi.xtb",
+    "sha256": "e52ca9f37bf73d870f0223b1460a59ca428be95580e8eae2fa732d23d9853178",
+    "license": "BSD-3-Clause",
+    "lang": "vi"
+  },
+  {
+    "file": "source/id.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_id.xtb",
+    "sha256": "c219892ca3c4920b12525a0ebb7a61f807e59a138ab633c1d324595ab9091600",
+    "license": "BSD-3-Clause",
+    "lang": "id"
+  },
+  {
+    "file": "source/cs.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_cs.xtb",
+    "sha256": "6d6f39640d73d950c4d2d9f783c6e77b160cb5d7c8bb8c4412bfe6f6175f0cba",
+    "license": "BSD-3-Clause",
+    "lang": "cs"
+  },
+  {
+    "file": "source/sv.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_sv.xtb",
+    "sha256": "8cf0d15655ea7bca34f93f39ff9b3b154a9d4756c73148882a0cd8706996d15b",
+    "license": "BSD-3-Clause",
+    "lang": "sv"
+  },
+  {
+    "file": "source/ro.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ro.xtb",
+    "sha256": "72d388f85c7a2fc9c7b2d3a7b4e377ffaa6e50aea064f3c323ddc2cc0db65559",
+    "license": "BSD-3-Clause",
+    "lang": "ro"
+  },
+  {
+    "file": "source/ru.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ru.xtb",
+    "sha256": "8e76629675dd053bdbe0ab8ae83a6bc7f150476910d0ca6cf009d5f4b21a004c",
+    "license": "BSD-3-Clause",
+    "lang": "ru"
+  },
+  {
+    "file": "source/uk.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_uk.xtb",
+    "sha256": "1c4091a18d17b96ae154be7f49d9b56807afca93600ca98250eca93e07efe787",
+    "license": "BSD-3-Clause",
+    "lang": "uk"
+  },
+  {
+    "file": "source/zh.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_zh-CN.xtb",
+    "sha256": "76df718995c80c5d221a6e408d2c0296e990356cbdc9bc09de420930c387237d",
+    "license": "BSD-3-Clause",
+    "lang": "zh"
+  },
+  {
+    "file": "source/ja.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ja.xtb",
+    "sha256": "3df3c05a949ad4a9da5ba30293e8baa9f9d0a80a91a0959a943dec5f413ff6bc",
+    "license": "BSD-3-Clause",
+    "lang": "ja"
+  },
+  {
+    "file": "source/ko.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ko.xtb",
+    "sha256": "058afda646f0e6b26ee269b81dbbee368a0836dc1c3b75bcfdf068b4004dff36",
+    "license": "BSD-3-Clause",
+    "lang": "ko"
+  },
+  {
+    "file": "source/ar.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_ar.xtb",
+    "sha256": "4b36b63eaaaf80c39a7ad145e3072f0e0f93d7f9541549258524baed02c615d8",
+    "license": "BSD-3-Clause",
+    "lang": "ar"
+  },
+  {
+    "file": "source/hi.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_hi.xtb",
+    "sha256": "7f80f8d4fef5b5364c9913c6671641642c863185fa1e77c74ce55e7f6a755b66",
+    "license": "BSD-3-Clause",
+    "lang": "hi"
+  },
+  {
+    "file": "source/bn.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_bn.xtb",
+    "sha256": "dd9566b11c42a59d36ba995fa43c893620a9860efa1aa1f9ae80eb1f7e59f12f",
+    "license": "BSD-3-Clause",
+    "lang": "bn"
+  },
+  {
+    "file": "source/th.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_th.xtb",
+    "sha256": "7f9a15b6f0cf7fd3c7ade540f5217c537546ec61b8f2903fd35659136512eae8",
+    "license": "BSD-3-Clause",
+    "lang": "th"
+  },
+  {
+    "file": "source/he.xtb",
+    "source": "https://raw.githubusercontent.com/chromium/chromium/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources/generated_resources_iw.xtb",
+    "sha256": "d940d2b9567495cf897e2790ff496a5bbfc9d0565b7e73e2d821689757ce7db7",
+    "license": "BSD-3-Clause",
+    "lang": "he"
+  }
+]

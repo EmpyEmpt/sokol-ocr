@@ -1,0 +1,151 @@
+{
+  "hardware": {
+    "macos": "27.2.1",
+    "build": "26B131",
+    "cpu": "Apple M4",
+    "logical_cpus": 10,
+    "memory_bytes": 17179869184,
+    "arch": "arm64",
+    "python": "3.13.18",
+    "nice": 15
+  },
+  "sokol": {
+    "page_packs_sha256": "85ff92cc92da6182cf765e16ae1fb2006be5ec8655b0bc92c8f66ecedcda01f2",
+    "page_detector_sha256": "7abab290b254f3fe629f2889e118b829632e0b72b695b56614b68f56b0a8bcd4",
+    "page_primary_sha256": "b2b4ffe2d1d6d22b4ddfea3d24fdaa8ca780831bf802c22e1e65bd3b8cdc90c9",
+    "screen_packs_sha256": "8a736d3c8f4d0c61bc191578e9bfd6c7eb6e0dd9c148157be51c0381715dd647"
+  },
+  "vision": {
+    "minimum_text_height": 0,
+    "output": "topCandidates(1), observation order, newline separated",
+    "recognition_level": "accurate",
+    "supported_languages": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "yue-Hans",
+      "yue-Hant",
+      "ko-KR",
+      "ja-JP",
+      "ru-RU",
+      "uk-UA",
+      "th-TH",
+      "vi-VT",
+      "ar-SA",
+      "ars-SA",
+      "tr-TR",
+      "id-ID",
+      "cs-CZ",
+      "da-DK",
+      "nl-NL",
+      "no-NO",
+      "nn-NO",
+      "nb-NO",
+      "ms-MY",
+      "pl-PL",
+      "ro-RO",
+      "sv-SE",
+      "fi-FI",
+      "hi-IN",
+      "mr-IN"
+    ],
+    "custom_words": [],
+    "automatically_detects_language": true,
+    "uses_language_correction": true,
+    "recognition_languages_default": [
+      "en_US"
+    ],
+    "backend": "VNRecognizeTextRequest",
+    "revision": 3
+  },
+  "CC-OCR V2": {
+    "dataset": "Eioss/CC-OCR-V2",
+    "revision": "f80226d958d748daa0bf805ed6f69c2d41823e80",
+    "directory": "recognition/multi_lingual_recognition",
+    "scorer": "Eioss/CC-OCR-V2",
+    "scorer_commit": "f61d60263f3666ffc3e647b16e16ef40eed104a2",
+    "image_index_sha256": "1c26e7bb4c0f7463310a757d2b7d90d216a6d6aa4e5fb46e34e03ec02e437cd8",
+    "inputs": 640,
+    "formats": {
+      "JPEG": 620,
+      "PNG": 20
+    },
+    "sokol_blank": 7,
+    "vision_blank": 0,
+    "sokol_errors": 0,
+    "vision_errors": 0,
+    "timing": {
+      "sokol_page": {
+        "errors": 0,
+        "blanks": 7,
+        "mean_response_bytes": 36399.221875,
+        "same_text_as_quality_run": 640
+      },
+      "sokol_screen": {
+        "errors": 0,
+        "blanks": 3,
+        "mean_response_bytes": 27250.2875,
+        "same_text_as_quality_run": null
+      },
+      "vision": {
+        "errors": 0,
+        "blanks": 0,
+        "mean_response_bytes": 2421.90625,
+        "same_text_as_quality_run": 633
+      }
+    }
+  },
+  "MDPBench": {
+    "dataset": "Delores-Lin/MDPBench",
+    "revision": "b17f061400103313fd92094395b82e0bf9fcf386",
+    "scorer": "Yuliang-Liu/MultimodalOCR",
+    "manifest_sha256": "a8aeceb31481b4baf8d56ed9aeadf6bd1372719e33e4d6a3bf228651d01826fb",
+    "annotation_sha256": "9b5f0f233917f5ab6c83c55dd526f66c930414254079097477d2ec5572e450f3",
+    "directory": "MDPBench_img_public/",
+    "scorer_commit": "0d39627d826b2b857217ac146a5f0d24d83e399b",
+    "inputs": 680,
+    "sokol": {
+      "blanks": 8,
+      "errors": 8,
+      "timeouts": 0
+    },
+    "vision": {
+      "blanks": 2,
+      "errors": 2,
+      "timeouts": 2
+    },
+    "matched_pages": {
+      "count": 660,
+      "sokol_higher": 208,
+      "vision_higher": 372,
+      "equal": 80,
+      "mean_sokol_minus_vision": -0.04794326228676996
+    }
+  },
+  "MORE": {
+    "dataset": "zimoqingfeng/MORE",
+    "revision": "9395c04524a0c26dcb443a41f8655e808e18913b",
+    "scorer": "zimoqingfeng/MORE",
+    "manifest_sha256": "aefe729f9aa9155e14382da57cc3d1df26ad34b0389ca93bb006330a0d1f0d4d",
+    "annotation_sha256": "9a9cabdc86117d581786bcb6da3d76b043460f7313310ac030c7e1f1ba4581d6",
+    "directory": "paragraph/images/",
+    "scorer_commit": "f05c768e84f925fb2b14d3f8dd282d7036b46a21",
+    "inputs": 8221,
+    "source_pages": 944,
+    "sokol": {
+      "blanks": 697,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "vision": {
+      "blanks": 258,
+      "errors": 1,
+      "timeouts": 1
+    }
+  }
+}

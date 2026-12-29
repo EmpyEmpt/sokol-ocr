@@ -1,0 +1,46 @@
+{
+  "checkpoint": "sokol-164000.pt",
+  "sha256": "e5cce435576da0397c0eb75422c6c2e73a6c2592b51d1bd843fb264b4a91472e",
+  "architecture": "SokolOCR",
+  "parameters": 1124741,
+  "torch": "2.6.0+cu124",
+  "numpy": "1.26.4",
+  "python": "3.10",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "selected_step": 164000,
+  "last_step": 166000,
+  "stage_ends": [
+    30000,
+    62000,
+    90000,
+    112000,
+    130000,
+    149000,
+    166000
+  ],
+  "optimizer_seeds": [
+    203,
+    304,
+    405,
+    506,
+    607,
+    708,
+    809
+  ],
+  "data": "Synthetic CoreText text and UI decoration rasters only",
+  "training_records": 3605056,
+  "development_records": 34944,
+  "development_greedy_ctc": {
+    "text_exact": 33054,
+    "text_total": 33869,
+    "edits": 1211,
+    "characters": 819912,
+    "controls_blank": 1075,
+    "controls_total": 1075
+  },
+  "development_scope": "Crops share templates and fonts with training. Separate manual CLI review on development panels determined the selected snapshot.",
+  "manual_cli_sha256": "726edd5d96861b853e437032811cf507e42d805683c4bce550b89ab427050f80",
+  "source_recipe": "../../training/train.md",
+  "corpus_checksums": "shards.sha256",
+  "sha256_manifest": "cbdd58b963f2061add70d1eb00f50abf7eea3206f0c1c7ea977f14318c65f18d"
+}

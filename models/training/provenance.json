@@ -1,0 +1,130 @@
+{
+  "checkpoint": "sokol-311500.pt",
+  "sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+  "architecture": "SokolOCR",
+  "parameters": 1165152,
+  "classes": 448,
+  "selected_step": 311500,
+  "training_run": "restore",
+  "torch": "2.7.1+cu126",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "parent": "provenance-v1.json",
+  "dataset_manifest_initial_450_shards": "synthetic-v2.sha256",
+  "number_indices_seen_in_one_pass_at_scale_301000": 6249424,
+  "reference": "../../training/optimization.md",
+  "alphabet_sha256": "5b3d101cdb80bc925367eee810a71b1f93108a3e8eec2b28e70985f5ee36416c",
+  "exports": [
+    "../cpu.json",
+    "../coreml.json"
+  ],
+  "selection": "Full-screen exact lines on development with fixed CLI and common language packs. Locked screens were evaluated after selection.",
+  "notes": [
+    "The recipe describes the schedules. Training helpers evolved during the run, including CUDA graph and optimizer configuration. Stage one paused at 1500 updates then resumed to 6000. The stored SHA-256 values identify the actual EMA checkpoints.",
+    "The starting pool consists of wave1, wave2, wave3, win, and styled. Aliases w3a and wa are the first 140 wave3 shards and the first 40 win shards respectively. A training row is any row from 48 through 4999. Derived variants can share labels.",
+    "Scale mixed the initial pool and asynchronously published Windows and mined shards. Arrival order affects batches. A seed cannot recreate the sequence alone. Scale 311500 is a different checkpoint from the shipped restore 311500.",
+    "Both script branches use the v2e 269500 shared base. The first 96 classes are shared. Classifier rows are copied by symbol when available. Model state resumes from EMA at each boundary with fresh optimizer state.",
+    "V3 adds first-party CJK, Indic and RTL specialists. See ../SokolPacks-native24/sources.json and ../SokolPacks-native24/NOTICE. The earlier V2 pack included two external East Asian readers documented in ../SokolPacks/sources.json."
+  ],
+  "embedded_stages": [
+    {
+      "run": "muon",
+      "selected_step": 170000,
+      "sha256": "9093d4212b5fef2ce15bff2a1da1075e0040524a93870fc7a231fbde7c4b52d9",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 --out runs/muon --init models/training/sokol-164000.pt --steps 12000 --stop-at 6000 --batch 256 --optimizer muon --lr 0.0004 --new-lr-mult 6.0 --seed 910 --warmup 120 --augment 0.8 --dev-lines 0"
+    },
+    {
+      "run": "v2b",
+      "selected_step": 192000,
+      "sha256": "16bcb9d942b7fd0f1fb57a2dc1d4acc9ed733e160c81d3bd96aa6472dc38337d",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 data/wave2 --init runs/muon/sokol-170000.pt --out runs/v2b --steps 22000 --batch 256 --optimizer muon --muon-graph --lr 0.00033 --new-lr-mult 2.5 --snapshot 2000 --log 250 --dev-lines 0 --seed 1347 --augment 0.85"
+    },
+    {
+      "run": "aug00",
+      "selected_step": 199000,
+      "sha256": "da558f84d69ad30ec118a2ba1ef2b78441e54059f820197f0babe762d39d6094",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 data/wave2 --init runs/v2b/sokol-192000.pt --out runs/aug00 --steps 7000 --batch 256 --optimizer muon --muon-graph --lr 0.00023 --new-lr-mult 1.5 --snapshot 3500 --log 500 --dev-lines 0 --seed 1348 --augment 0.8 --scene-aug 0.00"
+    },
+    {
+      "run": "v2c",
+      "selected_step": 217000,
+      "sha256": "ee0fbd3147302014b282f7e056590bc09ecc4e9b39fd7f9a40d597ccbf9f41cd",
+      "recipe": "python3 -u training/train_v2.py --data data/w3a --replay data/wave1 data/wave2 data/wa --replay-fraction 0.45 --init runs/aug00/sokol-199000.pt --out runs/v2c --steps 18000 --batch 256 --optimizer muon --muon-graph --lr 0.00029 --new-lr-mult 1.65 --snapshot 3000 --log 500 --dev-lines 0 --seed 1349 --augment 0.85 --scene-aug 0.07"
+    },
+    {
+      "run": "v2d",
+      "selected_step": 252000,
+      "sha256": "8729da762a1c2985eb3530b7b62794d6f9667cdb34c465e96f5e516174eb83a9",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 data/wave2 data/wave3 --replay data/win --replay-fraction 0.13 --init runs/v2c/sokol-217000.pt --out runs/v2d --steps 35000 --batch 320 --optimizer muon --muon-graph --lr 0.00026 --new-lr-mult 1.4 --snapshot 5000 --log 500 --dev-lines 0 --seed 1350 --augment 0.88 --scene-aug 0.06"
+    },
+    {
+      "run": "v2e",
+      "selected_step": 269500,
+      "sha256": "2864507a505a433be769e136d72986230c364a9241e565c2cb7c7923a594f9a7",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 data/wave2 data/wave3 data/win --replay data/styled --replay-fraction 0.175 --init runs/v2d/sokol-252000.pt --out runs/v2e --steps 17500 --batch 320 --optimizer muon --muon-graph --lr 0.00020 --new-lr-mult 1.2 --snapshot 3500 --log 500 --dev-lines 0 --seed 1351 --augment 0.88 --scene-aug 0.025"
+    },
+    {
+      "run": "scale",
+      "selected_step": 301000,
+      "sha256": "fef2870f2c185d7b40d625854adc05de6b4de7bd814b355fe52469484918a627",
+      "recipe": "python3 -u training/train_scale.py --init runs/v2e/sokol-269500.pt --data data/wave1 data/wave2 data/wave3 data/win data/styled --watch data/win2 data/mined --epochs 1 --steps 86000 --out runs/scale --window-mib 768 --batch 320 --optimizer muon --muon-graph --lr 0.00024 --new-lr-mult 1.15 --warmup 250 --augment 0.82 --scene-aug 0.04 --dev-lines 4096 --snapshot 3500 --log 500 --seed 1360 --watch-complete runs/scale/all-uploads-done"
+    },
+    {
+      "run": "restore",
+      "selected_step": 311500,
+      "sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+      "recipe": "python3 -u training/train_v2.py --data data/wave1 data/wave2 data/wave3 --replay data/styled data/win --replay-fraction 0.23 --init runs/scale/sokol-301000.pt --steps 17500 --batch 288 --optimizer muon --muon-graph --lr 0.00019 --muon-lr-mult 0.5 --new-lr-mult 1.2 --scene-aug 0.025 --augment 0.74 --seed 1381 --dev-lines 3072 --snapshot 3500 --log 500 --out runs/restore"
+    }
+  ],
+  "pack_index": "packs-native.json",
+  "pack_sha256": "f7aab0a2cb611fd58c8ebd458d42d7c59b58c21984438086f8f0d483b6c3a8ef",
+  "additional_readers": [
+    {
+      "checkpoint": "indic-305800.pt",
+      "alphabet": "../../training/indic/alphabet.json",
+      "stages": [
+        {
+          "run": "indic1",
+          "selected_step": 280900,
+          "sha256": "98ef11e3d416341252c3a5aca80c5483ac62a2f608faea0f01ba60e90b67d333",
+          "recipe": "python3 -u training/train_v2.py --init runs/indic/init.pt --alphabet training/indic/alphabet.json --shared-prefix 96 --data data/indic1 --out runs/indic1 --steps 11400 --batch 224 --new-lr-mult 5 --optimizer muon --muon-graph --lr 0.00090 --muon-lr-mult 0.75 --auxiliary center --auxiliary-weight 0.25 --snapshot 3800 --log 500 --dev-lines 0 --seed 1431 --warmup 250 --augment 0.55 --scene-aug 0"
+        },
+        {
+          "run": "indic2",
+          "selected_step": 301000,
+          "sha256": "cdaa9b6aaefb6e2c53c00aedf67c0a5911be1072fae85d8fd744a834d63e9d4a",
+          "recipe": "python3 -u training/train_v2.py --init runs/indic1/sokol-280900.pt --alphabet training/indic/alphabet.json --shared-prefix 96 --data data/indic2 --out runs/indic2 --steps 20100 --batch 256 --new-lr-mult 2.2 --optimizer muon --muon-graph --lr 0.00052 --muon-lr-mult 0.68 --auxiliary center --auxiliary-weight 0.09 --snapshot 6700 --log 500 --dev-lines 2048 --seed 1432 --warmup 180 --augment 0.76 --scene-aug 0.01"
+        },
+        {
+          "run": "indic3",
+          "selected_step": 305800,
+          "sha256": "befd917ecd4a5d292cc97730f833aa1df3bd876b2399fa1d285e7dde89f5a688",
+          "recipe": "python3 -u training/train_v2.py --init runs/indic2/sokol-301000.pt --alphabet training/indic/alphabet.json --shared-prefix 96 --data data/indic --out runs/indic3 --steps 9600 --batch 256 --new-lr-mult 1.65 --optimizer muon --muon-graph --lr 0.00026 --muon-lr-mult 0.68 --auxiliary center --auxiliary-weight 0.055 --snapshot 4800 --log 500 --dev-lines 3072 --seed 1433 --warmup 120 --augment 0.70 --scene-aug 0.01"
+        }
+      ]
+    },
+    {
+      "checkpoint": "rtl-291700.pt",
+      "alphabet": "../../training/rtl/alphabet.json",
+      "stages": [
+        {
+          "run": "rtl1",
+          "selected_step": 277900,
+          "sha256": "ac947db29c43ffab489dc9c31ba3b61897d2e30369307c169d9dfdc376abf3ea",
+          "recipe": "python3 -u training/train_v2.py --init runs/rtl/init.pt --alphabet training/rtl/alphabet.json --shared-prefix 96 --data data/rtl1 --out runs/rtl1 --steps 8400 --batch 224 --new-lr-mult 5 --optimizer muon --muon-graph --lr 0.00090 --muon-lr-mult 0.75 --auxiliary center --auxiliary-weight 0.16 --snapshot 2800 --log 500 --dev-lines 0 --seed 1441 --warmup 250 --augment 0.55 --scene-aug 0"
+        },
+        {
+          "run": "rtl2",
+          "selected_step": 289900,
+          "sha256": "43930958cf2fe7cd255c12586ca4f419e371232892824da8e6273f34a252888d",
+          "recipe": "python3 -u training/train_v2.py --init runs/rtl1/sokol-277900.pt --alphabet training/rtl/alphabet.json --shared-prefix 96 --data data/rtl --out runs/rtl2 --steps 12000 --batch 256 --new-lr-mult 2.4 --optimizer muon --muon-graph --lr 0.00057 --muon-lr-mult 0.75 --auxiliary center --auxiliary-weight 0.08 --snapshot 4000 --log 500 --dev-lines 2048 --seed 1442 --warmup 150 --augment 0.67 --scene-aug 0.01"
+        },
+        {
+          "run": "rtl3",
+          "selected_step": 291700,
+          "sha256": "20405fd02fbbf529671605ff1a73882c72994183dff6fc5de1b05b1b8304e8fd",
+          "recipe": "python3 -u training/train_v2.py --init runs/rtl2/sokol-289900.pt --alphabet training/rtl/alphabet.json --shared-prefix 96 --data data/rtl --replay data/rtlmono --replay-fraction 0.30 --out runs/rtl3 --steps 3600 --batch 256 --new-lr-mult 1.5 --optimizer muon --muon-graph --lr 0.00029 --muon-lr-mult 0.72 --auxiliary center --auxiliary-weight 0.055 --snapshot 1800 --log 500 --dev-lines 2048 --seed 1443 --warmup 120 --augment 0.72 --scene-aug 0.01"
+        }
+      ]
+    }
+  ]
+}

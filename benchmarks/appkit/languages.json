@@ -1,0 +1,481 @@
+{
+  "command": [
+    "./sokol",
+    "--angles",
+    "--stream",
+    "--world-packs",
+    "SokolPacks",
+    "--device",
+    "coreml"
+  ],
+  "package": {
+    "checkpoint_sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+    "step": 311500,
+    "packs_digest": "8a736d3c8f4d0c61bc191578e9bfd6c7eb6e0dd9c148157be51c0381715dd647",
+    "fast_rows_digest": "16d6639925795ba9e5b86a0cd1e05cf482c17af8c28f6656eacca4fc92071039"
+  },
+  "sha256": {
+    "languages.py": "c6aeca08fdf3cf9a5f06693325e5fc9459b24d79399437966742c9238cb8cc5f",
+    "compare.py": "673527aaee2c4d59de3e241eb2d7e3340b9a8efd1ad46a674195f56b8a6f9c7c",
+    "sokol": "48abdf7968df664ef92370fde9aa1bb94a18e282fd66f9694e2fd4c9b32bf6d1",
+    "SokolBuild.json": "96697feed7733503cf121b376abbcdee19d178ce72898437a84513b479efd7f3",
+    "freeze.sha256": "f9f47b88c13c4f9abbd59ccc67c34babf9ea2e5c6b93deefceaca8f7e7e2e394",
+    "labels.jsonl": "0ff0417d7c8ec4d72adc1cb848388796599c32843faa925a94cd12ffac7eda56",
+    "screens.jsonl": "8b5eac735c2bbf0117a9425aeabfc53ad3d742ce0238aa1b130ffc7fc5924e33"
+  },
+  "metrics": {
+    "tag_accuracy": "Correct line language / geometry matches (one-to-one IoU >= 0.5).",
+    "joint_recall": "Geometry, NFC-exact text and correct language / all labels.",
+    "coverage": "Includes headers and ambiguous tags. Missing, und and mul are misses."
+  },
+  "summary": {
+    "all": {
+      "screens": 96,
+      "predictions": 2321,
+      "extras": 151,
+      "labels": 2172,
+      "matched": 2170,
+      "exact": 2020,
+      "tag_correct": 2151,
+      "joint": 2001,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 830,
+      "tag_accuracy": 0.9912442396313365,
+      "joint_recall": 0.9212707182320442
+    },
+    "en": {
+      "screens": 24,
+      "predictions": 542,
+      "extras": 52,
+      "labels": 492,
+      "matched": 490,
+      "exact": 438,
+      "tag_correct": 489,
+      "joint": 437,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 304,
+      "tag_accuracy": 0.9979591836734694,
+      "joint_recall": 0.8882113821138211
+    },
+    "ru": {
+      "screens": 24,
+      "predictions": 541,
+      "extras": 49,
+      "labels": 492,
+      "matched": 492,
+      "exact": 444,
+      "tag_correct": 492,
+      "joint": 444,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 179,
+      "tag_accuracy": 1.0,
+      "joint_recall": 0.9024390243902439
+    },
+    "mixed": {
+      "screens": 24,
+      "predictions": 541,
+      "extras": 49,
+      "labels": 492,
+      "matched": 492,
+      "exact": 443,
+      "tag_correct": 492,
+      "joint": 443,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 244,
+      "tag_accuracy": 1.0,
+      "joint_recall": 0.9004065040650406
+    },
+    "all24": {
+      "screens": 24,
+      "predictions": 697,
+      "extras": 1,
+      "labels": 696,
+      "matched": 696,
+      "exact": 695,
+      "tag_correct": 678,
+      "joint": 677,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 103,
+      "tag_accuracy": 0.9741379310344828,
+      "joint_recall": 0.9727011494252874
+    }
+  },
+  "reference_languages": {
+    "ar": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "bn": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "cs": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "de": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 2,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "en": {
+      "labels": 882,
+      "matched": 880,
+      "exact": 803,
+      "tag_correct": 866,
+      "joint": 789,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 523,
+      "tag_accuracy": 0.9840909090909091,
+      "joint_recall": 0.8945578231292517
+    },
+    "es": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 6,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "fr": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 3,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "he": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 23,
+      "tag_correct": 24,
+      "joint": 23,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 0.9583333333333334
+    },
+    "hi": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "id": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 1,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "it": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 4,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "ja": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "ko": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "nl": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 7,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "pl": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "pt": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 20,
+      "joint": 20,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 7,
+      "tag_accuracy": 0.8333333333333334,
+      "joint_recall": 0.8333333333333334
+    },
+    "ro": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "ru": {
+      "labels": 762,
+      "matched": 762,
+      "exact": 690,
+      "tag_correct": 762,
+      "joint": 690,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 271,
+      "tag_accuracy": 1.0,
+      "joint_recall": 0.905511811023622
+    },
+    "sv": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 2,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "th": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "tr": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 2,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "uk": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "vi": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 24,
+      "joint": 24,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 0,
+      "tag_accuracy": 1.0,
+      "joint_recall": 1.0
+    },
+    "zh": {
+      "labels": 24,
+      "matched": 24,
+      "exact": 24,
+      "tag_correct": 23,
+      "joint": 23,
+      "und": 0,
+      "mul": 0,
+      "ambiguous": 2,
+      "tag_accuracy": 0.9583333333333334,
+      "joint_recall": 0.9583333333333334
+    }
+  },
+  "confusions": [
+    {
+      "reference": "en",
+      "predicted": "id",
+      "count": 7
+    },
+    {
+      "reference": "en",
+      "predicted": "ro",
+      "count": 6
+    },
+    {
+      "reference": "pt",
+      "predicted": "es",
+      "count": 4
+    },
+    {
+      "reference": "en",
+      "predicted": "it",
+      "count": 1
+    },
+    {
+      "reference": "zh",
+      "predicted": "ja",
+      "count": 1
+    }
+  ],
+  "frequent_wrong_tags_on_exact_text": [
+    {
+      "reference": "en",
+      "predicted": "id",
+      "text": "Edit label",
+      "count": 6
+    },
+    {
+      "reference": "en",
+      "predicted": "ro",
+      "text": "Localized labels",
+      "count": 6
+    },
+    {
+      "reference": "en",
+      "predicted": "it",
+      "text": "Piano score",
+      "count": 1
+    },
+    {
+      "reference": "pt",
+      "predicted": "es",
+      "text": "Imprimir esta página",
+      "count": 1
+    },
+    {
+      "reference": "en",
+      "predicted": "id",
+      "text": "Invite a member",
+      "count": 1
+    },
+    {
+      "reference": "pt",
+      "predicted": "es",
+      "text": "Editar o título",
+      "count": 1
+    },
+    {
+      "reference": "zh",
+      "predicted": "ja",
+      "text": "保存副本",
+      "count": 1
+    },
+    {
+      "reference": "pt",
+      "predicted": "es",
+      "text": "Buscar por nome",
+      "count": 1
+    },
+    {
+      "reference": "pt",
+      "predicted": "es",
+      "text": "Ordenar por data",
+      "count": 1
+    }
+  ]
+}

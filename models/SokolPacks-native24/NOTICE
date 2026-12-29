@@ -1,0 +1,5 @@
+Sokol experimental local readers
+
+This research package contains the optional Sokol CJK, Indic and right-to-left readers.
+Training notices and source licenses are included in the licenses directory.
+No PP-OCR reader weights are included.

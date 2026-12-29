@@ -1,0 +1,202 @@
+{
+  "schema": "Sokol CTC OCR training supplement, nominal centers",
+  "usage": "training only",
+  "python": "3.14.10",
+  "macos": "27.2.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "seed": 250361,
+  "prior_match_report": {
+    "logical_targets": 220000,
+    "all_orders": 275000,
+    "previous": {
+      "cjk": {
+        "files": 240,
+        "rows": 1200000,
+        "exact_label_collisions": 0
+      },
+      "indic": {
+        "files": 240,
+        "rows": 1200000,
+        "exact_label_collisions": 0
+      },
+      "rtl": {
+        "files": 120,
+        "rows": 600000,
+        "exact_label_collisions": 0
+      }
+    }
+  },
+  "components": {
+    "NOTICE": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+    "CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+    "MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99",
+    "sample.py": "c8369542391a837c1fa361fa09e3d1c4a1ee5b874ea713ee57ec489c6b260cdd",
+    "fetch.py": "28c4845818bb5d19ce048d38d527d3af4e7d64fa88ba41366d81d18bd49226dc",
+    "pack.py": "e47bb233666f898cda85a5e5568b3547b47ce3eaed3f8fc2949625381ed8b4aa",
+    "render.m": "59021c63153d27a9e1f1240ef67c4ddb0f2b25fa180518489db0c2dd2299fa9b"
+  },
+  "prior_file_manifest_sha256": "afd9305b271f80045cc1f7c2adc107e0cf6dbd228eb6fe78f750e5446f052b5e",
+  "packed_inventory_sha256": "9aed7445855dd447946bc943db6d28cf3c21cfd315647a05495bc0963b179665",
+  "packed": {
+    "sources.json": 40515,
+    "MIT-Microsoft": 1141,
+    "NOTICE": 1116,
+    "README.md": 4248,
+    "inventory.json": 10298,
+    "CC0-1.0": 6556
+  },
+  "packed_bytes": 1801941064,
+  "alphabet_sha256": {
+    "cjk": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+    "indic": "0d717bbeee7d7634d4cefeeddc7059a6cb2fd9d76bf2a60f7fa63e7a75e0fb98",
+    "rtl": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee"
+  },
+  "summary": {
+    "cjk": {
+      "rows": 75000,
+      "train": 74280,
+      "languages": {
+        "zh": 25000,
+        "ko": 25000,
+        "ja": 25000
+      },
+      "source_types": {
+        "sentences": 39595,
+        "encyclopedia": 10370,
+        "docs": 25035
+      },
+      "text_types": {
+        "line": 22090,
+        "excerpt": 49843,
+        "fragment": 3067
+      },
+      "styles": {
+        "body": 17295,
+        "accent": 5805,
+        "weight": 5798,
+        "shadow": 5850,
+        "justified": 5755,
+        "rule": 5689,
+        "paper": 5787,
+        "small": 5709,
+        "spacing": 5839,
+        "paper-justify": 5806,
+        "link": 5667
+      },
+      "origins_sha256": "bf4c9576fa82b992f3f5aa56468bfdcd74dfdd2ab489e425efa208ba7babb778",
+      "decoded_rows": 75000,
+      "width_px_min_median_max": [
+        68,
+        292.0,
+        850
+      ],
+      "width_px_mean": 318.671,
+      "codepoints": 1090835,
+      "center_entries": 1090835,
+      "distinct_codepoints": 5942,
+      "unsupported_codepoints": 0,
+      "insufficient_frame_count": 0,
+      "changed_files": [],
+      "shards": 15
+    },
+    "indic": {
+      "rows": 75000,
+      "train": 74280,
+      "languages": {
+        "hi": 25000,
+        "bn": 25000,
+        "th": 25000
+      },
+      "source_types": {
+        "docs": 20103,
+        "encyclopedia": 9252,
+        "sentences": 45645
+      },
+      "text_types": {
+        "excerpt": 47381,
+        "line": 27616,
+        "fragment": 3
+      },
+      "styles": {
+        "rule": 5691,
+        "body": 17093,
+        "spacing": 5805,
+        "link": 5695,
+        "weight": 5848,
+        "accent": 5801,
+        "shadow": 5648,
+        "paper": 5888,
+        "small": 5870,
+        "justified": 5768,
+        "paper-justify": 5893
+      },
+      "origins_sha256": "27d634bb7bb46a90f7e18d3d78328c505986a16f85277f896c5db134ae6fd12b",
+      "decoded_rows": 75000,
+      "width_px_min_median_max": [
+        43,
+        250.0,
+        951
+      ],
+      "width_px_mean": 260.074,
+      "codepoints": 2076400,
+      "center_entries": 2076400,
+      "distinct_codepoints": 301,
+      "unsupported_codepoints": 0,
+      "insufficient_frame_count": 0,
+      "changed_files": [],
+      "shards": 15
+    },
+    "rtl": {
+      "rows": 50000,
+      "train": 49520,
+      "languages": {
+        "he": 25000,
+        "ar": 25000
+      },
+      "source_types": {
+        "docs": 22036,
+        "sentences": 27964
+      },
+      "text_types": {
+        "excerpt": 36824,
+        "line": 13114,
+        "fragment": 62
+      },
+      "styles": {
+        "justified": 3886,
+        "body": 11669,
+        "paper-justify": 3900,
+        "accent": 3769,
+        "paper": 3840,
+        "shadow": 3870,
+        "small": 3790,
+        "link": 3767,
+        "weight": 3912,
+        "rule": 3755,
+        "spacing": 3842
+      },
+      "origins_sha256": "26fbb54cdef8e894baaa7725cebb68162b133fc7198aed319542ba620c991e1d",
+      "decoded_rows": 50000,
+      "width_px_min_median_max": [
+        29,
+        207.0,
+        809
+      ],
+      "width_px_mean": 229.813,
+      "codepoints": 1161397,
+      "center_entries": 1161397,
+      "distinct_codepoints": 206,
+      "unsupported_codepoints": 0,
+      "insufficient_frame_count": 0,
+      "changed_files": [],
+      "shards": 10
+    }
+  },
+  "filters": {
+    "ctc_too_long": 1716
+  },
+  "unique_visual_labels": 200000,
+  "unique_raster_hashes": 200000,
+  "labels_sha96_sha256": "85f940c091bdfd93a47eef56d5acd55a4ba7aee81ebee1752fb1a8c6419ab7a3"
+}

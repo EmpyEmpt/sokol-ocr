@@ -1,0 +1,12 @@
+x	y	width	height	text
+245	8	158	16	fieldbook — zsh — 80×11
+9	40	306	15	fieldbook % git status --short --branch
+9	57	259	15	## map-legend...origin/map-legend
+16	74	205	15	M Sources/Map/Legend.swift
+9	91	165	15	?? Notes/проверка.txt
+9	108	212	15	fieldbook % git diff --stat
+16	125	377	15	Sources/Map/Legend.swift | 18 ++++++++++++------
+16	142	377	15	1 file changed, 12 insertions(+), 6 deletions(-)
+9	159	118	15	fieldbook % pwd
+9	176	188	15	/Volumes/Atlas/fieldbook
+9	193	87	15	fieldbook %

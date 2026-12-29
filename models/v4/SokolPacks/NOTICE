@@ -1,0 +1,12 @@
+Sokol experimental local readers
+
+This research package contains the optional Sokol CJK, Indic and right-to-left readers.
+Training notices and source licenses are included in the licenses directory.
+No PP-OCR reader weights are included.
+
+The readers start from Sokol replay24. See sources.json for the selected
+checkpoints, training runs and per-reader digests. Source notices under licenses/
+apply to training materials. In NOTICE-supplement, CC0-1.0 and sources.json
+refer to supplement-CC0-1.0 and supplement-sources.json. MIT-Microsoft covers
+the translated documentation. In NOTICE-web, sources.json means web-sources.json.
+No source images, source text collections or fonts are distributed here.

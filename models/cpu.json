@@ -1,0 +1,7 @@
+{
+  "step": 311500,
+  "checkpoint_sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+  "files": {
+    "models/sokol.bin": "38accd63260178327f4e654a23272e414fc406c73690daa55239909bab1a2729"
+  }
+}

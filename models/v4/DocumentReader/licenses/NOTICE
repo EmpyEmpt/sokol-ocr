@@ -1,0 +1,17 @@
+Sokol optional document reader
+
+The [ScreenParse dataset from the Docling project](https://huggingface.co/datasets/docling-project/screenparse)
+is pinned to revision
+[`bc0113f94e262ac39bf881c60547a09b5b4e4462`](https://huggingface.co/datasets/docling-project/screenparse/tree/bc0113f94e262ac39bf881c60547a09b5b4e4462).
+The [upstream dataset card](https://huggingface.co/datasets/docling-project/screenparse/blob/bc0113f94e262ac39bf881c60547a09b5b4e4462/README.md)
+lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The
+preparation below extracts PNGs, filters overlapping pages, normalizes labels
+and changes the annotation format. Preserve this attribution and change
+description. Web pages can depict third-party material or personal data.
+Keep screenshots, source archives, text, page-level receipts and derived
+training data private. Never follow URLs embedded in the data.
+
+The derived line crops informed training. No source pages are included.
+Additional synthetic UI, scene and prose labels use Android, Chromium, Unicode CLDR, Babel and CC0 Tatoeba inputs.
+See NOTICE-win2 and NOTICE-win3. In the latter, sources.json is win3-sources.json.
+Browser training credits appear in NOTICE-web. Its sources.json is web-sources.json.

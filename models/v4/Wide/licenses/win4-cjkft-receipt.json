@@ -1,0 +1,147 @@
+{
+  "family": {
+    "cjk": {
+      "statistics": {
+        "columns": 41443004,
+        "inline": 66740,
+        "latin_mixed": 82421,
+        "native_height": 3235284,
+        "rows": 150000,
+        "scalars": 2252792,
+        "short": 16560,
+        "small": 55867,
+        "train": 148560
+      },
+      "languages": {
+        "ja": 45000,
+        "ko": 45000,
+        "tw": 22500,
+        "zh": 37500
+      },
+      "origins": {
+        "assembled": 115617,
+        "commonvoice": 7567,
+        "documentation": 19372,
+        "ui": 7444
+      },
+      "domains": {
+        "body": 2063,
+        "caption": 1017,
+        "document": 31303,
+        "files": 1545,
+        "metrics": 1982,
+        "navigation": 967,
+        "punctuation": 2117,
+        "rare_term": 83261,
+        "technical": 24088,
+        "ui": 1657
+      },
+      "styles": {
+        "adjacent": 13493,
+        "keycap": 8888,
+        "micro": 18090,
+        "natural": 36143,
+        "paper": 10414,
+        "selected": 7559,
+        "shadow": 7531,
+        "soft": 10415,
+        "texture": 8977,
+        "thin": 7401,
+        "tracking": 5974,
+        "underline": 9038,
+        "weight": 6077
+      },
+      "faces": {
+        "YuGothB.ttc:0": 5398,
+        "YuGothB.ttc:1": 5272,
+        "YuGothB.ttc:2": 5245,
+        "YuGothL.ttc:0": 5476,
+        "YuGothL.ttc:1": 5336,
+        "YuGothM.ttc:0": 5294,
+        "YuGothM.ttc:1": 5383,
+        "YuGothR.ttc:0": 5188,
+        "YuGothR.ttc:1": 5346,
+        "malgun.ttf:0": 22401,
+        "malgunbd.ttf:0": 22363,
+        "malgunsl.ttf:0": 22092,
+        "msgothic.ttc:0": 5283,
+        "msgothic.ttc:1": 5240,
+        "msgothic.ttc:2": 5326,
+        "msjh.ttc:0": 5392,
+        "msjh.ttc:1": 5302,
+        "msjhbd.ttc:0": 5405,
+        "msjhbd.ttc:1": 5409,
+        "msjhl.ttc:0": 5409,
+        "msjhl.ttc:1": 5391,
+        "msyh.ttc:0": 6781,
+        "msyh.ttc:1": 6718,
+        "msyhbd.ttc:0": 6735,
+        "msyhbd.ttc:1": 6704,
+        "msyhl.ttc:0": 6821,
+        "msyhl.ttc:1": 6642,
+        "simsun.ttc:0": 6678,
+        "simsun.ttc:1": 6710
+      },
+      "rejected": {
+        "unsupported": 7
+      },
+      "training_by_locale": {
+        "ko": 44570,
+        "zh": 37138,
+        "tw": 22284,
+        "ja": 44568
+      },
+      "subset_counts": {
+        "cjk_punctuation": 17138,
+        "short_3_to_16": 103850,
+        "multi_face": 66740,
+        "native_digits": 234,
+        "small_raster": 55867,
+        "bold": 43276,
+        "italic": 0,
+        "bidi_reordered": 0,
+        "windows_cleartype_requested": 0
+      },
+      "geometry": {
+        "min_width": 80,
+        "max_width": 1024,
+        "mean_width": 276.28669333333335,
+        "min_length": 3,
+        "max_length": 32,
+        "mean_length": 15.018613333333333
+      },
+      "pairs": {
+        "first": 53100,
+        "last": 53129,
+        "rows": 150000,
+        "training": 148560,
+        "reserved": 1440,
+        "bytes": 1335940848,
+        "distinct_symbols": 5863,
+        "alphabet_symbols": 8191
+      },
+      "novelty": {
+        "digit_runs_collapsed_to_zero": 149608,
+        "training_digit_runs_collapsed_to_zero": 148177,
+        "training_distinct_symbols": 5859,
+        "prior_overlap": 0
+      }
+    }
+  },
+  "raster_sha128_count": 150000,
+  "unique_target_normalized_sha96": 150000,
+  "logical_or_visual_keys": 150000,
+  "training_keys": 148560,
+  "reserved_keys": 1440,
+  "shared_training_reserved": 0,
+  "opaque_exclusion_lists": 10,
+  "opaque_exclusion_hits_after_selection": 0,
+  "manifest_sha256": "6e9698d1316f067e9e6eeeeb0fc7c7a3523ca4b5a8ef4d6039f27577f4cdc5f2",
+  "bytes": 1335940848,
+  "training_rows": 148560,
+  "reserved_rows": 1440,
+  "centers": "Nominal equal advances. Set center loss to zero.",
+  "labels": "NFC logical except ICU visual order on right-to-left rows.",
+  "normalization": "NFKC and casefold, then remove non-word characters and underscore.",
+  "unicode": "16.0.0"
+}

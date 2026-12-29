@@ -1,0 +1,566 @@
+{
+  "cjk": {
+    "additional_notices": {
+      "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "NOTICE-supplement": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+      "NOTICE-training-files": "ee652f29f828591ffe8cd3c43d355e14a65e04f92980207229b7a1082c520587",
+      "NOTICE-web": "cde4a0c714dcf9785642ad433543da8ff3df1dd01165a5ac829fb07d0130bfef",
+      "PHOTOS.txt": "ae59e269906355cb4ac23222bc16ec95b9e82e2884a6d0b39f4cc572c41c2ba8",
+      "cjk-windows-receipt.json": "0097672f5edaf35b28425825bd24cc0b8ee1be84109b61fc7d4acf11b9372d64",
+      "css-LICENSE": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+      "en-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ja-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ko-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "nvidia-NOTICE": "9914ea13a41e78f23fa9278f4e080cd47caf524e8208c8ec512164152f01fc5b",
+      "nvidia-SOURCE.md": "4e39811b7105c1101b472917fde0a1c5e0a23d244e100954f4eb17128315d962",
+      "scene-lines-receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement-CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+      "supplement-receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "supplement-sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99",
+      "textmuss-NOTICE": "038fb39c1d26a893cc44f19aaf69fa2de40253100b70d2446eb46f013408b9d6",
+      "textmuss-SOURCE.md": "069a0efeef91b1b91759f85e1739e018910b330bda6f5d839fc26b2d9e58604e",
+      "web-receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8",
+      "web-sources.json": "93011f613e872d7ef165040562bd94412820b15b47cb985983e6762546161076"
+    },
+    "additional_sources": {
+      "cjk/receipt-windows.json": "0097672f5edaf35b28425825bd24cc0b8ee1be84109b61fc7d4acf11b9372d64",
+      "scene_lines_receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement/receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "web/receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8"
+    },
+    "branch": "printCJK",
+    "checkpoint_sha256": "b6990062f3184b1f964921c1ca742f550f1dc9510e37876bce14065f8b715559",
+    "coreml_receipt_sha256": "26f4afe115ad88c146f880a035a5dbf2acf5e14cf8daa6069a90d8d93d8e6af2",
+    "files": {
+      "sokol-cjk.json": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+      "sokol-cjk.mlpackage/Data/com.apple.CoreML/model.mlmodel": "c98fa2bc95a84f0fdc766d1611cac4dccf2204ff13c62c40f296d0254ce17dd4",
+      "sokol-cjk.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "03994618e4b1f6f593054ce308c87c3bb7c464efa490d8bfe9f51de4db7c314d",
+      "sokol-cjk.mlpackage/Manifest.json": "1608ee44343a4ac69caaded5a9db55d72682419a0cc925a6585cd4d5385b1304"
+    },
+    "initial_checkpoint_sha256": "c20e21570cdf4095b8d28337243c3c299530c640ca07eb07d3ffd93dcd32c056",
+    "name": "sokol-cjk",
+    "packed_batch": 1,
+    "starting_model": {
+      "branch": "wjpRetain",
+      "checkpoint_sha256": "c20e21570cdf4095b8d28337243c3c299530c640ca07eb07d3ffd93dcd32c056",
+      "step": 342600
+    },
+    "step": 351800,
+    "training": {
+      "command": "SOKOL_NARROW_SHARDS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True SOKOL_NVRTC_CACHE=$PWD/cache/sm80 SOKOL_FAST_SHARDS=1 python3 -u -B training/document_train.py --host-stage --tail-padding 24 --packed-muon --auxiliary none --head mma:base2 --fused-stem --fast-conv3 --fast-context --fast-residual --context-moments --augmenter fused --pool --bucket-step 16 --log 500 --fast-bn --ctc auto --capture-after 1 --direct-capture --batch 2896 --max-columns 741376 --init models/training/cjk-342600.pt --data data/cjkmore data/cjkpages data/cjklines data/wjp curated/ja curated/ko curated/zh0 curated/zh_hant curated/Chinese curated/Japanese curated/Korean --replay data/cjk --replay-fraction 0.69 --steps 9200 --snapshot 4600 --warmup 460 --lr 6.4e-05 --new-lr-mult 1.15 --muon-lr-mult 0.70 --ema-ratio 1.6 --stats-ratio 0.35 --augment 0.62 --scene-aug 0.028 --dev-lines 3072 --seed 1925 --out runs/printCJK --stem-covariance --fast-dense --spatial-moments --spatial-pair --context-pair --joint-forks --document-prob .15 --document-strength .9",
+      "coverage": {
+        "current_stop": 9200,
+        "ordered_sha256": "6a63b17a752336e4c5d6b76b4a06b9925996057e29ad9b9989719499fda78ce3",
+        "planned_distinct": 3032415,
+        "planned_exposures": 19883840,
+        "planned_replay": 13719822,
+        "planned_steps": 9200,
+        "required_steps": 1416
+      },
+      "document_plan": {
+        "exposures": 19883840,
+        "slot_fraction": 0.14993311151165972,
+        "slots": 2981246
+      },
+      "inputs": {
+        "curated/Chinese": {
+          "curated_receipt_sha256": "e76a4e666fda2890b5d0808c2bd7a838b6d245553b3dbfdb447ac9c2e5531381",
+          "eligible": 114480,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "2272368bb5ed192432d462416c6122b42d4e7d8cea568030a5fc94ec0e74cc56",
+          "reserved": 5520,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "1a44a4b0c0f61f4672eacc8e0c638b07c293df66319fde844aa16b2b761f2a90",
+          "sha256_by_filename_digest": "ad4ca849ab0b6043261861e290a915d45e902ffd0ef9add942864508ed91550c",
+          "source": "Chinese/data.mdb",
+          "source_sha256": "774f731ccb64e79eaae496b873f5baa98e7a8e21d76adab94be68202f68861ae"
+        },
+        "curated/Japanese": {
+          "curated_receipt_sha256": "923da240e51577adcb808bccaa61a491bbde3b0339ffac6ffc8589554a3d88e0",
+          "eligible": 199108,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "d8aafc6cc37a23076b23eb87b7b0e27cf104b52dd4557cc6ac0083c24a02684b",
+          "reserved": 5136,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "be017471b212199cef7b549ffbf2de77b2ab9fc5994d33fa29d4c8d3d9f0b09e",
+          "sha256_by_filename_digest": "0779de3eb7ea76ded6c29950b82ac6553e78ddf42aa5f8249d965cb213473e5c",
+          "source": "Japanese/data.mdb",
+          "source_sha256": "28afd494db7b892829f00e71d446affdff98d6ddb438f6842328ed9ec6dc0bc5"
+        },
+        "curated/Korean": {
+          "curated_receipt_sha256": "b514c6092e17189553abf3e74014cd766a64eb3dbd573a570d0c1ab8e581cf34",
+          "eligible": 119940,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "44fba1f5e66470c948dd4e49970a3cc2667aece2a1631f445beaba353c199250",
+          "reserved": 3936,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "24347715d56765935c31f71b892a419acae688b4e802e9770345cdc16da1008e",
+          "sha256_by_filename_digest": "e156fd0f4b6396d89173a030bb6b025926e383fd57c3135f14c6c0066b0d1983",
+          "source": "Korean/data.mdb",
+          "source_sha256": "be120816003ba6a223e9cbcb766c1522d486c04fdd76917cb867f32c8ee88b69"
+        },
+        "curated/ja": {
+          "curated_receipt_sha256": "c52da3cb58d1070c86833f066d1ae546f91936249915e51c4a227dbd59f3f648",
+          "eligible": 236157,
+          "provider": "nvidia",
+          "raw_receipt_sha256": "c61662ff046698703a5558d871fcefce2c129059d4c15736a40105b09dd3bc56",
+          "reserved": 3024,
+          "revision": "69696a1cc543ef3a0f8e9892a89c17293e915263",
+          "selection_sha256": "6ea24a7c166a7e7469b4c07a90126609b84b706a6bfce8acc8035c17bdfffa19",
+          "sha256_by_filename_digest": "a3f2af0f641243cd3c1ac34d5e6ad27ca46891774bee8ccd2e7b14efabad4960",
+          "source": "ja/train/train_000.h5",
+          "source_sha256": "4cef69717c9fa0e8e9aaddb25f6cc86f8bb15aa24db87c8ab4e69b5e1141bca4"
+        },
+        "curated/ko": {
+          "curated_receipt_sha256": "96462e55e856e451e1fcfc0937b91a395db0bcaf8c1a34a2d17a1c7b051a1175",
+          "eligible": 275385,
+          "provider": "nvidia",
+          "raw_receipt_sha256": "c1fb52b0ac06d2a51583f562c96cabd405d68b91c44534ee9432ac76038dc9c3",
+          "reserved": 3744,
+          "revision": "69696a1cc543ef3a0f8e9892a89c17293e915263",
+          "selection_sha256": "476f68e394379e80954686c77966ccc5516f4df0f22c5b007075a8b2716e9aca",
+          "sha256_by_filename_digest": "d305a8ca41c01441b2773242aaa9a890484f9eaa3c8d2e4c4c92db606c72ae23",
+          "source": "ko/train/train_000.h5",
+          "source_sha256": "3047824fece545323e54f825ce8305b2f82a961c4438f8bb3dbf8b67ef13f417"
+        },
+        "curated/zh0": {
+          "curated_receipt_sha256": "1ad424f2865b00e499fce353538c14d6a458429f77e2bad02b66682af048b602",
+          "eligible": 219480,
+          "provider": "nvidia",
+          "raw_receipt_sha256": "aef236bcc29e815af1f31f4ab773be901bcccebd19b78d89b9fb314e2ef91865",
+          "reserved": 3168,
+          "revision": "69696a1cc543ef3a0f8e9892a89c17293e915263",
+          "selection_sha256": "65e9fb8821e8a1b7ee976c06f8f62324cb732aa752f5df372eec5c6651114f00",
+          "sha256_by_filename_digest": "7ac60a5a2f338e039def032f101f7b81c823cd3d96e2705524ec41e0a14b8558",
+          "source": "zh_hans/train/train_000.h5",
+          "source_sha256": "4944d21527ad546ffe2228d9aa2b3dd0ece45ae725307d18322ebdb4392b11dc"
+        },
+        "curated/zh_hant": {
+          "curated_receipt_sha256": "d5c8eb3d447635d46eee5733d17f059c1c937ea9c85b560c558ec2628fe1ee7c",
+          "eligible": 241735,
+          "provider": "nvidia",
+          "raw_receipt_sha256": "6c9f8ac2ab9b64df8fa6e1366ed7793826d2624433db4ef09c19ca9facd20f5d",
+          "reserved": 3120,
+          "revision": "69696a1cc543ef3a0f8e9892a89c17293e915263",
+          "selection_sha256": "06d7ffd5fa125e772d8a7ced9c75dce4970ebe72fc0c8a4d0b3485fe80ace432",
+          "sha256_by_filename_digest": "f7e8a25bb374cd651370e081c82f7e861e2abbc8552709c85e7fdafe035aefe7",
+          "source": "zh_hant/train/train_000.h5",
+          "source_sha256": "823ad054f46709285cb4f6ec6eab0091e3b468342caf862bc63cd698a9ad7bdd"
+        },
+        "data/cjk": {
+          "bytes": 11311501072,
+          "files_sha256": "09982ae12b59c352cb9b84e9aaffd6a3170540cef72253013fe303cfe91576d5",
+          "first": 9000,
+          "last": 9239,
+          "pairs": 240
+        },
+        "data/cjklines": {
+          "bytes": 338934280,
+          "files_sha256": "4b1d4db3b33c4fbe6246c852681a6af6550200ce505ba06cd283fce9a73bbb72",
+          "first": 22039,
+          "last": 22046,
+          "pairs": 8
+        },
+        "data/cjkmore": {
+          "bytes": 770241514,
+          "files_sha256": "8961b2c6dbfd12a2ecba458667ae7f065decceb51430bdec8923d5cb9fa53f27",
+          "first": 25000,
+          "last": 25014,
+          "pairs": 15
+        },
+        "data/cjkpages": {
+          "bytes": 34042627,
+          "files_sha256": "2185d14a2985c105318256710f8b45c110a6ab011560c8d763deb408d14d86da",
+          "first": 23000,
+          "last": 23001,
+          "pairs": 2
+        },
+        "data/wjp": {
+          "bytes": 2621461090,
+          "files_sha256": "2291fbf180bb9cd81f1d10e0cc2890b7fd53fec5a53c3135c44516ed5571b196",
+          "first": 27000,
+          "last": 27063,
+          "pairs": 64
+        }
+      }
+    },
+    "training_data": "training/cjk/README.md",
+    "training_data_receipt_sha256": "99069107a8af384d79883ef6885815b9f9635febb1c1f55ba07712c5258ee6aa"
+  },
+  "indic": {
+    "additional_notices": {
+      "MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "NOTICE-supplement": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+      "NOTICE-training-files": "ee652f29f828591ffe8cd3c43d355e14a65e04f92980207229b7a1082c520587",
+      "NOTICE-web": "cde4a0c714dcf9785642ad433543da8ff3df1dd01165a5ac829fb07d0130bfef",
+      "NOTICE-win4": "6086bdfe54e267b80bcf73f3342163d50c463e34bf4f2387cb72be6c204b984b",
+      "NOTICE-win5": "6086bdfe54e267b80bcf73f3342163d50c463e34bf4f2387cb72be6c204b984b",
+      "PHOTOS.txt": "ae59e269906355cb4ac23222bc16ec95b9e82e2884a6d0b39f4cc572c41c2ba8",
+      "cjk-windows-receipt.json": "0097672f5edaf35b28425825bd24cc0b8ee1be84109b61fc7d4acf11b9372d64",
+      "css-LICENSE": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+      "en-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ja-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ko-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "scene-lines-receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement-CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+      "supplement-receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "supplement-sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99",
+      "textmuss-NOTICE": "038fb39c1d26a893cc44f19aaf69fa2de40253100b70d2446eb46f013408b9d6",
+      "textmuss-SOURCE.md": "069a0efeef91b1b91759f85e1739e018910b330bda6f5d839fc26b2d9e58604e",
+      "web-receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8",
+      "web-sources.json": "93011f613e872d7ef165040562bd94412820b15b47cb985983e6762546161076",
+      "win4-receipt.json": "51f67a1308ad3a70127b3e85c22e1d703d0a9892c4d0e8f0f901b4eb8e5e2933",
+      "win4-shards.sha256": "a0d4588429c2c9bc4c12e4f03c0070e52ef3aac359fc94f6848486f91564bb03",
+      "win4-sources.json": "f99dd098982d9d8b4684ed5da595b56cf2991b23fd616903473b654dd0056eeb",
+      "win5-receipt.json": "230faa988ad57d02d975827b5ee7309f822151f45c3479de378c09ecf5856752",
+      "win5-shards.sha256": "e682a6519a3bcbecb0b3e4431a902474cd73cc13d4c9cea408caf186fdd81466",
+      "win5-sources.json": "d4df31ad0a221fd9dc090ca69d7fc0f420c9d52666b6a48acd5f2608bcceb6b1"
+    },
+    "additional_sources": {
+      "scene_lines_receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement/receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "web/receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8"
+    },
+    "branch": "edgeIND",
+    "checkpoint_sha256": "0745a198c2080c1a5423be89d58fafeb311eef80a9618e61e2326721055d3969",
+    "coreml_receipt_sha256": "8bcffd8ec532469f5c6f6c4b974ee4e057b86557dc44e949413b6b824b6215fa",
+    "files": {
+      "sokol-indic.json": "0d717bbeee7d7634d4cefeeddc7059a6cb2fd9d76bf2a60f7fa63e7a75e0fb98",
+      "sokol-indic.mlpackage/Data/com.apple.CoreML/model.mlmodel": "9188fb1a40b37f455d2502f42268ae75ab159194d90e769db3591df7bff7f338",
+      "sokol-indic.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "cafa65e2f8bd633f545e4e4ee3d6b0ba6f1822785b3f89007c31b97e52a9436c",
+      "sokol-indic.mlpackage/Manifest.json": "19816d2164eaa846996772c11a1962f7171939baae66221280f726baa9f74179"
+    },
+    "initial_checkpoint_sha256": "7399c31d251751f6e2ae0ade02065e0483f908ced6cec947e684f0f7c37a7150",
+    "name": "sokol-indic",
+    "packed_batch": 1,
+    "parents": [
+      {
+        "branch": "printIND",
+        "checkpoint_sha256": "e924452a0c891c3a2b1743fcba8c73617510f3ed30fd79a69322931f9a6eae68",
+        "step": 317500
+      }
+    ],
+    "starting_model": {
+      "branch": "indicCover",
+      "checkpoint_sha256": "7399c31d251751f6e2ae0ade02065e0483f908ced6cec947e684f0f7c37a7150",
+      "step": 309900
+    },
+    "step": 322900,
+    "training": {
+      "ancestor": {
+        "additional_notices": {
+          "NOTICE-win4": "6086bdfe54e267b80bcf73f3342163d50c463e34bf4f2387cb72be6c204b984b",
+          "textmuss-NOTICE": "038fb39c1d26a893cc44f19aaf69fa2de40253100b70d2446eb46f013408b9d6",
+          "textmuss-SOURCE.md": "069a0efeef91b1b91759f85e1739e018910b330bda6f5d839fc26b2d9e58604e",
+          "win4-receipt.json": "51f67a1308ad3a70127b3e85c22e1d703d0a9892c4d0e8f0f901b4eb8e5e2933",
+          "win4-shards.sha256": "a0d4588429c2c9bc4c12e4f03c0070e52ef3aac359fc94f6848486f91564bb03",
+          "win4-sources.json": "f99dd098982d9d8b4684ed5da595b56cf2991b23fd616903473b654dd0056eeb"
+        },
+        "branch": "printIND",
+        "checkpoint_sha256": "e924452a0c891c3a2b1743fcba8c73617510f3ed30fd79a69322931f9a6eae68",
+        "initial_checkpoint_sha256": "7399c31d251751f6e2ae0ade02065e0483f908ced6cec947e684f0f7c37a7150",
+        "step": 317500,
+        "training": {
+          "command": "SOKOL_NARROW_SHARDS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True SOKOL_NVRTC_CACHE=$PWD/cache/sm80 SOKOL_FAST_SHARDS=1 python3 -u -B training/document_train.py --host-stage --tail-padding 24 --packed-muon --auxiliary none --head standard --fused-stem --fast-conv3 --fast-context --fast-residual --context-moments --augmenter fused --pool --bucket-step 16 --log 500 --fast-bn --ctc auto --capture-after 1 --direct-capture --batch 1504 --max-columns 385024 --init models/training/indic-309900.pt --alphabet training/indic/alphabet.json --shared-prefix 96 --data new/win4/indic curated/Hindi curated/Bangla curated/Thai data/indicmore data/indicpages data/indiclines --replay data/indic --replay-fraction 0.67 --steps 7600 --snapshot 3800 --warmup 160 --lr 6e-05 --new-lr-mult 1.15 --muon-lr-mult 0.6 --ema-ratio 1.4 --stats-ratio 0.4 --augment 0.63 --scene-aug 0.028 --dev-lines 3072 --seed 1922 --out runs/printIND --document-prob .15 --document-strength .9",
+          "coverage": {
+            "current_stop": 7600,
+            "ordered_sha256": "8e1e9736da99e11db23507985397cf487c0c6ca2ef2a340c82e673cad3e45799",
+            "planned_distinct": 2074290,
+            "planned_exposures": 10357648,
+            "planned_replay": 6939679,
+            "planned_steps": 7600,
+            "required_steps": 1535
+          },
+          "document_plan": {
+            "exposures": 10357648,
+            "slot_fraction": 0.15020157085855784,
+            "slots": 1555735
+          },
+          "inputs": {
+            "curated/Bangla": {
+              "curated_receipt_sha256": "16b1f0bc6ffb37a3a54b625dce067bfd2702f07ffd85710021eb21b079dfd95f",
+              "eligible": 207922,
+              "provider": "textmuss",
+              "raw_receipt_sha256": "b34e6716fe9b8916ac1af371d5defec148a8d2df779c14a1944d50a8470cbf94",
+              "reserved": 6336,
+              "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+              "selection_sha256": "c912a060e47bfd8009fe24a3247c393e946e5171480a37e29e6e00eb8a74039f",
+              "sha256_by_filename_digest": "53070cb5103fb69d16219afa1314a768216774b5d76ee6802e42d3e741e85542",
+              "source": "Bangla/data.mdb",
+              "source_sha256": "c43eb30ff12d3f68fd5af17f51068d9216ea6527555c59d976a741d6ebb27e07"
+            },
+            "curated/Hindi": {
+              "curated_receipt_sha256": "547f6e618a2f2d1187bb0e0309616822e84ff5a010e6235b1f604095a3f904d2",
+              "eligible": 138696,
+              "provider": "textmuss",
+              "raw_receipt_sha256": "9bbb3704b43f611ef7811d023ace688b050fb512232c9e41aec1107f0dd6a8d0",
+              "reserved": 5088,
+              "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+              "selection_sha256": "a6e715b3353aa09ce3550828eff282ae7373d6b62b5b5ceff6c87e0ef630ee80",
+              "sha256_by_filename_digest": "67bd3993eba7e79fa431138711e2ea7809acc3cdc53435097e236d7b1683c85d",
+              "source": "Hindi/data.mdb",
+              "source_sha256": "9664c00f6fa37331ef9146b72f9e511397d2ce2eeee3417a2e34473d3c7656a7"
+            },
+            "curated/Thai": {
+              "curated_receipt_sha256": "a01939a9939b65310cd6fcf834dd0ce308875c5d1014770161b0094fed046746",
+              "eligible": 155945,
+              "provider": "textmuss",
+              "raw_receipt_sha256": "84beec1654cbf745b9c4fc7c5fe88318a48257d439f169afd39d3e3cd5b7bb21",
+              "reserved": 4656,
+              "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+              "selection_sha256": "7b2e0b8fc3e34a18716be0c679480aa7c01c16bbe9e265030d33c09e92d1a77e",
+              "sha256_by_filename_digest": "c12255911b646f725e6a192e88413dd5ea7a88a680a6516f6df1e71925220168",
+              "source": "Thai/data.mdb",
+              "source_sha256": "f683117417903e87decbce95e8d1c41244f19bf2876c1d70ebe28f94038a1ed7"
+            },
+            "data/indic": {
+              "bytes": 8573894017,
+              "files_sha256": "432b6cd276a06228b84fec19cb405d61d844e954d356512dc0e518b0ddb91596",
+              "first": 7000,
+              "last": 7239,
+              "pairs": 240
+            },
+            "data/indiclines": {
+              "bytes": 313605700,
+              "files_sha256": "28302e2b3048942c9b71a9ff48357ce3299067563835eef3e48ca06f4e4103a9",
+              "first": 22047,
+              "last": 22054,
+              "pairs": 8
+            },
+            "data/indicmore": {
+              "bytes": 634267873,
+              "files_sha256": "a24db769b5d9d98f24a66a75a205cf386e39cb0fe4f90e75b9dbbd84d98eb109",
+              "first": 26000,
+              "last": 26014,
+              "pairs": 15
+            },
+            "data/indicpages": {
+              "bytes": 34381080,
+              "files_sha256": "b83ba5950167f005b3e33ee946c5e724afaef744dc068ca412fbe2af3dfad1fd",
+              "first": 23000,
+              "last": 23001,
+              "pairs": 2
+            },
+            "new/win4/indic": {
+              "alphabet_symbols": 447,
+              "bytes": 1665551949,
+              "distinct_symbols": 329,
+              "first": 52000,
+              "last": 52052,
+              "reserved": 2544,
+              "rows": 265000,
+              "sha256_by_filename_digest": "14e40563fcf04286e070323b3d42d4bd4840f6ac892917808137b7e15fa81382",
+              "training": 262456
+            }
+          }
+        }
+      },
+      "command": "SOKOL_NARROW_SHARDS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True SOKOL_NVRTC_CACHE=$PWD/cache/sm80 SOKOL_FAST_SHARDS=1 python3 -u -B ghost/training/document_train.py --host-stage --tail-padding 24 --packed-muon --auxiliary none --head standard --fused-stem --fast-conv3 --fast-context --fast-residual --context-moments --augmenter fused --pool --bucket-step 16 --log 500 --fast-bn --ctc auto --capture-after 1 --direct-capture --batch 1504 --max-columns 385024 --init runs/printIND/sokol-317500.pt --alphabet training/indic/alphabet.json --shared-prefix 96 --data new/win5/hardindic new/win4/indic curated/Hindi curated/Bangla curated/Thai data/indiclines data/indicpages data/indicmore --replay data/indic --replay-fraction 0.6 --steps 5400 --snapshot 2700 --warmup 280 --lr 4.1e-05 --new-lr-mult 1.15 --muon-lr-mult 0.6 --ema-ratio 1.5 --stats-ratio 0.4 --augment 0.61 --scene-aug 0.013 --dev-lines 3072 --seed 1963 --out runs/edgeIND --auxiliary-weight 0.38 --document-prob .105 --document-strength .9",
+      "coverage": {
+        "current_stop": 5400,
+        "ordered_sha256": "02e3e6195558c0cfb0bf8953c36ec37e583d94cfba882fb8fe7d5b87c3fd244c",
+        "planned_distinct": 2297130,
+        "planned_exposures": 7414384,
+        "planned_replay": 4449067,
+        "planned_steps": 5400,
+        "required_steps": 1684
+      },
+      "document_plan": {
+        "exposures": 7414384,
+        "slot_fraction": 0.10502531295924247,
+        "slots": 778698
+      },
+      "inputs": {
+        "curated/Bangla": {
+          "curated_receipt_sha256": "16b1f0bc6ffb37a3a54b625dce067bfd2702f07ffd85710021eb21b079dfd95f",
+          "eligible": 207922,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "b34e6716fe9b8916ac1af371d5defec148a8d2df779c14a1944d50a8470cbf94",
+          "reserved": 6336,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "c912a060e47bfd8009fe24a3247c393e946e5171480a37e29e6e00eb8a74039f",
+          "sha256_by_filename_digest": "53070cb5103fb69d16219afa1314a768216774b5d76ee6802e42d3e741e85542",
+          "source": "Bangla/data.mdb",
+          "source_sha256": "c43eb30ff12d3f68fd5af17f51068d9216ea6527555c59d976a741d6ebb27e07"
+        },
+        "curated/Hindi": {
+          "curated_receipt_sha256": "547f6e618a2f2d1187bb0e0309616822e84ff5a010e6235b1f604095a3f904d2",
+          "eligible": 138696,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "9bbb3704b43f611ef7811d023ace688b050fb512232c9e41aec1107f0dd6a8d0",
+          "reserved": 5088,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "a6e715b3353aa09ce3550828eff282ae7373d6b62b5b5ceff6c87e0ef630ee80",
+          "sha256_by_filename_digest": "67bd3993eba7e79fa431138711e2ea7809acc3cdc53435097e236d7b1683c85d",
+          "source": "Hindi/data.mdb",
+          "source_sha256": "9664c00f6fa37331ef9146b72f9e511397d2ce2eeee3417a2e34473d3c7656a7"
+        },
+        "curated/Thai": {
+          "curated_receipt_sha256": "a01939a9939b65310cd6fcf834dd0ce308875c5d1014770161b0094fed046746",
+          "eligible": 155945,
+          "provider": "textmuss",
+          "raw_receipt_sha256": "84beec1654cbf745b9c4fc7c5fe88318a48257d439f169afd39d3e3cd5b7bb21",
+          "reserved": 4656,
+          "revision": "535c74f9035268718fe8d2f0368ffb3edfbcc811",
+          "selection_sha256": "7b2e0b8fc3e34a18716be0c679480aa7c01c16bbe9e265030d33c09e92d1a77e",
+          "sha256_by_filename_digest": "c12255911b646f725e6a192e88413dd5ea7a88a680a6516f6df1e71925220168",
+          "source": "Thai/data.mdb",
+          "source_sha256": "f683117417903e87decbce95e8d1c41244f19bf2876c1d70ebe28f94038a1ed7"
+        },
+        "data/indic": {
+          "bytes": 8573894017,
+          "files_sha256": "432b6cd276a06228b84fec19cb405d61d844e954d356512dc0e518b0ddb91596",
+          "first": 7000,
+          "last": 7239,
+          "pairs": 240
+        },
+        "data/indiclines": {
+          "bytes": 313605700,
+          "files_sha256": "28302e2b3048942c9b71a9ff48357ce3299067563835eef3e48ca06f4e4103a9",
+          "first": 22047,
+          "last": 22054,
+          "pairs": 8
+        },
+        "data/indicmore": {
+          "bytes": 634267873,
+          "files_sha256": "a24db769b5d9d98f24a66a75a205cf386e39cb0fe4f90e75b9dbbd84d98eb109",
+          "first": 26000,
+          "last": 26014,
+          "pairs": 15
+        },
+        "data/indicpages": {
+          "bytes": 34381080,
+          "files_sha256": "b83ba5950167f005b3e33ee946c5e724afaef744dc068ca412fbe2af3dfad1fd",
+          "first": 23000,
+          "last": 23001,
+          "pairs": 2
+        },
+        "new/win4/indic": {
+          "alphabet_symbols": 447,
+          "bytes": 1665551949,
+          "distinct_symbols": 329,
+          "first": 52000,
+          "last": 52052,
+          "reserved": 2544,
+          "rows": 265000,
+          "sha256_by_filename_digest": "14e40563fcf04286e070323b3d42d4bd4840f6ac892917808137b7e15fa81382",
+          "training": 262456
+        },
+        "new/win5/hardindic": {
+          "alphabet_symbols": 447,
+          "bytes": 1218635694,
+          "distinct_symbols": 326,
+          "first": 56000,
+          "last": 56044,
+          "reserved": 2160,
+          "rows": 225000,
+          "sha256_by_filename_digest": "102fc970b13f066b516c054cb5ad1942f4748212e1a71a0a7cdb120ba24fa243",
+          "training": 222840
+        }
+      }
+    },
+    "training_data": "training/indic/README.md",
+    "training_data_receipt_sha256": "dd29acc01e541a8b14652ffe68d45e25600f21e8624e80489884b37737839f2a"
+  },
+  "rtl": {
+    "additional_notices": {
+      "MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "NOTICE-supplement": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+      "NOTICE-training-files": "ee652f29f828591ffe8cd3c43d355e14a65e04f92980207229b7a1082c520587",
+      "NOTICE-web": "cde4a0c714dcf9785642ad433543da8ff3df1dd01165a5ac829fb07d0130bfef",
+      "PHOTOS.txt": "ae59e269906355cb4ac23222bc16ec95b9e82e2884a6d0b39f4cc572c41c2ba8",
+      "cjk-windows-receipt.json": "0097672f5edaf35b28425825bd24cc0b8ee1be84109b61fc7d4acf11b9372d64",
+      "css-LICENSE": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+      "en-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ja-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "ko-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+      "scene-lines-receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement-CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+      "supplement-receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "supplement-sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99",
+      "web-receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8",
+      "web-sources.json": "93011f613e872d7ef165040562bd94412820b15b47cb985983e6762546161076"
+    },
+    "additional_sources": {
+      "scene_lines_receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "supplement/receipt.json": "1779718977931853c461cef309dc278687dbda55ecededcd830b74f7150af9e0",
+      "web/receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8"
+    },
+    "branch": "scanRTL",
+    "checkpoint_sha256": "839246721858f4e1996ec874bff8ac034c5abb3edfd10236245fc022fb028cc7",
+    "coreml_receipt_sha256": "d17bee9ca834b80b42b82ecc1e956ca66bd8f61065d456c2a5dc40edd2757b4e",
+    "extra_training_data_receipt_sha256": "31c1f3484f8e50f22b80f40bc8a0028cbd40f9238d7b5a6e0002d308a5a3d809",
+    "files": {
+      "sokol-rtl.json": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee",
+      "sokol-rtl.mlpackage/Data/com.apple.CoreML/model.mlmodel": "368dfc1c3f7d324f810b1cd2cc5f7536a8b884da68fa4eb889d1c3cfb4056a9f",
+      "sokol-rtl.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "3d40aac6600e5dfb60b43cd6f2c3f65f373ada4b575618e2d7a9ce26dee4ca8b",
+      "sokol-rtl.mlpackage/Manifest.json": "72430490f0f9559b51095061b83156aa7563fc355091094029ee802f6b50c555"
+    },
+    "initial_checkpoint_sha256": "8d778d05c56af09da79cb54447057feaebea60a7d669c1dc051f671fe5732d23",
+    "name": "sokol-rtl",
+    "packed_batch": 1,
+    "starting_model": {
+      "branch": "rtlCover",
+      "checkpoint_sha256": "8d778d05c56af09da79cb54447057feaebea60a7d669c1dc051f671fe5732d23",
+      "step": 294800
+    },
+    "step": 300200,
+    "training": {
+      "command": "SOKOL_NARROW_SHARDS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True SOKOL_NVRTC_CACHE=$PWD/cache/sm80 SOKOL_FAST_SHARDS=1 python3 -u -B training/document_train.py --host-stage --tail-padding 24 --packed-muon --auxiliary none --head standard --fused-stem --fast-conv3 --fast-context --fast-residual --context-moments --augmenter fused --pool --bucket-step 16 --log 500 --fast-bn --ctc auto --capture-after 1 --direct-capture --batch 1504 --max-columns 385024 --init models/training/rtl-294800.pt --alphabet training/rtl/alphabet.json --shared-prefix 96 --data data/rtlmore data/rtlpages data/rtllines --replay data/rtl data/rtlmono --replay-fraction 0.73 --steps 5400 --snapshot 2700 --warmup 160 --lr 7.2e-05 --new-lr-mult 1.15 --muon-lr-mult 0.6 --ema-ratio 1.4 --stats-ratio 0.4 --augment 0.73 --scene-aug 0.038 --dev-lines 3072 --seed 1732 --out runs/scanRTL --document-prob 0.20 --document-strength 1.0",
+      "coverage": {
+        "current_stop": 5400,
+        "ordered_sha256": "330a23eb468afd3b62eb3570212b49e9310d5327cd3ec716a36afa0c9b824bad",
+        "planned_distinct": 771898,
+        "planned_exposures": 6451136,
+        "planned_replay": 4709331,
+        "planned_steps": 5400,
+        "required_steps": 678
+      },
+      "document_plan": {
+        "exposures": 6451136,
+        "slot_fraction": 0.20006274863837936,
+        "slots": 1290632
+      },
+      "inputs": {
+        "data/rtl": {
+          "bytes": 4950965691,
+          "files_sha256": "f200d1fac97ef43ab9369ac69b51cf88eb65ea4d45cee066659c015f359668eb",
+          "first": 8000,
+          "last": 8119,
+          "pairs": 120
+        },
+        "data/rtllines": {
+          "bytes": 207789106,
+          "files_sha256": "d76dba888c88f91fa63c18d28623ea9e81adba3ba092c77f6b0d8c76f5b2cb15",
+          "first": 22055,
+          "last": 22059,
+          "pairs": 5
+        },
+        "data/rtlmono": {
+          "bytes": 1219532528,
+          "files_sha256": "431abd4917fe3e6f8ba8eb8356a281060a0723874548c43bbd41e51001dca7b0",
+          "first": 8200,
+          "last": 8219,
+          "pairs": 20
+        },
+        "data/rtlmore": {
+          "bytes": 372322810,
+          "files_sha256": "46d634faa445119d44c630488892486dbeadefd45eafacaadc26e7ae0e7589d0",
+          "first": 27000,
+          "last": 27009,
+          "pairs": 10
+        },
+        "data/rtlpages": {
+          "bytes": 22000150,
+          "files_sha256": "abe1e717274ac4c8958ed96af1479010a1446335ad8386025bddd8108a59badb",
+          "first": 23000,
+          "last": 23000,
+          "pairs": 1
+        }
+      }
+    },
+    "training_data": "training/rtl/README.md",
+    "training_data_receipt_sha256": "bb65ecaef55bd913ca95aa223077b15ed64c3859fdce72f6018a8193bc2a8486"
+  }
+}

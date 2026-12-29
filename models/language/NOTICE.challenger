@@ -1,0 +1,44 @@
+Sokol OCR language identification research profile
+
+This model contains aggregate statistics and quantized weights derived
+from modified and combined translation and character data. The source
+URLs and exact SHA-256 digests are in inputs-challenger.json and the
+Chromium locations are defined by profiles.py.
+
+Chromium text resources
+Copyright The Chromium Authors. See LICENSE.chromium.
+
+Android Open Source Project string resources, Android 15.0.0 r1
+Copyright 2006, The Android Open Source Project (core, calendar, contacts)
+Copyright 2007, The Android Open Source Project (settings)
+Used under Apache License, Version 2.0. See LICENSE.android.
+Changes include extraction of translations, case normalization, token
+counting, statistical weighting, feature selection and quantization.
+
+Unicode Standard 17.0, Unihan_OtherMappings.txt and Unihan_Variants.txt
+Copyright 1991-2026 Unicode, Inc.
+Used under Unicode License v3. See LICENSE.unicode.
+Character repertoire membership contributes to the learned Han weights.
+The supplement also indexes a subset of Simplified variant mappings
+and flags character repertoire membership. The archive is pinned in
+inputs-challenger.json.
+
+Sokol OCR language identification layout supplement
+
+The layout-only context.bin adds aggregated frequency corrections to
+profiles.bin. inputs-context.json records the additional source URLs and
+SHA-256 digests of the decoded files. Changes include normalization,
+per-source deduplication, counting, statistical weighting, feature
+selection, hashing and quantization. No source translations are distributed.
+
+Additional Android Open Source Project string resources, Android 15.0.0 r1
+Copyright (C) 2007 The Android Open Source Project (Camera2, Gallery2)
+Copyright (C) 2008 The Android Open Source Project (Launcher3)
+Copyright (C) 2013 The Android Open Source Project (DocumentsUI)
+Copyright (C) 2015 The Android Open Source Project (Messaging)
+Copyright (C) 2016 The Android Open Source Project (DeskClock)
+Used under Apache License, Version 2.0. See LICENSE.android.
+
+Unicode CLDR release 46 annotations
+Copyright © 1991-2024 Unicode, Inc.
+Used under Unicode License v3. See LICENSE.unicode.

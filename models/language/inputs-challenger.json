@@ -1,0 +1,388 @@
+{
+  "chromium": {
+    "ash_strings_cs.xtb": "e13f7874195bc0db1fe8bd83b8c9eb91040d8de8dd493f57067d824aa16c8d1b",
+    "ash_strings_de.xtb": "b22f6471543f215ecfe645bcdcd6fa2f2fdfa089a345f1591a0348e679885ccb",
+    "ash_strings_en-GB.xtb": "770637afdac431a8b03450a771b48411ddd6cf5be5408d97d8a41f5f72a00342",
+    "ash_strings_es.xtb": "c24ed1fd566c5ae59e19605d8f4460e6f2991778b25cd0eccd506992e565e1c7",
+    "ash_strings_fr.xtb": "ae22abbc2274a3cb7c25df9606166b63de207c348db977b660ac212d0603e13d",
+    "ash_strings_id.xtb": "a017d2e2a4302e72b08cae059ee6d8ce61b28c00a79497fad3d2b7a56ab00578",
+    "ash_strings_it.xtb": "3e7dccd8a5389042fa72c26947688712bea07392e24de698dd46b3b57afd0bee",
+    "ash_strings_ja.xtb": "71c53a031806e437b78f43168342484767037a26bbcabd669c2a8d5dd2c89d89",
+    "ash_strings_nl.xtb": "1932f70e4b1c91824ad395a96691af52b78d8e335633d59d16f5640eca8ba878",
+    "ash_strings_pl.xtb": "b823700c7b7769e171d20177bf3095ef4477174057f5f6e0eb78f248a4231fd4",
+    "ash_strings_pt-BR.xtb": "56147c1795bdce64f1b6d284d208c7ae7b6048cf32c2a73ad26cc539e83b3dfb",
+    "ash_strings_ro.xtb": "7c4694f25c6d81c09c27c1e19aee384ee56c5c9dad258a566e9e5a032ef036e5",
+    "ash_strings_ru.xtb": "58794a7e475ccce781f5945540eecb7fc71944719bbb5afc67beb91615262a5c",
+    "ash_strings_sv.xtb": "3345e52634868c704a5e96528188800f8448526228beac5960755dc8a169fdac",
+    "ash_strings_tr.xtb": "2a673562575dd8ee54fc2fac0cc62a9c3f2b8e9dc030b2606140776dfbf2611b",
+    "ash_strings_uk.xtb": "aa0ab3f8857d40298dc893bc5ae40e9dc63764a18fe94bc9bd0862a20dfd7b31",
+    "ash_strings_vi.xtb": "120e068025627a700e9d462fcdcab95010563e5adc1258bae653ea9f4c14e170",
+    "ash_strings_zh-CN.xtb": "02e1725b1934a6c9c53cc39399703e927e100c4f4129cedcea2fe89812a2518a",
+    "chromium_strings_cs.xtb": "5a6679fd6736360d39d936a71b42e8b0a73757c4a069e72e5a001166b812f171",
+    "chromium_strings_de.xtb": "8d006edc87be0b5efc06f4841063bd878858e8f0dd8132c9008f0a5e02fcb4a1",
+    "chromium_strings_en-GB.xtb": "23b8474da3fbfe911e596c82fac05c311255a63551d76a514a46dae987dc6255",
+    "chromium_strings_es.xtb": "07b9e29677275f834f9e3f572efc6d2c82ca8836d5a25ee84ccbfbda4178b44d",
+    "chromium_strings_fr.xtb": "723eda5cc0405cd34a44b90582853456e9ea94660a7b566be84cc14236afe54d",
+    "chromium_strings_id.xtb": "b5e4821c2dece03566131b9d536706ac343edab3ff835e9eebf6a3e306122e4b",
+    "chromium_strings_it.xtb": "4d6f4c924100f2bd6c378a26e898519b219bb3540b411e8e0b0d39d21e941aa8",
+    "chromium_strings_ja.xtb": "a1ab115b025cc905bd94dedaeb344ba67a027817168bbe65e66bf488fd1e2fb7",
+    "chromium_strings_nl.xtb": "20d139266ab6cb317d7f88dc70b1af98e6c7dfb0f46176147c880c1fe6a43993",
+    "chromium_strings_pl.xtb": "2511f51262e4fb91f2847963a03fc8e8b8d8c5c16d86571f64df62bebd3081c0",
+    "chromium_strings_pt-BR.xtb": "cc086376df5249f7688cd2191218d108e07a7e1a7b6c9f876f11502c0142ecc0",
+    "chromium_strings_ro.xtb": "8786c55e4159c78f292c22f86a67846a35d87b28c0feeb819deecd9029f1769e",
+    "chromium_strings_ru.xtb": "fd276475694156d3c86ab02f60931d55cba7cd72b22ba8e5d4ebf017a0a7dcef",
+    "chromium_strings_sv.xtb": "91edefc09d56a282a8d32700e8f4b133d60759bd79cf5a9cc33af74d0bd8200e",
+    "chromium_strings_tr.xtb": "fead6c4e31cce991b040f226d9c2993f2cbb8b187b697ad0da532d6da24b82a4",
+    "chromium_strings_uk.xtb": "8a7325e960d51d63b24569ecd449ef6afe0d1d1b1c82588745d6214031dc716b",
+    "chromium_strings_vi.xtb": "f93569ee2c04997bf597d363fb58a2523ebe4570a9550f8f86092e423a23bc5e",
+    "chromium_strings_zh-CN.xtb": "20f3c1432ce7d6bdc702b322507ae4402b49f816460b497305db86799e8361cb",
+    "components_strings_cs.xtb": "746d2c54a0f2929a21c3cfa2997976c5a4e65ca8b3400d4426ea87e1f2ecd332",
+    "components_strings_de.xtb": "594a91b877264aee7e8fb23748d44cd13824d9afc82f402f437681554dae9b64",
+    "components_strings_en-GB.xtb": "3e2ecec33a33291f8a8f77b2687ce873bd5d28a87c87dbe7c77435eaf64aec02",
+    "components_strings_es.xtb": "3e4bfece333e527b8659532805db48b4a86f405c912665ee5ca958da1f508dc4",
+    "components_strings_fr.xtb": "7d639ce25f87b8ac09be027da64369bfd9322d0ed84a035a906850e99ffbd54d",
+    "components_strings_id.xtb": "e1be3fe91039f50aa1bf2e39034245c7b1d9a8f8681493184edbe11b5a647f3a",
+    "components_strings_it.xtb": "189cb046eddfc306e618e6af7c1e7ff7be141d716ed4560220184611e034c48a",
+    "components_strings_ja.xtb": "64acf8adc3a6ffeedd01c47863c4d5ffe71364fc9f782e3df311babbf4b70ffa",
+    "components_strings_nl.xtb": "d01a7796b3c86c397b83610e173c041707fe12457191c0cc65f5220f8b3e5c63",
+    "components_strings_pl.xtb": "7508160010e98fe42490ad4d079714c68e91c2348795f18f40bfd963811289c9",
+    "components_strings_pt-BR.xtb": "9b5a7f1cd1352aa9959a559753db4507685ad8982fcc003ea11a1ed4c1a674d4",
+    "components_strings_ro.xtb": "97900bd79a839a7c458dc9771fb4c68e597aa7b49270ed9c071ea477ea50973f",
+    "components_strings_ru.xtb": "b6543c0c80fc6db5d0f79d582f93cfbd3bfb86fc9a8655d4871d7e7117b3a9fa",
+    "components_strings_sv.xtb": "cb6829338437f027aa80a4c503ad08adc3d87640d1bf6330e18899da8c9f159a",
+    "components_strings_tr.xtb": "d2eb11eeb368ed3955fcfd103034575e732ed6066efd6234f792347077510be2",
+    "components_strings_uk.xtb": "1aba574c63bd56ffc7140078cacf002ebb2d67c9458b582a3ba9b4d129596dba",
+    "components_strings_vi.xtb": "8a64cbfa2e56e9c0ebc6c669f4b42839ceba13ee491853c37cdb408235f9c9c7",
+    "components_strings_zh-CN.xtb": "9aac8ccf6647d86ba3d753e7063eac368654c276e9e86fdda77f98d156b0c3fa",
+    "generated_resources_cs.xtb": "ef80d1507147cbf3854d6b632962aac973848c70eb37e1f1d168d9ee043f8271",
+    "generated_resources_de.xtb": "1a9e114d9584239d8107f4cedeaa44362c48d18e94de0126e29c44bec3da54a7",
+    "generated_resources_en-GB.xtb": "297a040fab3056f236d9bbd1a537aa1391875d7aade6139e13d3e8d411eb47b0",
+    "generated_resources_es.xtb": "def85e7558e7deea65852cd1ee94e27719c66b4efa779200744aa5f6380e22bf",
+    "generated_resources_fr.xtb": "03a1f1e839f024f4b3d4b313403ec3f2ba52ba4409d40f34e56a57de8b6403d5",
+    "generated_resources_id.xtb": "be12f7c7477401d0853ca7757635f8ddad34bd672626aeb460370d1ef0187a9c",
+    "generated_resources_it.xtb": "86e064a91f3e00cdf710d990eaf33bcc93d7477ba3773e6d43d7063d0956ee64",
+    "generated_resources_ja.xtb": "7f5fb167c6aff2b426ae19e7512b7b3ead761ca1061b37d9ccba82dc32ee01e1",
+    "generated_resources_nl.xtb": "122e4ed8076ed1f7b1d65856722b90108e053048d9a925fbe84445029a53d521",
+    "generated_resources_pl.xtb": "439e5d23a11fcd5aab8ec88c4336498104fd7e733594888fc45511262daf3eaa",
+    "generated_resources_pt-BR.xtb": "75d96c7e374eb8888e44a1b5ab49b99b91b4f3bce12ef4481cf76022b6122ad2",
+    "generated_resources_ro.xtb": "f1f7cdd7ea43dd291a217bee6bffa9ed95732e11b8685d23beb6dc49b1a60f9d",
+    "generated_resources_ru.xtb": "1ccb89cf8a69d712dbb98768953cde31f9b8f5d93ec002bb51162d2c42c31225",
+    "generated_resources_sv.xtb": "fdf7e45447470bd758f6581925b0b2444ec46739b474d1c0dd4f6a9fa10beecd",
+    "generated_resources_tr.xtb": "68333805a4e7ff51ce2379ce6a4065559d26d473ee52722e73bf50aca3b1b072",
+    "generated_resources_uk.xtb": "0ccbbcc72e8f36419a8fc168441b2e17d8f927c4736a2fbdc94429f4fc9f6343",
+    "generated_resources_vi.xtb": "5d4cc16419e2ae3e291bb84e1a1c4be877ca85215524318464c6f23c0ab21a9b",
+    "generated_resources_zh-CN.xtb": "5f18a293e00947a9e8a69ea185377d50d893c5996e88b1746a592426691cae2b",
+    "ui_strings_cs.xtb": "90e0be53ebf16213710303d0a0be83187ecd20cbd41e7d1a82462ebfb2bfa3fe",
+    "ui_strings_de.xtb": "d62dd6975cd8aaab2116fe9592c4772f6932fc2c7c7f98ee1f0ce05c352ea050",
+    "ui_strings_en-GB.xtb": "3a223aa299860d4fd8f35af07a84b72c6fcb590047ba61e29d55b37766f69556",
+    "ui_strings_es.xtb": "1545653ae52ab45d2b506efe3e7bd5ab7f130f7545725dc48d92f92d673b562b",
+    "ui_strings_fr.xtb": "d1007ed8528d38e02942a90402ed416f39fb2a9ac912371f9ca065c0fe269b7d",
+    "ui_strings_id.xtb": "0b3f1916b9e41f47acf56f14cffdaa3c8c5acbf1405b2616bbbe6bf14250329b",
+    "ui_strings_it.xtb": "435a2c944d95fa1cf8f457399c97dd4801a60ff9792723b004fc8504d72fec7d",
+    "ui_strings_ja.xtb": "fe536358b7a57a1d26633c909af8ce1fae2081d0d426c5257f078e6c2b2e8409",
+    "ui_strings_nl.xtb": "31384641dafb4ff3e6c52b1d4d3716ed3e350f1a44e295d020ad45273aef1c35",
+    "ui_strings_pl.xtb": "e35d1ac36032f17f8eb89eba84fb2c7d01eb145fb2827b5108fb288097cd78e2",
+    "ui_strings_pt-BR.xtb": "d2dfe280c642ad10d04feba864a52bac4b229fb74c374d5823c843c8a87a5813",
+    "ui_strings_ro.xtb": "94e3e434067b3a37112b1df384a850f6a6e93c210b90d8ad9de0332084ea7e91",
+    "ui_strings_ru.xtb": "a700a29fee27b0865957d36dda8b6ede02eb9f418777867251e243d7cbbc4fea",
+    "ui_strings_sv.xtb": "c68ca6ce847c8b167a24ea0cfb46d20c4f1dca9eae715e9ef07467b9a1646ece",
+    "ui_strings_tr.xtb": "d3f03ab05b4ba6cd36b1d5b05f8c65a119dec9ec2e3456fab53994f7a648702b",
+    "ui_strings_uk.xtb": "84c7afd25cd6f1da87cc194f264a58591f165ee8f657ef12f6ef983dd2e130e5",
+    "ui_strings_vi.xtb": "30e62e35a7e2357fd04acd1fb2b82223c93c4d9dea2574031cb74b05b3524b0f",
+    "ui_strings_zh-CN.xtb": "88abfbee461cf9fa0dc6387011a7ca37b9d3b6db79ef4f46f7292df9a33a9b61"
+  },
+  "supplement": {
+    "Unihan.zip": {
+      "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip"
+    },
+    "calendar-cs.xml": {
+      "sha256": "115c19a417b47e0f4cdc4e694480fc18bd89fe205b9af990c31b35b78f536b64",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-cs/strings.xml"
+    },
+    "calendar-de.xml": {
+      "sha256": "751025e3fd180d1d1bf6b779cd67b97853f082078f6d0c0c9a679bc4cd0f54d6",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-de/strings.xml"
+    },
+    "calendar-en.xml": {
+      "sha256": "a67f2f5b9d50dae20021a56222d22fc5540e08b39fc5e3d4a4aba5ab0ee58d26",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values/strings.xml"
+    },
+    "calendar-es.xml": {
+      "sha256": "b8265dbedac9c0260c79f07c7e4e63bd55668a4a27537665af6972da5f79518a",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-es/strings.xml"
+    },
+    "calendar-fr.xml": {
+      "sha256": "9d7ee6f9994ce42ccc3fa1a64c5a3e9014e0494b431a233c11a6147db7cd10c8",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-fr/strings.xml"
+    },
+    "calendar-id.xml": {
+      "sha256": "b019839a66c6d0329b19a91a608a077e37d30b788ba9f4f0ea42edc80230de33",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-in/strings.xml"
+    },
+    "calendar-it.xml": {
+      "sha256": "bb82bb62d3b0c234a2ac8c370b4093167e04a0b6fec81e827710280e4a629766",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-it/strings.xml"
+    },
+    "calendar-ja.xml": {
+      "sha256": "fa30fdeed226103882ef412a011a7ed54f2c9d08b304f205d7b77739712a23f5",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-ja/strings.xml"
+    },
+    "calendar-nl.xml": {
+      "sha256": "015e1dd79516069232008f27f17790b9e8802515759fb15a1af6fe57c23d76ad",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-nl/strings.xml"
+    },
+    "calendar-pl.xml": {
+      "sha256": "bc9d85fb2ddc8d64af08da0e770db5c11053004087856ed3064b91dcb63b4f52",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-pl/strings.xml"
+    },
+    "calendar-pt.xml": {
+      "sha256": "67ba14179e78dda408e754544e27e3798881110eaa688fd0a6ca191b4e3e6e03",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-pt/strings.xml"
+    },
+    "calendar-ro.xml": {
+      "sha256": "7b01791395cd21e09bf2d69509d2816b7a256bc64a86cea06c5aebec2d551cfe",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-ro/strings.xml"
+    },
+    "calendar-ru.xml": {
+      "sha256": "c07423376cd9f350e13bfaa82471a43846580c8b5c3fa76a53379a7d278f8ba4",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-ru/strings.xml"
+    },
+    "calendar-sv.xml": {
+      "sha256": "d1cec6ae236d5084cf4e61fac4009498942442dac5687a537c1f2645ec5dfe29",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-sv/strings.xml"
+    },
+    "calendar-tr.xml": {
+      "sha256": "ea58a9ade39803fce2ec4637b3fde47b882a90db287f4d394e6e77c66279bb01",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-tr/strings.xml"
+    },
+    "calendar-uk.xml": {
+      "sha256": "9acf796e19ed1bed54da185b07ea4bf243f7f8763b94903ecdd59365a2343db1",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-uk/strings.xml"
+    },
+    "calendar-vi.xml": {
+      "sha256": "1f775875c0d47992ece4ca8644760ab240cfa46410b4a24e3c83c42158162817",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-vi/strings.xml"
+    },
+    "calendar-zh.xml": {
+      "sha256": "4327a8c4c70a97f3239cd77ab14221ecda455a10d005b4bc504ff55c9bb97b8a",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_calendar/android-15.0.0_r1/res/values-zh-rCN/strings.xml"
+    },
+    "contacts-cs.xml": {
+      "sha256": "4bb3765eceff5530515de4668cb7427a34d555372c8cae4213da42a38cdac1df",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-cs/strings.xml"
+    },
+    "contacts-de.xml": {
+      "sha256": "74c2215fae52e7877155a93e1fc6a44f2dcb6d732569a530b7246caabb852534",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-de/strings.xml"
+    },
+    "contacts-en.xml": {
+      "sha256": "29d7b009c1a03c27865b0564465fbb9442061c0ad12a63d5cbd620bd9e72bab0",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values/strings.xml"
+    },
+    "contacts-es.xml": {
+      "sha256": "7f4934d2dd44d6131a2978a9dc3a985e08048a3d90ac947affcda95ed0a477a0",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-es/strings.xml"
+    },
+    "contacts-fr.xml": {
+      "sha256": "2ab795e0eea0c1c6b6dd385c64eb8dcf45142882a8cfc03da4b169fd225239c6",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-fr/strings.xml"
+    },
+    "contacts-id.xml": {
+      "sha256": "cbf0c7e14042f2c351b243c6ac722983ca0215fdcddedf5b31ef6882613f0234",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-in/strings.xml"
+    },
+    "contacts-it.xml": {
+      "sha256": "af029771c2efced834599e1d6cae0c02ded4f0b4488a3039b02c497adac3eb37",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-it/strings.xml"
+    },
+    "contacts-ja.xml": {
+      "sha256": "e3ad1974e8b31ff15a1f9ae225ba7838bd239f9b94df4ca7a2afb29d3d00fd7a",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-ja/strings.xml"
+    },
+    "contacts-nl.xml": {
+      "sha256": "71f64ee03d96513f4df9a9b3f8aeed693418befe6b14f1d62a21d8dc5c7d7ab4",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-nl/strings.xml"
+    },
+    "contacts-pl.xml": {
+      "sha256": "0bd16e161b2da44969ed218175f0c72720ec4d190a57ec7a58637558811b0f6d",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-pl/strings.xml"
+    },
+    "contacts-pt.xml": {
+      "sha256": "19f73eff0fddf5ee50a94b4fea7e60e720f8ab67a8d0857e8428ffa595557a9a",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-pt-rBR/strings.xml"
+    },
+    "contacts-ro.xml": {
+      "sha256": "d20546314b4f8f4247a08bb15d1798c4522862d072023170cabbb3f532345949",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-ro/strings.xml"
+    },
+    "contacts-ru.xml": {
+      "sha256": "2b7ddbffa92fe80bf0d679e8147dec266f8600509441766853708b3edb9ad326",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-ru/strings.xml"
+    },
+    "contacts-sv.xml": {
+      "sha256": "c031124b372b56a27d377efe4d17741af3baf3647d2da5fdbd84ea82ae9d0b0c",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-sv/strings.xml"
+    },
+    "contacts-tr.xml": {
+      "sha256": "fdda1208285202654748e7932b762294075b716ae779919703056e5243822214",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-tr/strings.xml"
+    },
+    "contacts-uk.xml": {
+      "sha256": "596051bf288988fef77d0c1d70f4c934ca0555a14d3cedffeda7bdbdd2f630e3",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-uk/strings.xml"
+    },
+    "contacts-vi.xml": {
+      "sha256": "c95227bb1dfbfa408ea2a99c816661c81de4c5e4cfa603bfa313491e051fb239",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-vi/strings.xml"
+    },
+    "contacts-zh.xml": {
+      "sha256": "a88cb0876c2d56f54c049bc0b22e29fe2fa49a4022b1ab4e67172562dbc26215",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_contacts/android-15.0.0_r1/res/values-zh-rCN/strings.xml"
+    },
+    "core-cs.xml": {
+      "sha256": "8856fc5a3b69fdd3be346b96013a5dc0b40db79fea292c230255da65f4bea388",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-cs/strings.xml"
+    },
+    "core-de.xml": {
+      "sha256": "c508a6ffad98634c6c387295612d1cd08f7b0f42917b8a1239dc0f9d6d0a0e44",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-de/strings.xml"
+    },
+    "core-en.xml": {
+      "sha256": "5034fb28babbf5c50a249004a8c535fd0c714e5044321f400dec2016888cc5de",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values/strings.xml"
+    },
+    "core-es.xml": {
+      "sha256": "f22bfa27d8c85494bf52188a051555d8e9baf11a1458f41cdeb689e43d222e1b",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-es/strings.xml"
+    },
+    "core-fr.xml": {
+      "sha256": "e7cf915bd5dd8e34b58861759e7eec118556e525afffa549ef7dec98c8b36bf6",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-fr/strings.xml"
+    },
+    "core-id.xml": {
+      "sha256": "c697bdbb650e7078701f6f20e8563dd76704bb4b03201c2b1e92f021b9fa0c7f",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-in/strings.xml"
+    },
+    "core-it.xml": {
+      "sha256": "cbfb1857dc57c7b8c55a06b2875979bd613a2448c9c483309a61825db0da9aef",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-it/strings.xml"
+    },
+    "core-ja.xml": {
+      "sha256": "2ef375e690d1011686295f67f79a91e06ff29c5486af7bbd4c0e84204dc6d54d",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-ja/strings.xml"
+    },
+    "core-nl.xml": {
+      "sha256": "0df13dbe1cb38f15c46c0969fb10fc163095bb2c19d93f8831002f9d659b2f26",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-nl/strings.xml"
+    },
+    "core-pl.xml": {
+      "sha256": "14fe1dbf5e9cf7d0fe20a81da55b7d28eec5c682f2aa6c8817ec213f70ecaba9",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-pl/strings.xml"
+    },
+    "core-pt.xml": {
+      "sha256": "db94c02e9e6a1674a75921819d9ba4d43a9850df1067c06de9e0a5624b25e7c1",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-pt-rBR/strings.xml"
+    },
+    "core-ro.xml": {
+      "sha256": "1bd43855feeba49ba7af3db7f2dc08b4c3f2bc69814335e79c1bdca4ba50143d",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-ro/strings.xml"
+    },
+    "core-ru.xml": {
+      "sha256": "53d31dfb4b16a62ee677664e7e86a4621b7318f3713472452dfc2e966a784cc4",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-ru/strings.xml"
+    },
+    "core-sv.xml": {
+      "sha256": "5a3e046f4693c1f0eac09931ad3289880748f6793c89f80ace6c644befd86253",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-sv/strings.xml"
+    },
+    "core-tr.xml": {
+      "sha256": "b1b6634ff60e90b09ffbb62e2311d74f67dbc61a6da1e80144db02ff609b71fa",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-tr/strings.xml"
+    },
+    "core-uk.xml": {
+      "sha256": "8e37af41a404435feb312d9a793d2aa731bcf8b13d084ecf3298f7a83fe0608b",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-uk/strings.xml"
+    },
+    "core-vi.xml": {
+      "sha256": "88eb31fe4530ff7b9ba397c6edbeeec8e191448217ae1002964e3b454dff3e68",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-vi/strings.xml"
+    },
+    "core-zh.xml": {
+      "sha256": "cb8a24722b83a0b0350c6b6a2576504672df0bdf0abcd721f40f45068dbcd2f9",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android-15.0.0_r1/core/res/res/values-zh-rCN/strings.xml"
+    },
+    "settings-cs.xml": {
+      "sha256": "c80934404469364112976da92e1869820a2d9fecbc5f0a1e3eb656c5cb693f9a",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-cs/strings.xml"
+    },
+    "settings-de.xml": {
+      "sha256": "cb317d4b85e6c7b7b9ca237a1d936aa31362cade97956f4632126ab8f6817d75",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-de/strings.xml"
+    },
+    "settings-en.xml": {
+      "sha256": "5dd6963473e3168fca500738474b2d340cd4c5bf9619fcca8850eab72eb6bc96",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values/strings.xml"
+    },
+    "settings-es.xml": {
+      "sha256": "533f89701a3b74cc5a0ce48aa5c14b34b7a4c7a4a60a5bc5be6080aab8be69f0",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-es/strings.xml"
+    },
+    "settings-fr.xml": {
+      "sha256": "14e1489072d511d15c834d19808abf1e9ae633b3beb5908ba3fe66f399ea3224",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-fr/strings.xml"
+    },
+    "settings-id.xml": {
+      "sha256": "945b771be98ef50dde0754552d08c9d090b06bbc64ca8f3096e38fc2834d205d",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-in/strings.xml"
+    },
+    "settings-it.xml": {
+      "sha256": "e711e818f9b6e14436e707e3f13361a0e5f01fdcd98b0aaacdc8a52b1dc17403",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-it/strings.xml"
+    },
+    "settings-ja.xml": {
+      "sha256": "2c062db330883af539d702cfd1a0a6b185c8e0c17d49b812906f3028b044e93f",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-ja/strings.xml"
+    },
+    "settings-nl.xml": {
+      "sha256": "6a82851cf69807166afd32f4d52920248c0dcb4c2b89b62400e63e884208eca4",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-nl/strings.xml"
+    },
+    "settings-pl.xml": {
+      "sha256": "fa5e9269544051d36899ae8c4ca8b2f3906e4a938b45f6247146bf3426f1ff1e",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-pl/strings.xml"
+    },
+    "settings-pt.xml": {
+      "sha256": "fa32c12ca107896b1af7dc7c38557a7dd6248e759d966578ea0574db7409b130",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-pt-rBR/strings.xml"
+    },
+    "settings-ro.xml": {
+      "sha256": "4459c4c8cbf9b34dee05bff83764a046e740160caf1e3cb1060486f9f556ce22",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-ro/strings.xml"
+    },
+    "settings-ru.xml": {
+      "sha256": "8ed343ca91a0f4fb6573ede75737d3d1a98d6b858a562a78ea0cd050b5040737",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-ru/strings.xml"
+    },
+    "settings-sv.xml": {
+      "sha256": "acab8e9eac4a07b5508e80adfef5ec710c731edc018eebec2b262ed1e9417a48",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-sv/strings.xml"
+    },
+    "settings-tr.xml": {
+      "sha256": "2cb2b7869c6d6ce0d03e9175016a17e7b00b39ab66bb2165ba46c131c1c23951",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-tr/strings.xml"
+    },
+    "settings-uk.xml": {
+      "sha256": "82ed2fe5d6c97c8c1df78e948ef66631b21b95979960f09fb7e951562653db25",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-uk/strings.xml"
+    },
+    "settings-vi.xml": {
+      "sha256": "ea57b30b09462b98f37318cc26053cae3b188f86cfc557839aff93c125b9d941",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-vi/strings.xml"
+    },
+    "settings-zh.xml": {
+      "sha256": "839c1dc987afbe5fb95eb8c4151429ca137cd738390d9b0a54a79c811ef0e714",
+      "url": "https://raw.githubusercontent.com/aosp-mirror/platform_packages_apps_settings/android-15.0.0_r1/res/values-zh-rCN/strings.xml"
+    }
+  }
+}

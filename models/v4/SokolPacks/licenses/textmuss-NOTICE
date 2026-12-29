@@ -1,0 +1,11 @@
+TextMuSS-10M. Synthetic scene text used for training research.
+Xingsong Ye, Yongkun Du, Jiaxin Zhang, Zhixian Li, Chong Sun, Chen Li,
+Jing Lyu, Lianwen Jin, and Zhineng Chen. All-in-One Multilingual Scene
+Text Recognition with Script-aware Mixture-of-Experts, arXiv:2609.24058, 2026.
+https://arxiv.org/abs/2609.24058
+https://huggingface.co/datasets/Yesianrohn/TextMuSS-10M/tree/535c74f9035268718fe8d2f0368ffb3edfbcc811
+Source dataset under the Apache License 2.0 (see APACHE-2.0).
+Sokol filtered a subset of the synthetic lines by script, alphabet, geometry,
+text overlap and model agreement, normalized their pixels and labels and
+applied additional augmentation. Original source images, fonts and
+transcriptions are not bundled. No endorsement is implied.

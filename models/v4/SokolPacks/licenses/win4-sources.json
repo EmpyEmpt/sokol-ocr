@@ -1,0 +1,59 @@
+{
+  "scope": "CTC-only supplement. Eligible rows are distinct from optimizer sample counts.",
+  "source": "Project-composed layouts using prior training-only texts, Common Voice sentences and technical documentation.",
+  "labels": "NFC logical except ICU visual order on right-to-left rows.",
+  "centers": "Nominal equal advances. Set center loss to zero.",
+  "groups": {
+    "base": {
+      "first": 50000,
+      "last": 50052,
+      "rows": 265000,
+      "training": 262456,
+      "reserved": 2544,
+      "bytes": 2114706177,
+      "distinct_symbols": 322,
+      "alphabet_symbols": 447
+    },
+    "rtl": {
+      "first": 51000,
+      "last": 51052,
+      "rows": 265000,
+      "training": 262456,
+      "reserved": 2544,
+      "bytes": 1842253304,
+      "distinct_symbols": 214,
+      "alphabet_symbols": 447
+    },
+    "indic": {
+      "first": 52000,
+      "last": 52052,
+      "rows": 265000,
+      "training": 262456,
+      "reserved": 2544,
+      "bytes": 1665551949,
+      "distinct_symbols": 329,
+      "alphabet_symbols": 447
+    }
+  },
+  "label_definition": "First 96 bits of SHA-256 on NFKC, casefolded UTF-8 after removing non-word characters and underscore.",
+  "unique_target_keys": 795000,
+  "shared_training_reserved": 0,
+  "distinct_raster_keys": 795000,
+  "raster_definition": "First 128 bits of SHA-256 on raw normalized pixels.",
+  "manifest_sha256": "a0d4588429c2c9bc4c12e4f03c0070e52ef3aac359fc94f6848486f91564bb03",
+  "receipt_sha256": "51f67a1308ad3a70127b3e85c22e1d703d0a9892c4d0e8f0f901b4eb8e5e2933",
+  "notices": {
+    "APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "CHROMIUM_LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "NOTICE": "6086bdfe54e267b80bcf73f3342163d50c463e34bf4f2387cb72be6c204b984b",
+    "NOTICE-cjk": "8fe56387a4976c0d4103088a886af40a619b7b6d49cb9fbc4dc406e3c9de3a2f",
+    "NOTICE-indic": "38879fd4c1f4e5857ee58c29b4b4bf81d0abf99a095b084da3743c16b6c3ea48",
+    "NOTICE-rtl": "806881b627df3ddc4fcbdf290322cefc6e9a478bac2b1ade4607a7dd5b4f159e",
+    "UNICODE_LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6",
+    "supplement/CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+    "supplement/MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "supplement/NOTICE": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+    "supplement/sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "source_sha256": {
+    "gen_mono.py": "cafcd69ea72c004d40506705bbd3a67372abca2c15f3f66c66ad1a57b36b3555",
+    "editor.m": "920d2fd9fc1d396d04a7b01c2af7a078dd336ac59ddbc557f6548ea5a7d27dd9",
+    "render.m": "b77619287929c000880ccae39f0dcbb5dfd8bf501780ec5248d1bbea3dac98e0",
+    "alphabet.json": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee",
+    "receipt.json": "bb65ecaef55bd913ca95aa223077b15ed64c3859fdce72f6018a8193bc2a8486"
+  },
+  "input_sha256": {
+    "8200.tsv": {
+      "from": "8000.tsv",
+      "sha256": "4ef686cf0399bc099651237c898023f3af05d2b91c32b433d30e7dd7295b1a4f"
+    },
+    "8201.tsv": {
+      "from": "8001.tsv",
+      "sha256": "17a3c416f933e394b886de153dbdbbd82080ca5abfaf41f00ddf46a2616e66ae"
+    },
+    "8202.tsv": {
+      "from": "8002.tsv",
+      "sha256": "e60e1fcee016261a70bf64d31e152c21dac6182916008a2e4e114696de24f2a0"
+    },
+    "8203.tsv": {
+      "from": "8003.tsv",
+      "sha256": "dfd91b42539ab76b6881a2c6d06727d089385bc142a8d7ebd4f00238b70837e9"
+    },
+    "8204.tsv": {
+      "from": "8004.tsv",
+      "sha256": "1d9d129dd0071f72c651f80be92594cc025c171d1dc4d6e93c3feddf0b189f52"
+    },
+    "8205.tsv": {
+      "from": "8005.tsv",
+      "sha256": "18fef543a16aa199088782ed399400dd2f87bde738fd786ef3dbc4c9d8f5fe40"
+    },
+    "8206.tsv": {
+      "from": "8006.tsv",
+      "sha256": "7bf9c2d7122fc01efd56cd4a49b9e897bfdde03d9d3e6a7f269496e3841a6c51"
+    },
+    "8207.tsv": {
+      "from": "8007.tsv",
+      "sha256": "0de7b746732754e95b6332e898090e10d76e6ded72998eb627117422c0eb4909"
+    },
+    "8208.tsv": {
+      "from": "8008.tsv",
+      "sha256": "137883d33adadd7e2176283a3fc56c34f08e2b818aacce2a662d7a1231eadff2"
+    },
+    "8209.tsv": {
+      "from": "8009.tsv",
+      "sha256": "bc858cbe7d128885870d120a7dc5d5a69f4e2f69175235640c8feeac882f4bb0"
+    },
+    "8210.tsv": {
+      "from": "8010.tsv",
+      "sha256": "f72eeb8cae42a52cab2888a10fc54f6a3c1167a71c8763bb36d83c1573c77a85"
+    },
+    "8211.tsv": {
+      "from": "8011.tsv",
+      "sha256": "cd2e6707ba3868e5e3d4f20a7c691ab2d8ddfe9a8012f153718ab1f89dd4e164"
+    },
+    "8212.tsv": {
+      "from": "8012.tsv",
+      "sha256": "29851c89fb551248e772d71c8b0933ab59004ce3dc5e4c3adfd68d9136440358"
+    },
+    "8213.tsv": {
+      "from": "8013.tsv",
+      "sha256": "4bb6ebd483a90e13c9b3d979c885ddc1a169eba54648d07e30f3b5f0bd98b96f"
+    },
+    "8214.tsv": {
+      "from": "8014.tsv",
+      "sha256": "7f4bb5fbc94d8d756dd46237d02a4ebea0920aaecddf2aa4a1e8aef2444fb562"
+    },
+    "8215.tsv": {
+      "from": "8015.tsv",
+      "sha256": "dc0b1d3b8bf5866082bc3e7715a0b48d1af7261ee61c56e9ab1daa3d37ed333d"
+    },
+    "8216.tsv": {
+      "from": "8016.tsv",
+      "sha256": "55205469c11fbd261787f11ffc63c2419645da625fbf17ed92f5f3713976e530"
+    },
+    "8217.tsv": {
+      "from": "8017.tsv",
+      "sha256": "736dcad9d9f41f8140dc9d1a48843d48c143370438a5a67597ef2cf23b4eca1e"
+    },
+    "8218.tsv": {
+      "from": "8018.tsv",
+      "sha256": "0755b41da56271833ee9b9a23a0cb6b513b45af8194fe79bdeba5079311b2281"
+    },
+    "8219.tsv": {
+      "from": "8019.tsv",
+      "sha256": "25234ffb317f30d0ae1e3001b27dc337a125f04fdc747c2b817c6456dfd7cb9f"
+    }
+  },
+  "seed": "0x0587cd6924fac000 + shard",
+  "rendered_rows": 100000,
+  "train": 99040,
+  "reserved": 960,
+  "new_texts": 0,
+  "resolved_font_runs": {
+    ".AppleSystemUIFontMonospaced-Bold": 16473,
+    ".AppleSystemUIFontMonospaced-Regular": 26223,
+    ".DecoTypeNastaleeqUrduUI-Bold": 380,
+    ".DecoTypeNastaleeqUrduUI-Regular": 524,
+    "Courier": 47416,
+    "Courier-Bold": 28993,
+    "CourierNewPS-BoldMT": 113777,
+    "CourierNewPSMT": 186535,
+    "Menlo-Bold": 17756,
+    "Menlo-Regular": 28176,
+    "Monaco": 20016
+  },
+  "rendered_bytes": 1219532528,
+  "shards_inventory_sha256": "6c7fce0aed4bb156ddcba21bec627b01f4ae98c789e19e72a826db9528d889ec"
+}

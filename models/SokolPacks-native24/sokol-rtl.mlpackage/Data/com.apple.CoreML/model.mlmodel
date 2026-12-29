@@ -1,0 +1,3570 @@
+™
+F
+image.[B,1,32,W] grayscale, background -1 and ink +1*
+ € €
+C
+mask2+Binary mask for horizontal strip boundaries*
+€ €
+C
+mask4+Binary mask for horizontal strip boundaries*
+€ €RC
+logits*[B,W/4,C] raw CTC logits, blank at index 0*
+€À€¢ş
+Sokol OCR line recognizer¢3
+#com.github.apple.coremltools.sourcetorch==2.7.0¢:
+,com.github.apple.coremltools.conversion_date
+2026-12-29¢+
+$com.github.apple.coremltools.version9.0¢
+
+sokol.modemask¢
+
+sokol.step291700¢:
++com.github.apple.coremltools.source_dialectTorchScript¢Õ
+sokol.alphabetÂ["", " ", "!", "\"", "#", "$", "%", "&", "'", "(", ")", "*", "+", ",", "-", ".", "/", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ":", ";", "<", "=", ">", "?", "@", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "[", "\\", "]", "^", "_", "`", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "{", "|", "}", "~", "â‚ª", "Â·", "â€¢", "Ã—", "Â°", "â€¦", "â€“", "â€”", "Â«", "Â»", "â€œ", "â€", "â€˜", "â€™", "â„–", "â‚½", "â‚¬", "Â£", "Â©", "Â®", "â„¢", "Â±", "Ã·", "âˆ’", "â‰¤", "â‰¥", "â‰ ", "â†", "â†‘", "â†’", "â†“", "â†©", "âŒ˜", "âŒ¥", "â‡§", "âŒƒ", "ï·¼", "Â¥", "Â¢", "Â§", "â€°", "â€²", "â€³", "âœ“", "â€º", "â€¹", "Ã©", "Ö°", "Ö±", "Ö²", "Ö³", "Ö´", "Öµ", "Ö¶", "Ö·", "Ö¸", "Ö¹", "Öº", "Ö»", "Ö¼", "Ö½", "Ö¾", "Ö¿", "×€", "×", "×‚", "×ƒ", "×„", "×…", "×†", "×‡", "×", "×‘", "×’", "×“", "×”", "×•", "×–", "×—", "×˜", "×™", "×š", "×›", "×œ", "×", "×", "×Ÿ", "× ", "×¡", "×¢", "×£", "×¤", "×¥", "×¦", "×§", "×¨", "×©", "×ª", "×¯", "×°", "×±", "×²", "×³", "×´", "Ø†", "Ø‡", "Øˆ", "Ø‰", "ØŠ", "Ø‹", "ØŒ", "Ø", "Ø", "Ø", "Ø", "Ø‘", "Ø’", "Ø“", "Ø”", "Ø•", "Ø–", "Ø—", "Ø˜", "Ø™", "Øš", "Ø›", "Ø", "Ø", "ØŸ", "Ø ", "Ø¡", "Ø¢", "Ø£", "Ø¤", "Ø¥", "Ø¦", "Ø§", "Ø¨", "Ø©", "Øª", "Ø«", "Ø¬", "Ø­", "Ø®", "Ø¯", "Ø°", "Ø±", "Ø²", "Ø³", "Ø´", "Øµ", "Ø¶", "Ø·", "Ø¸", "Ø¹", "Øº", "Ø»", "Ø¼", "Ø½", "Ø¾", "Ø¿", "Ù€", "Ù", "Ù‚", "Ùƒ", "Ù„", "Ù…", "Ù†", "Ù‡", "Ùˆ", "Ù‰", "ÙŠ", "Ù‹", "ÙŒ", "Ù", "Ù", "Ù", "Ù", "Ù‘", "Ù’", "Ù“", "Ù”", "Ù•", "Ù–", "Ù—", "Ù˜", "Ù™", "Ùš", "Ù›", "Ùœ", "Ù", "Ù", "ÙŸ", "Ù ", "Ù¡", "Ù¢", "Ù£", "Ù¤", "Ù¥", "Ù¦", "Ù§", "Ù¨", "Ù©", "Ùª", "Ù«", "Ù¬", "Ù­", "Ù®", "Ù¯", "Ù°", "Ù±", "Ù²", "Ù³", "Ù´", "Ùµ", "Ù¶", "Ù·", "Ù¸", "Ù¹", "Ùº", "Ù»", "Ù¼", "Ù½", "Ù¾", "Ù¿", "Ú€", "Ú", "Ú‚", "Úƒ", "Ú„", "Ú…", "Ú†", "Ú‡", "Úˆ", "Ú‰", "ÚŠ", "Ú‹", "ÚŒ", "Ú", "Ú", "Ú", "Ú", "Ú‘", "Ú’", "Ú“", "Ú”", "Ú•", "Ú–", "Ú—", "Ú˜", "Ú™", "Úš", "Ú›", "Úœ", "Ú", "Ú", "ÚŸ", "Ú ", "Ú¡", "Ú¢", "Ú£", "Ú¤", "Ú¥", "Ú¦", "Ú§", "Ú¨", "Ú©", "Úª", "Ú«", "Ú¬", "Ú­", "Ú®", "Ú¯", "Ú°", "Ú±", "Ú²", "Ú³", "Ú´", "Úµ", "Ú¶", "Ú·", "Ú¸", "Ú¹", "Úº", "Ú»", "Ú¼", "Ú½", "Ú¾", "Ú¿", "Û€", "Û", "Û‚", "Ûƒ", "Û„", "Û…", "Û†", "Û‡", "Ûˆ", "Û‰", "ÛŠ", "Û‹", "ÛŒ", "Û", "Û", "Û", "Û", "Û‘", "Û’", "Û“", "Û”", "Û•", "Û–", "Û—", "Û˜", "Û™", "Ûš", "Û›", "Ûœ", "Û", "ÛŸ", "Û ", "Û¡", "Û¢", "Û£", "Û¤", "Û¥", "Û¦", "Û§", "Û¨", "Û©", "Ûª", "Û«", "Û¬", "Û­", "Û®", "Û¯", "Û°", "Û±", "Û²", "Û³", "Û´", "Ûµ", "Û¶", "Û·", "Û¸", "Û¹", "Ûº", "Û»", "Û¼", "Û½", "Û¾", "Û¿"]²Ò÷äõ
+mainÚõ
+(
+image
+
+
+
+ 
+€
+(
+mask2
+
+
+
+
+€
+(
+mask4
+
+
+
+
+€CoreML6Ïô
+CoreML6Âôlogitsj
+const
+input_1_pad_type_0
+*(
+name 
+
+"
+input_1_pad_type_0*
+val
+
+
+"
+customn
+const
+input_1_pad_0
+
+
+*#
+name
+
+"
+input_1_pad_0*!
+val
+
+
+
+
+
+t
+const!
+input_1_strides_0
+
+
+*'
+name
+
+"
+input_1_strides_0*
+val
+
+
+
+
+x
+const#
+input_1_dilations_0
+
+
+*)
+name!
+
+"
+input_1_dilations_0*
+val
+
+
+
+
+a
+const
+input_1_groups_0
+*&
+name
+
+"
+input_1_groups_0*
+val
+
+
+n
+const
+image_to_fp16_dtype_0
+*+
+name#
+
+"
+image_to_fp16_dtype_0*
+val
+
+
+"
+fp16®
+const1
+const_0_to_fp16
+
+
+ 
+
+
+*%
+name
+
+"
+const_0_to_fp16*K
+valD
+
+
+ 
+
+
+*"
+@model_path/weights/weight.bin@‹
+const
+const_1_to_fp16
+
+
+
+ *%
+name
+
+"
+const_1_to_fp16*:
+val3
+
+
+
+ *#
+@model_path/weights/weight.binÀŠ
+cast
+x	
+
+image"
+dtype
+
+image_to_fp16_dtype_00
+image_to_fp16
+
+
+
+
+ 
+€*
+name
+
+
+"
+cast_3ß
+conv
+pad
+
+input_1_pad_0 
+strides
+
+input_1_strides_0
+weight
+
+const_0_to_fp16$
+	dilations
+
+input_1_dilations_0
+groups
+
+input_1_groups_0
+x
+
+image_to_fp16
+bias
+
+const_1_to_fp16"
+pad_type
+
+input_1_pad_type_04
+input_3_cast_fp16
+
+
+
+ 
+
+€*'
+name
+
+"
+input_3_cast_fp16€
+relu
+x
+
+input_3_cast_fp164
+var_135_cast_fp16
+
+
+
+ 
+
+€*&
+name
+
+"
+op_135_cast_fp16n
+const
+mask2_to_fp16_dtype_0
+*+
+name#
+
+"
+mask2_to_fp16_dtype_0*
+val
+
+
+"
+fp16Š
+cast
+x	
+
+mask2"
+dtype
+
+mask2_to_fp16_dtype_00
+mask2_to_fp16
+
+
+
+
+
+€*
+name
+
+
+"
+cast_2˜
+mul
+x
+
+var_135_cast_fp16
+y
+
+mask2_to_fp164
+input_5_cast_fp16
+
+
+
+ 
+
+€*'
+name
+
+"
+input_5_cast_fp16j
+const
+input_7_pad_type_0
+*(
+name 
+
+"
+input_7_pad_type_0*
+val
+
+
+"
+customn
+const
+input_7_pad_0
+
+
+*#
+name
+
+"
+input_7_pad_0*!
+val
+
+
+
+
+
+t
+const!
+input_7_strides_0
+
+
+*'
+name
+
+"
+input_7_strides_0*
+val
+
+
+
+
+x
+const#
+input_7_dilations_0
+
+
+*)
+name!
+
+"
+input_7_dilations_0*
+val
+
+
+
+
+a
+const
+input_7_groups_0
+*&
+name
+
+"
+input_7_groups_0*
+val
+
+
+¯
+const1
+const_2_to_fp16
+
+
+ 
+ 
+
+*%
+name
+
+"
+const_2_to_fp16*L
+valE
+
+
+ 
+ 
+
+*#
+@model_path/weights/weight.binÀŒ
+const
+const_3_to_fp16
+
+
+
+ *%
+name
+
+"
+const_3_to_fp16*;
+val4
+
+
+
+ *$
+@model_path/weights/weight.bin€—ã
+conv
+pad
+
+input_7_pad_0 
+strides
+
+input_7_strides_0
+weight
+
+const_2_to_fp16$
+	dilations
+
+input_7_dilations_0
+groups
+
+input_7_groups_0
+x
+
+input_5_cast_fp16
+bias
+
+const_3_to_fp16"
+pad_type
+
+input_7_pad_type_04
+input_9_cast_fp16
+
+
+
+ 
+
+€*'
+name
+
+"
+input_9_cast_fp16€
+relu
+x
+
+input_9_cast_fp164
+var_157_cast_fp16
+
+
+
+ 
+
+€*&
+name
+
+"
+op_157_cast_fp16š
+mul
+x
+
+var_157_cast_fp16
+y
+
+mask2_to_fp165
+input_11_cast_fp16
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_11_cast_fp16l
+const
+input_13_pad_type_0
+*)
+name!
+
+"
+input_13_pad_type_0*
+val
+
+
+"
+customp
+const
+input_13_pad_0
+
+
+*$
+name
+
+"
+input_13_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_13_strides_0
+
+
+*(
+name 
+
+"
+input_13_strides_0*
+val
+
+
+
+
+z
+const$
+input_13_dilations_0
+
+
+**
+name"
+
+"
+input_13_dilations_0*
+val
+
+
+
+
+c
+const
+input_13_groups_0
+*'
+name
+
+"
+input_13_groups_0*
+val
+
+
+°
+const1
+const_4_to_fp16
+
+
+@
+ 
+
+*%
+name
+
+"
+const_4_to_fp16*M
+valF
+
+
+@
+ 
+
+*$
+@model_path/weights/weight.bin€˜Œ
+const
+const_5_to_fp16
+
+
+
+@*%
+name
+
+"
+const_5_to_fp16*;
+val4
+
+
+
+@*$
+@model_path/weights/weight.binÀ¸ë
+conv
+pad
+
+input_13_pad_0!
+strides
+
+input_13_strides_0
+weight
+
+const_4_to_fp16%
+	dilations
+
+input_13_dilations_0
+groups
+
+input_13_groups_0
+x
+
+input_11_cast_fp16
+bias
+
+const_5_to_fp16#
+pad_type
+
+input_13_pad_type_05
+input_15_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_15_cast_fp16
+relu
+x
+
+input_15_cast_fp164
+var_180_cast_fp16
+
+
+
+@
+
+€*&
+name
+
+"
+op_180_cast_fp16n
+const
+mask4_to_fp16_dtype_0
+*+
+name#
+
+"
+mask4_to_fp16_dtype_0*
+val
+
+
+"
+fp16Š
+cast
+x	
+
+mask4"
+dtype
+
+mask4_to_fp16_dtype_00
+mask4_to_fp16
+
+
+
+
+
+€*
+name
+
+
+"
+cast_1š
+mul
+x
+
+var_180_cast_fp16
+y
+
+mask4_to_fp165
+input_17_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_17_cast_fp16l
+const
+input_19_pad_type_0
+*)
+name!
+
+"
+input_19_pad_type_0*
+val
+
+
+"
+customp
+const
+input_19_pad_0
+
+
+*$
+name
+
+"
+input_19_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_19_strides_0
+
+
+*(
+name 
+
+"
+input_19_strides_0*
+val
+
+
+
+
+z
+const$
+input_19_dilations_0
+
+
+**
+name"
+
+"
+input_19_dilations_0*
+val
+
+
+
+
+c
+const
+input_19_groups_0
+*'
+name
+
+"
+input_19_groups_0*
+val
+
+
+°
+const1
+const_6_to_fp16
+
+
+@
+@
+
+*%
+name
+
+"
+const_6_to_fp16*M
+valF
+
+
+@
+@
+
+*$
+@model_path/weights/weight.bin€ºŒ
+const
+const_7_to_fp16
+
+
+
+@*%
+name
+
+"
+const_7_to_fp16*;
+val4
+
+
+
+@*$
+@model_path/weights/weight.binÀúë
+conv
+pad
+
+input_19_pad_0!
+strides
+
+input_19_strides_0
+weight
+
+const_6_to_fp16%
+	dilations
+
+input_19_dilations_0
+groups
+
+input_19_groups_0
+x
+
+input_17_cast_fp16
+bias
+
+const_7_to_fp16#
+pad_type
+
+input_19_pad_type_05
+input_21_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_21_cast_fp16
+relu
+x
+
+input_21_cast_fp164
+var_202_cast_fp16
+
+
+
+@
+
+€*&
+name
+
+"
+op_202_cast_fp16š
+mul
+x
+
+var_202_cast_fp16
+y
+
+mask4_to_fp165
+input_23_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_23_cast_fp16l
+const
+input_25_pad_type_0
+*)
+name!
+
+"
+input_25_pad_type_0*
+val
+
+
+"
+customp
+const
+input_25_pad_0
+
+
+*$
+name
+
+"
+input_25_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_25_strides_0
+
+
+*(
+name 
+
+"
+input_25_strides_0*
+val
+
+
+
+
+z
+const$
+input_25_dilations_0
+
+
+**
+name"
+
+"
+input_25_dilations_0*
+val
+
+
+
+
+c
+const
+input_25_groups_0
+*'
+name
+
+"
+input_25_groups_0*
+val
+
+
+°
+const1
+const_8_to_fp16
+
+
+@
+@
+
+*%
+name
+
+"
+const_8_to_fp16*M
+valF
+
+
+@
+@
+
+*$
+@model_path/weights/weight.bin€üŒ
+const
+const_9_to_fp16
+
+
+
+@*%
+name
+
+"
+const_9_to_fp16*;
+val4
+
+
+
+@*$
+@model_path/weights/weight.binÀ¼á
+conv
+pad
+
+input_25_pad_0!
+strides
+
+input_25_strides_0
+weight
+
+const_8_to_fp16%
+	dilations
+
+input_25_dilations_0
+groups
+
+input_25_groups_0
+x
+
+input_23_cast_fp16
+bias
+
+const_9_to_fp16#
+pad_type
+
+input_25_pad_type_00
+y_1_cast_fp16
+
+
+
+@
+
+€*#
+name
+
+"
+y_1_cast_fp16›
+add
+x
+
+input_17_cast_fp16
+y
+
+y_1_cast_fp165
+input_27_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_27_cast_fp16
+relu
+x
+
+input_27_cast_fp164
+var_226_cast_fp16
+
+
+
+@
+
+€*&
+name
+
+"
+op_226_cast_fp16š
+mul
+x
+
+var_226_cast_fp16
+y
+
+mask4_to_fp165
+input_29_cast_fp16
+
+
+
+@
+
+€*(
+name 
+
+"
+input_29_cast_fp16l
+const
+input_31_pad_type_0
+*)
+name!
+
+"
+input_31_pad_type_0*
+val
+
+
+"
+customp
+const
+input_31_pad_0
+
+
+*$
+name
+
+"
+input_31_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_31_strides_0
+
+
+*(
+name 
+
+"
+input_31_strides_0*
+val
+
+
+
+
+z
+const$
+input_31_dilations_0
+
+
+**
+name"
+
+"
+input_31_dilations_0*
+val
+
+
+
+
+c
+const
+input_31_groups_0
+*'
+name
+
+"
+input_31_groups_0*
+val
+
+
+²
+const2
+const_10_to_fp16
+
+
+`
+@
+
+*&
+name
+
+"
+const_10_to_fp16*M
+valF
+
+
+`
+@
+
+*$
+@model_path/weights/weight.bin€¾
+const 
+const_11_to_fp16
+
+
+
+`*&
+name
+
+"
+const_11_to_fp16*;
+val4
+
+
+
+`*$
+@model_path/weights/weight.binÀí
+conv
+pad
+
+input_31_pad_0!
+strides
+
+input_31_strides_0
+weight
+
+const_10_to_fp16%
+	dilations
+
+input_31_dilations_0
+groups
+
+input_31_groups_0
+x
+
+input_29_cast_fp16
+bias
+
+const_11_to_fp16#
+pad_type
+
+input_31_pad_type_05
+input_33_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_33_cast_fp16
+relu
+x
+
+input_33_cast_fp164
+var_249_cast_fp16
+
+
+
+`
+
+€*&
+name
+
+"
+op_249_cast_fp16š
+mul
+x
+
+var_249_cast_fp16
+y
+
+mask4_to_fp165
+input_35_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_35_cast_fp16l
+const
+input_37_pad_type_0
+*)
+name!
+
+"
+input_37_pad_type_0*
+val
+
+
+"
+customp
+const
+input_37_pad_0
+
+
+*$
+name
+
+"
+input_37_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_37_strides_0
+
+
+*(
+name 
+
+"
+input_37_strides_0*
+val
+
+
+
+
+z
+const$
+input_37_dilations_0
+
+
+**
+name"
+
+"
+input_37_dilations_0*
+val
+
+
+
+
+c
+const
+input_37_groups_0
+*'
+name
+
+"
+input_37_groups_0*
+val
+
+
+²
+const2
+const_12_to_fp16
+
+
+`
+`
+
+*&
+name
+
+"
+const_12_to_fp16*M
+valF
+
+
+`
+`
+
+*$
+@model_path/weights/weight.binÀ 
+const 
+const_13_to_fp16
+
+
+
+`*&
+name
+
+"
+const_13_to_fp16*;
+val4
+
+
+
+`*$
+@model_path/weights/weight.bin€±í
+conv
+pad
+
+input_37_pad_0!
+strides
+
+input_37_strides_0
+weight
+
+const_12_to_fp16%
+	dilations
+
+input_37_dilations_0
+groups
+
+input_37_groups_0
+x
+
+input_35_cast_fp16
+bias
+
+const_13_to_fp16#
+pad_type
+
+input_37_pad_type_05
+input_39_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_39_cast_fp16
+relu
+x
+
+input_39_cast_fp164
+var_271_cast_fp16
+
+
+
+`
+
+€*&
+name
+
+"
+op_271_cast_fp16š
+mul
+x
+
+var_271_cast_fp16
+y
+
+mask4_to_fp165
+input_41_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_41_cast_fp16l
+const
+input_43_pad_type_0
+*)
+name!
+
+"
+input_43_pad_type_0*
+val
+
+
+"
+customp
+const
+input_43_pad_0
+
+
+*$
+name
+
+"
+input_43_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_43_strides_0
+
+
+*(
+name 
+
+"
+input_43_strides_0*
+val
+
+
+
+
+z
+const$
+input_43_dilations_0
+
+
+**
+name"
+
+"
+input_43_dilations_0*
+val
+
+
+
+
+c
+const
+input_43_groups_0
+*'
+name
+
+"
+input_43_groups_0*
+val
+
+
+²
+const2
+const_14_to_fp16
+
+
+`
+`
+
+*&
+name
+
+"
+const_14_to_fp16*M
+valF
+
+
+`
+`
+
+*$
+@model_path/weights/weight.bin€³
+const 
+const_15_to_fp16
+
+
+
+`*&
+name
+
+"
+const_15_to_fp16*;
+val4
+
+
+
+`*$
+@model_path/weights/weight.binÀÃ'ã
+conv
+pad
+
+input_43_pad_0!
+strides
+
+input_43_strides_0
+weight
+
+const_14_to_fp16%
+	dilations
+
+input_43_dilations_0
+groups
+
+input_43_groups_0
+x
+
+input_41_cast_fp16
+bias
+
+const_15_to_fp16#
+pad_type
+
+input_43_pad_type_00
+y_3_cast_fp16
+
+
+
+`
+
+€*#
+name
+
+"
+y_3_cast_fp16›
+add
+x
+
+input_35_cast_fp16
+y
+
+y_3_cast_fp165
+input_45_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_45_cast_fp16
+relu
+x
+
+input_45_cast_fp164
+var_295_cast_fp16
+
+
+
+`
+
+€*&
+name
+
+"
+op_295_cast_fp16š
+mul
+x
+
+var_295_cast_fp16
+y
+
+mask4_to_fp165
+input_47_cast_fp16
+
+
+
+`
+
+€*(
+name 
+
+"
+input_47_cast_fp16l
+const
+input_49_pad_type_0
+*)
+name!
+
+"
+input_49_pad_type_0*
+val
+
+
+"
+customp
+const
+input_49_pad_0
+
+
+*$
+name
+
+"
+input_49_pad_0*!
+val
+
+
+
+
+
+v
+const"
+input_49_strides_0
+
+
+*(
+name 
+
+"
+input_49_strides_0*
+val
+
+
+
+
+z
+const$
+input_49_dilations_0
+
+
+**
+name"
+
+"
+input_49_dilations_0*
+val
+
+
+
+
+c
+const
+input_49_groups_0
+*'
+name
+
+"
+input_49_groups_0*
+val
+
+
+´
+const3
+const_16_to_fp16
+
+
+€
+`
+
+*&
+name
+
+"
+const_16_to_fp16*N
+valG
+
+
+€
+`
+
+*$
+@model_path/weights/weight.binÀÅ'
+const!
+const_17_to_fp16
+
+
+€*&
+name
+
+"
+const_17_to_fp16*<
+val5
+
+
+€*$
+@model_path/weights/weight.bin€†5î
+conv
+pad
+
+input_49_pad_0!
+strides
+
+input_49_strides_0
+weight
+
+const_16_to_fp16%
+	dilations
+
+input_49_dilations_0
+groups
+
+input_49_groups_0
+x
+
+input_47_cast_fp16
+bias
+
+const_17_to_fp16#
+pad_type
+
+input_49_pad_type_06
+input_51_cast_fp16 
+
+
+
+€
+
+€*(
+name 
+
+"
+input_51_cast_fp16…
+relu
+x
+
+input_51_cast_fp166
+input_53_cast_fp16 
+
+
+
+€
+
+€*(
+name 
+
+"
+input_53_cast_fp16k
+const
+input_55_pad_type_0
+*)
+name!
+
+"
+input_55_pad_type_0*
+val
+
+	"
+validv
+const"
+input_55_strides_0
+
+
+*(
+name 
+
+"
+input_55_strides_0*
+val
+
+
+
+
+p
+const
+input_55_pad_0
+
+
+*$
+name
+
+"
+input_55_pad_0*!
+val
+
+
+
+
+
+    z
+const$
+input_55_dilations_0
+
+
+**
+name"
+
+"
+input_55_dilations_0*
+val
+
+
+
+
+c
+const
+input_55_groups_0
+*'
+name
+
+"
+input_55_groups_0*
+val
+
+
+¶
+const4
+const_18_to_fp16 
+
+
+ 
+€
+
+*&
+name
+
+"
+const_18_to_fp16*O
+valH 
+
+
+ 
+€
+
+*$
+@model_path/weights/weight.binÀˆ5
+const!
+const_19_to_fp16
+
+
+ *&
+name
+
+"
+const_19_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.bin€‰:î
+conv
+pad
+
+input_55_pad_0!
+strides
+
+input_55_strides_0
+weight
+
+const_18_to_fp16%
+	dilations
+
+input_55_dilations_0
+groups
+
+input_55_groups_0
+x
+
+input_53_cast_fp16
+bias
+
+const_19_to_fp16#
+pad_type
+
+input_55_pad_type_06
+input_57_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_57_cast_fp16‚
+relu
+x
+
+input_57_cast_fp165
+var_339_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_339_cast_fp16›
+mul
+x
+
+var_339_cast_fp16
+y
+
+mask4_to_fp166
+input_59_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_59_cast_fp16l
+const
+input_61_pad_type_0
+*)
+name!
+
+"
+input_61_pad_type_0*
+val
+
+
+"
+customp
+const
+input_61_pad_0
+
+
+*$
+name
+
+"
+input_61_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_61_strides_0
+
+
+*(
+name 
+
+"
+input_61_strides_0*
+val
+
+
+
+
+z
+const$
+input_61_dilations_0
+
+
+**
+name"
+
+"
+input_61_dilations_0*
+val
+
+
+
+
+c
+const
+input_61_groups_0
+*'
+name
+
+"
+input_61_groups_0*
+val
+
+
+¶
+const4
+const_20_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_20_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.bin€Œ:
+const!
+const_21_to_fp16
+
+
+ *&
+name
+
+"
+const_21_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.binÀ¼Cî
+conv
+pad
+
+input_61_pad_0!
+strides
+
+input_61_strides_0
+weight
+
+const_20_to_fp16%
+	dilations
+
+input_61_dilations_0
+groups
+
+input_61_groups_0
+x
+
+input_59_cast_fp16
+bias
+
+const_21_to_fp16#
+pad_type
+
+input_61_pad_type_06
+input_63_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_63_cast_fp16‚
+relu
+x
+
+input_63_cast_fp165
+var_361_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_361_cast_fp16›
+mul
+x
+
+var_361_cast_fp16
+y
+
+mask4_to_fp166
+input_65_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_65_cast_fp16l
+const
+input_67_pad_type_0
+*)
+name!
+
+"
+input_67_pad_type_0*
+val
+
+
+"
+customp
+const
+input_67_pad_0
+
+
+*$
+name
+
+"
+input_67_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_67_strides_0
+
+
+*(
+name 
+
+"
+input_67_strides_0*
+val
+
+
+
+
+z
+const$
+input_67_dilations_0
+
+
+**
+name"
+
+"
+input_67_dilations_0*
+val
+
+
+
+
+c
+const
+input_67_groups_0
+*'
+name
+
+"
+input_67_groups_0*
+val
+
+
+¶
+const4
+const_22_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_22_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.binÀ¿C
+const!
+const_23_to_fp16
+
+
+ *&
+name
+
+"
+const_23_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.bin€ğLä
+conv
+pad
+
+input_67_pad_0!
+strides
+
+input_67_strides_0
+weight
+
+const_22_to_fp16%
+	dilations
+
+input_67_dilations_0
+groups
+
+input_67_groups_0
+x
+
+input_65_cast_fp16
+bias
+
+const_23_to_fp16#
+pad_type
+
+input_67_pad_type_01
+y_5_cast_fp16 
+
+
+
+ 
+
+€*#
+name
+
+"
+y_5_cast_fp16œ
+add
+x
+
+input_59_cast_fp16
+y
+
+y_5_cast_fp166
+input_69_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_69_cast_fp16‚
+relu
+x
+
+input_69_cast_fp165
+var_385_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_385_cast_fp16›
+mul
+x
+
+var_385_cast_fp16
+y
+
+mask4_to_fp166
+input_71_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_71_cast_fp16l
+const
+input_73_pad_type_0
+*)
+name!
+
+"
+input_73_pad_type_0*
+val
+
+
+"
+customp
+const
+input_73_pad_0
+
+
+*$
+name
+
+"
+input_73_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_73_strides_0
+
+
+*(
+name 
+
+"
+input_73_strides_0*
+val
+
+
+
+
+z
+const$
+input_73_dilations_0
+
+
+**
+name"
+
+"
+input_73_dilations_0*
+val
+
+
+
+
+c
+const
+input_73_groups_0
+*'
+name
+
+"
+input_73_groups_0*
+val
+
+
+¶
+const4
+const_24_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_24_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.bin€óL
+const!
+const_25_to_fp16
+
+
+ *&
+name
+
+"
+const_25_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.binÀ£Vî
+conv
+pad
+
+input_73_pad_0!
+strides
+
+input_73_strides_0
+weight
+
+const_24_to_fp16%
+	dilations
+
+input_73_dilations_0
+groups
+
+input_73_groups_0
+x
+
+input_71_cast_fp16
+bias
+
+const_25_to_fp16#
+pad_type
+
+input_73_pad_type_06
+input_75_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_75_cast_fp16‚
+relu
+x
+
+input_75_cast_fp165
+var_407_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_407_cast_fp16›
+mul
+x
+
+var_407_cast_fp16
+y
+
+mask4_to_fp166
+input_77_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_77_cast_fp16l
+const
+input_79_pad_type_0
+*)
+name!
+
+"
+input_79_pad_type_0*
+val
+
+
+"
+customp
+const
+input_79_pad_0
+
+
+*$
+name
+
+"
+input_79_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_79_strides_0
+
+
+*(
+name 
+
+"
+input_79_strides_0*
+val
+
+
+
+
+z
+const$
+input_79_dilations_0
+
+
+**
+name"
+
+"
+input_79_dilations_0*
+val
+
+
+
+
+c
+const
+input_79_groups_0
+*'
+name
+
+"
+input_79_groups_0*
+val
+
+
+¶
+const4
+const_26_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_26_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.binÀ¦V
+const!
+const_27_to_fp16
+
+
+ *&
+name
+
+"
+const_27_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.bin€×_ä
+conv
+pad
+
+input_79_pad_0!
+strides
+
+input_79_strides_0
+weight
+
+const_26_to_fp16%
+	dilations
+
+input_79_dilations_0
+groups
+
+input_79_groups_0
+x
+
+input_77_cast_fp16
+bias
+
+const_27_to_fp16#
+pad_type
+
+input_79_pad_type_01
+y_7_cast_fp16 
+
+
+
+ 
+
+€*#
+name
+
+"
+y_7_cast_fp16œ
+add
+x
+
+input_71_cast_fp16
+y
+
+y_7_cast_fp166
+input_81_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_81_cast_fp16‚
+relu
+x
+
+input_81_cast_fp165
+var_431_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_431_cast_fp16›
+mul
+x
+
+var_431_cast_fp16
+y
+
+mask4_to_fp166
+input_83_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_83_cast_fp16l
+const
+input_85_pad_type_0
+*)
+name!
+
+"
+input_85_pad_type_0*
+val
+
+
+"
+customp
+const
+input_85_pad_0
+
+
+*$
+name
+
+"
+input_85_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_85_strides_0
+
+
+*(
+name 
+
+"
+input_85_strides_0*
+val
+
+
+
+
+z
+const$
+input_85_dilations_0
+
+
+**
+name"
+
+"
+input_85_dilations_0*
+val
+
+
+
+
+c
+const
+input_85_groups_0
+*'
+name
+
+"
+input_85_groups_0*
+val
+
+
+¶
+const4
+const_28_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_28_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.bin€Ú_
+const!
+const_29_to_fp16
+
+
+ *&
+name
+
+"
+const_29_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.binÀŠiî
+conv
+pad
+
+input_85_pad_0!
+strides
+
+input_85_strides_0
+weight
+
+const_28_to_fp16%
+	dilations
+
+input_85_dilations_0
+groups
+
+input_85_groups_0
+x
+
+input_83_cast_fp16
+bias
+
+const_29_to_fp16#
+pad_type
+
+input_85_pad_type_06
+input_87_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_87_cast_fp16‚
+relu
+x
+
+input_87_cast_fp165
+var_453_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_453_cast_fp16›
+mul
+x
+
+var_453_cast_fp16
+y
+
+mask4_to_fp166
+input_89_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_89_cast_fp16l
+const
+input_91_pad_type_0
+*)
+name!
+
+"
+input_91_pad_type_0*
+val
+
+
+"
+customp
+const
+input_91_pad_0
+
+
+*$
+name
+
+"
+input_91_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_91_strides_0
+
+
+*(
+name 
+
+"
+input_91_strides_0*
+val
+
+
+
+
+z
+const$
+input_91_dilations_0
+
+
+**
+name"
+
+"
+input_91_dilations_0*
+val
+
+
+
+
+c
+const
+input_91_groups_0
+*'
+name
+
+"
+input_91_groups_0*
+val
+
+
+¶
+const4
+const_30_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_30_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.binÀi
+const!
+const_31_to_fp16
+
+
+ *&
+name
+
+"
+const_31_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.bin€¾rä
+conv
+pad
+
+input_91_pad_0!
+strides
+
+input_91_strides_0
+weight
+
+const_30_to_fp16%
+	dilations
+
+input_91_dilations_0
+groups
+
+input_91_groups_0
+x
+
+input_89_cast_fp16
+bias
+
+const_31_to_fp16#
+pad_type
+
+input_91_pad_type_01
+y_9_cast_fp16 
+
+
+
+ 
+
+€*#
+name
+
+"
+y_9_cast_fp16œ
+add
+x
+
+input_83_cast_fp16
+y
+
+y_9_cast_fp166
+input_93_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_93_cast_fp16‚
+relu
+x
+
+input_93_cast_fp165
+var_477_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_477_cast_fp16›
+mul
+x
+
+var_477_cast_fp16
+y
+
+mask4_to_fp166
+input_95_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_95_cast_fp16l
+const
+input_97_pad_type_0
+*)
+name!
+
+"
+input_97_pad_type_0*
+val
+
+
+"
+customp
+const
+input_97_pad_0
+
+
+*$
+name
+
+"
+input_97_pad_0*!
+val
+
+
+
+
+
+  v
+const"
+input_97_strides_0
+
+
+*(
+name 
+
+"
+input_97_strides_0*
+val
+
+
+
+
+z
+const$
+input_97_dilations_0
+
+
+**
+name"
+
+"
+input_97_dilations_0*
+val
+
+
+
+
+c
+const
+input_97_groups_0
+*'
+name
+
+"
+input_97_groups_0*
+val
+
+
+¶
+const4
+const_32_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_32_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.bin€Ár
+const!
+const_33_to_fp16
+
+
+ *&
+name
+
+"
+const_33_to_fp16*<
+val5
+
+
+ *$
+@model_path/weights/weight.binÀñ{î
+conv
+pad
+
+input_97_pad_0!
+strides
+
+input_97_strides_0
+weight
+
+const_32_to_fp16%
+	dilations
+
+input_97_dilations_0
+groups
+
+input_97_groups_0
+x
+
+input_95_cast_fp16
+bias
+
+const_33_to_fp16#
+pad_type
+
+input_97_pad_type_06
+input_99_cast_fp16 
+
+
+
+ 
+
+€*(
+name 
+
+"
+input_99_cast_fp16‚
+relu
+x
+
+input_99_cast_fp165
+var_499_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_499_cast_fp16
+mul
+x
+
+var_499_cast_fp16
+y
+
+mask4_to_fp167
+input_101_cast_fp16 
+
+
+
+ 
+
+€*)
+name!
+
+"
+input_101_cast_fp16n
+const
+input_103_pad_type_0
+**
+name"
+
+"
+input_103_pad_type_0*
+val
+
+
+"
+customr
+const
+input_103_pad_0
+
+
+*%
+name
+
+"
+input_103_pad_0*!
+val
+
+
+
+
+
+  x
+const#
+input_103_strides_0
+
+
+*)
+name!
+
+"
+input_103_strides_0*
+val
+
+
+
+
+|
+const%
+input_103_dilations_0
+
+
+*+
+name#
+
+"
+input_103_dilations_0*
+val
+
+
+
+
+e
+const
+input_103_groups_0
+*(
+name 
+
+"
+input_103_groups_0*
+val
+
+
+¶
+const4
+const_34_to_fp16 
+
+
+ 
+ 
+
+*&
+name
+
+"
+const_34_to_fp16*O
+valH 
+
+
+ 
+ 
+
+*$
+@model_path/weights/weight.binÀô{‘
+const!
+const_35_to_fp16
+
+
+ *&
+name
+
+"
+const_35_to_fp16*=
+val6
+
+
+ *%
+@model_path/weights/weight.bin€¥…æ
+conv
+pad
+
+input_103_pad_0"
+strides
+
+input_103_strides_0
+weight
+
+const_34_to_fp16&
+	dilations
+
+input_103_dilations_0 
+groups
+
+input_103_groups_0
+x
+
+input_101_cast_fp16
+bias
+
+const_35_to_fp16$
+pad_type
+
+input_103_pad_type_0/
+y_cast_fp16 
+
+
+
+ 
+
+€*!
+name
+
+"
+y_cast_fp16œ
+add
+x
+
+input_95_cast_fp16
+y
+
+y_cast_fp167
+input_105_cast_fp16 
+
+
+
+ 
+
+€*)
+name!
+
+"
+input_105_cast_fp16ƒ
+relu
+x
+
+input_105_cast_fp165
+var_523_cast_fp16 
+
+
+
+ 
+
+€*&
+name
+
+"
+op_523_cast_fp16•
+mul
+x
+
+var_523_cast_fp16
+y
+
+mask4_to_fp163
+input_cast_fp16 
+
+
+
+ 
+
+€*%
+name
+
+"
+input_cast_fp16h
+const
+var_535_pad_type_0
+*'
+name
+
+"
+op_535_pad_type_0*
+val
+
+	"
+valids
+const!
+var_535_strides_0
+
+
+*&
+name
+
+"
+op_535_strides_0*
+val
+
+
+
+
+m
+const
+var_535_pad_0
+
+
+*"
+name
+
+"
+op_535_pad_0*!
+val
+
+
+
+
+
+    w
+const#
+var_535_dilations_0
+
+
+*(
+name 
+
+"
+op_535_dilations_0*
+val
+
+
+
+
+`
+const
+var_535_groups_0
+*%
+name
+
+"
+op_535_groups_0*
+val
+
+
+Ñ
+constA
+net_classifier_weight_to_fp16 
+
+
+À
+ 
+
+*3
+name+
+#
+!"
+net_classifier_weight_to_fp16*P
+valI 
+
+
+À
+ 
+
+*%
+@model_path/weights/weight.bin€¨…§
+const,
+net_classifier_bias_to_fp16
+
+
+À*1
+name)
+!
+"
+net_classifier_bias_to_fp16*=
+val6
+
+
+À*%
+@model_path/weights/weight.binÀˆû
+conv
+pad
+
+var_535_pad_0 
+strides
+
+var_535_strides_0+
+weight!
+
+net_classifier_weight_to_fp16$
+	dilations
+
+var_535_dilations_0
+groups
+
+var_535_groups_0
+x
+
+input_cast_fp16'
+bias
+
+net_classifier_bias_to_fp16"
+pad_type
+
+var_535_pad_type_05
+var_535_cast_fp16 
+
+
+
+À
+
+€*&
+name
+
+"
+op_535_cast_fp16l
+const
+var_537_axes_0
+
+
+*#
+name
+
+"
+op_537_axes_0*
+val
+
+
+
+
+š
+squeeze
+x
+
+var_535_cast_fp16
+axes
+
+var_537_axes_0/
+var_537_cast_fp16
+
+
+
+À
+€*&
+name
+
+"
+op_537_cast_fp16n
+const
+var_540_perm_0
+
+
+*#
+name
+
+"
+op_540_perm_0* 
+val
+
+
+	
+
+ Œ
+	transpose
+x
+
+var_537_cast_fp16
+perm
+
+var_540_perm_0$
+logits
+
+
+
+€
+À*!
+name
+
+"
+transpose_0"å
+	buildInfo×"
+
+
+Ä"Á
+6
+!
+
+"
+coremltools-version
+	
+"
+9.0
+@
+)
+!
+"
+coremltools-component-torch
+
+	"
+2.7.0
+E
+(
+ 
+"
+coremltools-source-dialect
+
+"
+TorchScript

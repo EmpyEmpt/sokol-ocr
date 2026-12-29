@@ -1,0 +1,49 @@
+Sokol OCR embedded reader and supporting classifiers
+
+The CPU and Core ML exports share the Sokol restore checkpoint at step 311500.
+Checkpoint SHA-256
+1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771
+
+The recognizer descends from the step 164000 Sokol model trained on synthetic
+text. Later stages used rendered interface strings, prose, code, short labels
+and visual variations of difficult training examples. Sokol selected excerpts,
+normalized whitespace and Unicode, changed case, combined fragments with
+authored templates and rendered new layouts using local fonts. Training also
+used simulated display artifacts, including changes in scale and contrast.
+
+The following credits cover material used in these training pools and in
+the script classifiers. The source tree carries the named license texts in
+models/SokolPacks-native24/licenses/. In a packaged Mac build see Notices/Han16/.
+BABEL_LICENSE accompanies this notice.
+
+Android 15.0.0 r1 interface translations
+Copyright The Android Open Source Project. Apache License 2.0, APACHE-2.0.
+https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-15.0.0_r1/core/res/res/
+
+Chromium interface translations
+Copyright 2015 The Chromium Authors. BSD 3-Clause, CHROMIUM_LICENSE.
+https://github.com/chromium/chromium/tree/8cc288e2bdcdb38809035e51f624c27d39556d2d/chrome/app/resources
+
+Unicode Common Locale Data Repository release 46
+Copyright 2004-2024 Unicode, Inc. Unicode License v3, UNICODE_LICENSE.
+https://github.com/unicode-org/cldr/tree/release-46/common
+Babel 2.17.0 supplied locale data for text generation.
+Copyright (c) 2013-2025 by the Babel Team. BSD 3-Clause, BABEL_LICENSE.
+https://github.com/python-babel/babel/tree/v2.17.0
+
+Tatoeba contributors, CC0-only export
+CC0 1.0 Universal, CC0-1.0.
+https://downloads.tatoeba.org/exports/sentences_CC0.csv
+The original export used for the base training pool had SHA-256
+5ac7f364195ccee894e76185fc9505b7ed9c1a1b554e69b1a0760668a5f57106.
+
+The language identification profiles used a different Chromium revision,
+670b6f192f4668d2ac2c06bd77ec3e4eeda7d648. The translation bundles were
+generated_resources, components_strings, ash_strings, ui_strings and
+chromium_strings. For the Android and Unicode inputs and further modifications,
+see NOTICE.challenger, inputs-challenger.json and inputs-context.json.
+https://github.com/chromium/chromium/tree/670b6f192f4668d2ac2c06bd77ec3e4eeda7d648
+
+The embedded CJK vocabularies and layout classifiers have additional credits
+in the Han16, supplementary text and web training notices. Preserve those
+notices and the language identification credits with embedded-only builds.

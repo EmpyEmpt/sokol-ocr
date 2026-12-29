@@ -1,0 +1,25 @@
+Sokol OCR expanded CJK title supplement
+
+This supplement reuses the CJK training sources documented in the Han16
+NOTICE and source notices. Text selection includes additional fragments,
+display headings, regional labels, and related-character examples rendered
+with multiple fonts, tighter spacing, soft outlines, irregular backgrounds,
+compression, and scale changes. These training images are synthetic.
+
+The following font families are used locally under the SIL Open Font
+License 1.1. All notices and the per-file copyright metadata accompany
+this supplement in the fonts directory.
+
+Noto Serif CJK and Noto Sans CJK, regional Chinese, Japanese and Korean cuts
+Ma Shan Zheng
+Klee One
+East Sea Dokdo
+ZCOOL XiaoWei
+
+See fonts/font-credits.json for rights holders and versions, and
+fonts/font-sources.json for immutable source locations and SHA-256 digests.
+The original licenses are retained in fonts/*-OFL.txt. Local system fonts
+are also used with the same constraints documented for Han16.
+
+No font files, training images or raw language corpora are distributed
+with the reader. These credits do not imply endorsement.

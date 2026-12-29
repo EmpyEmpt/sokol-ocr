@@ -1,0 +1,77 @@
+{
+  "prefix": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+  "licensed": {
+    "data/cjk/sources/main-ja.xml": "3e5ff4a7cf05cbef79cc338553bcfcb8347c73fbfcc707068b87ecb4132bd222",
+    "data/cjk/sources/main-ko.xml": "bf34da7ac2faae860b3bae30013a1383639bde16b5224cdd52c674487d57b6c7",
+    "data/cjk/sources/main-tw.xml": "e846d2247b1fb0d5aaa86e3633f2cf2784fe3266a176ab7eb0b61884c1d12e0d",
+    "data/cjk/sources/main-zh.xml": "bc40d32d5f602bae6b5e4ab58f4983a533f3a28c14c4642afca57b095d067862",
+    "data/cjk/sources/Unihan.zip": "b8f000df69de7828d21326a2ffea462b04bc7560022989f7cc704f10521ef3e0",
+    "supplement/source/zh-CN.txt": "c3431534ec4dc0a087546c6e9f254295babec6a42f70bce738da629d41c76ca8",
+    "supplement/source/zh-HK.txt": "0c537e9d65c1f1de10d70a1e0989d929b557628d975bf480d8b3b6fcc6291f26",
+    "supplement/source/zh-TW.txt": "c85d4b4cb9f20195c015d4c74c947c520e6bdc9e50c83d75d0eaa77c67cf2e7b",
+    "supplement/source/zh-wiki.txt": "a4ca1650995b070d72cb200123d3bd592c69668cd270870cc994c08c39135050",
+    "supplement/source/ja.txt": "964acfaa4c6ed0f968fbeb152300ab800bb30fce5b2e4c234201ffb3a971598b",
+    "supplement/source/ko.txt": "75be2666283aa11750903644eb0dfae9994ffe1ecbac20fc4e0d607aed5ffd1d"
+  },
+  "unicode": "16.0.0",
+  "coverage": "8f7ae0d43f070a5d97562c5d3aec9776b47d8d2a35837e1f40898506ccb6bdbb",
+  "total": 16384,
+  "prefix_length": 8192,
+  "appended": 8192,
+  "han": 13501,
+  "sha256": "ecec2c5f02ead80e6773760ff63f2845c95eb9a8aed113d40d7641f2acb1f4ea",
+  "sets": {
+    "all": {
+      "gb2312": 6763,
+      "big5": 13061,
+      "shift_jis": 6356,
+      "ks_x_1001": 4620,
+      "gb1": 3755,
+      "big1": 5411,
+      "jis1": 2966,
+      "cldr": 5365,
+      "variant": 2549,
+      "prose": 7000,
+      "core": 9706
+    },
+    "prefix": {
+      "gb2312": 3738,
+      "big5": 3976,
+      "shift_jis": 3867,
+      "ks_x_1001": 3315,
+      "gb1": 3350,
+      "big1": 3810,
+      "jis1": 2641,
+      "cldr": 4989,
+      "variant": 2344,
+      "prose": 4966,
+      "core": 5284
+    },
+    "added": {
+      "gb2312": 3025,
+      "big5": 6309,
+      "shift_jis": 2151,
+      "ks_x_1001": 1305,
+      "gb1": 405,
+      "big1": 1601,
+      "jis1": 325,
+      "cldr": 376,
+      "variant": 205,
+      "prose": 1989,
+      "core": 4422
+    },
+    "retained": {
+      "gb2312": 6763,
+      "big5": 10285,
+      "shift_jis": 6018,
+      "ks_x_1001": 4620,
+      "gb1": 3755,
+      "big1": 5411,
+      "jis1": 2966,
+      "cldr": 5365,
+      "variant": 2549,
+      "prose": 6955,
+      "core": 9706
+    }
+  }
+}

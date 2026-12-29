@@ -1,0 +1,661 @@
+{
+  "license/CommonVoice": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/LICENSE",
+    "bytes": 6556,
+    "sha256": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c"
+  },
+  "source/ar.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/ar/sentence-collector.txt",
+    "bytes": 3885343,
+    "sha256": "438817d8a0de050edfe4d1da10c7b3d9d77702db44d446f9e08e53f012f6e27e"
+  },
+  "source/he.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/he/sentence-collector.txt",
+    "bytes": 102230,
+    "sha256": "cadf82cce5142ac8e777337cd647e21bf3fc37c44c7e1bb6bc251903ab0e1d0f"
+  },
+  "source/hi.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/hi/sentence-collector.txt",
+    "bytes": 4038286,
+    "sha256": "0de9bc2283188445d3a564974a688083fe6d9c29f11c3c31b4e01dc25af1885c"
+  },
+  "source/bn.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/bn/sentence-collector.txt",
+    "bytes": 60396401,
+    "sha256": "478e389b68dce47a968ae8ff45841882d2a83e2baf70963bbea9a42aba17b7dd"
+  },
+  "source/th.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/th/sentence-collector.txt",
+    "bytes": 6077890,
+    "sha256": "9fbd58d33edd6da3ccf631b21fe6d7a48b1d7c8bfab5b0acdfbac9f0ab7b01ab"
+  },
+  "source/ja.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/ja/sentence-collector.txt",
+    "bytes": 594641,
+    "sha256": "964acfaa4c6ed0f968fbeb152300ab800bb30fce5b2e4c234201ffb3a971598b"
+  },
+  "source/ko.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/ko/sentence-collector.txt",
+    "bytes": 487527,
+    "sha256": "75be2666283aa11750903644eb0dfae9994ffe1ecbac20fc4e0d607aed5ffd1d"
+  },
+  "source/zh-CN.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/zh-CN/sentence-collector.txt",
+    "bytes": 40528,
+    "sha256": "c3431534ec4dc0a087546c6e9f254295babec6a42f70bce738da629d41c76ca8"
+  },
+  "source/zh-TW.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/zh-TW/sentence-collector.txt",
+    "bytes": 379520,
+    "sha256": "c85d4b4cb9f20195c015d4c74c947c520e6bdc9e50c83d75d0eaa77c67cf2e7b"
+  },
+  "source/zh-HK.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/zh-HK/sentence-collector.txt",
+    "bytes": 631252,
+    "sha256": "0c537e9d65c1f1de10d70a1e0989d929b557628d975bf480d8b3b6fcc6291f26"
+  },
+  "source/zh-wiki.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/zh-CN/wiki.zh-cn.txt",
+    "bytes": 2463149,
+    "sha256": "a4ca1650995b070d72cb200123d3bd592c69668cd270870cc994c08c39135050"
+  },
+  "source/bn-wiki.txt": {
+    "url": "https://raw.githubusercontent.com/common-voice/common-voice/b5b5967a2acfd6c7d206f24b635af395c6e6ff1e/server/data/bn/wiki.bn.txt",
+    "bytes": 22675925,
+    "sha256": "e43892b11be9dc1c5a414cd581b32daf6bf273076cfa41421a42a541f85d68df"
+  },
+  "license/Microsoft": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/LICENSE",
+    "bytes": 1141,
+    "blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+  },
+  "source/docs/ar-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/00-course-setup/README.md",
+    "bytes": 18884,
+    "blob": "313cbddf94953658e7173aca870f7e6b7762fdb7",
+    "sha256": "3c3baee27f4e68fd75f456b40ea24f8ad1c38ad10096101e8ee26dc3aa536b18"
+  },
+  "source/docs/ar-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/01-introduction-to-genai/README.md",
+    "bytes": 20119,
+    "blob": "1622ced5b5c8b61e11ece44e7ddc157e7d0bf383",
+    "sha256": "44a407e8ca8ea188301159ec5e35e2f7e2e4a9c464933651f38519aa6da8b441"
+  },
+  "source/docs/ar-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 31156,
+    "blob": "237a362c7037d23bd908df3490ec57423f04df96",
+    "sha256": "d03c9a38904333ab26c63aad4035a22d768b55c9bf01c633abea25e67f6e8b92"
+  },
+  "source/docs/ar-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/06-text-generation-apps/README.md",
+    "bytes": 37049,
+    "blob": "61f22e771f59ac513acf92b7a353ee37e84da2d1",
+    "sha256": "3417740917e918d7ebcad321c72617d20444501608dd41b0f90ebe35edccbb14"
+  },
+  "source/docs/ar-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/07-building-chat-applications/README.md",
+    "bytes": 27541,
+    "blob": "8158513fcee20cd1c4fa358be20ea43fb1ac5ccf",
+    "sha256": "1e4b1733b8ab65a539372d398fe2312ce6a6475aae580e6421c2d93a743a4cb4"
+  },
+  "source/docs/ar-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/08-building-search-applications/README.md",
+    "bytes": 16466,
+    "blob": "c338e84e43edd692b58e797bcc09614d87ea9e81",
+    "sha256": "4a44c54fff66a790fd01e75ed7c9aec51c20e3609d6dfc0e568439f9f41dfd12"
+  },
+  "source/docs/ar-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/09-building-image-applications/README.md",
+    "bytes": 11946,
+    "blob": "8553e1b6df03a6194b76640d8a6f79c4fc05f73b",
+    "sha256": "220871b7385a939b2f0379d13e4a95ae6430fcff1ad09cb498f9eeab99bca83a"
+  },
+  "source/docs/ar-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/10-building-low-code-ai-applications/README.md",
+    "bytes": 40235,
+    "blob": "4cf55eda21f44bd375ca5a50fa8db436077540e7",
+    "sha256": "3c86736eee65602d9301e5488cad9bf2fe8085dcc31a96501556a57610ac99fc"
+  },
+  "source/docs/ar-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/11-integrating-with-function-calling/README.md",
+    "bytes": 28354,
+    "blob": "5a5043a1a6a053c522199ed29e3da1a09063c364",
+    "sha256": "7728ac796577bc5be2fc24faf53f46630b23b6d5a44cbdd6ed44e286a7fd447d"
+  },
+  "source/docs/ar-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ar/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 16883,
+    "blob": "8bba7910aac12161dc76c292812e58bdf119a962",
+    "sha256": "6404279f56e4e891867ff147428b39faac87fc5d2e264da8a47ee7bbbed80c59"
+  },
+  "source/docs/bn-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/00-course-setup/README.md",
+    "bytes": 26908,
+    "blob": "caf9e2d8ced76cc4408c5abd2b8d2e1eac667a58",
+    "sha256": "f54309ddcaeadd1f4982ecd481f271447bcb8743aaea557bc7a5fc018b0f5097"
+  },
+  "source/docs/bn-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/01-introduction-to-genai/README.md",
+    "bytes": 31560,
+    "blob": "559b853baaeb5c99e3def67e6d2adee8d2a7c6f7",
+    "sha256": "132e5e25355e8d42b759a4bef0589ad5ec5a2b52f9cf4c4d32760e71aa8a5041"
+  },
+  "source/docs/bn-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 48361,
+    "blob": "6cded5626cccbd8012dd6c53aadcbafcd6233263",
+    "sha256": "ebf1f0f61b6d333d17215ef18d391ae6b5ad7d13ed13c1724aafe54bea05fceb"
+  },
+  "source/docs/bn-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/06-text-generation-apps/README.md",
+    "bytes": 51520,
+    "blob": "85a63d9cb074713832273d695ab70b98ef901381",
+    "sha256": "79dac3cc27a31e2fce235508893ee1d30d149413a4286df37a60ea693a65695b"
+  },
+  "source/docs/bn-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/07-building-chat-applications/README.md",
+    "bytes": 43679,
+    "blob": "fd0419d1ff998b9ee77639395b535c400144bd79",
+    "sha256": "f3111d10209d8c38419f5cab77e9fd3faaafdba1e764e011f1c8ee1de6114a60"
+  },
+  "source/docs/bn-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/08-building-search-applications/README.md",
+    "bytes": 25315,
+    "blob": "9370319b6de93cbc4581dbd1342e8bed5abd22bc",
+    "sha256": "e62c31235096201f74f3fc6d244dca83d8f375199e3eeb7736a7f703273ce425"
+  },
+  "source/docs/bn-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/09-building-image-applications/README.md",
+    "bytes": 17727,
+    "blob": "89755dc6cd82c39d259ef7b5140f2f262e4927d0",
+    "sha256": "558413a7bc8dc6c18ef2b827152515507abb5cd3b4f12bb14e01f77b0d76c995"
+  },
+  "source/docs/bn-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/10-building-low-code-ai-applications/README.md",
+    "bytes": 66088,
+    "blob": "f57e0e2d877d21eaaa69f8f227afe3e94a0d1055",
+    "sha256": "283a3aec301d2ad95b01a8481bf93702a4497b13e03135f0924cdc9fef2511b8"
+  },
+  "source/docs/bn-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/11-integrating-with-function-calling/README.md",
+    "bytes": 38742,
+    "blob": "970d4d24775545483f83592be7429e001513211b",
+    "sha256": "42851da9cea35126593831b806cb2cc5edaa9e43bace6bd88aad8932a8e6d739"
+  },
+  "source/docs/bn-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/bn/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 25969,
+    "blob": "3502b1b1fa94f2f60789ba3e18578ed4b966683b",
+    "sha256": "80e1afaae7c5c1adcec490dccde8ae62e9b19466cd6563d8b742686c90a9ead9"
+  },
+  "source/docs/he-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/00-course-setup/README.md",
+    "bytes": 18349,
+    "blob": "30cfac028aecf4de05c7075a52e93b18104e069b",
+    "sha256": "99a120b03620499b8fd1f0c5aefb94ce33c0b096217537e456e7253b37db03ce"
+  },
+  "source/docs/he-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/01-introduction-to-genai/README.md",
+    "bytes": 18361,
+    "blob": "2fefdb6f5f71c77af57ea260c1da18fc0bbc2772",
+    "sha256": "72272f34152eb7f75fb85268756746f35c246d1eadfee92c5578bd6d552ddd30"
+  },
+  "source/docs/he-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 30357,
+    "blob": "802f6acce0a659e13db2b447e0895795d978f388",
+    "sha256": "9c1767e98f30bad460f48e44f3b9b3a84dab00b80124f0626a7e0847bdacb667"
+  },
+  "source/docs/he-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/06-text-generation-apps/README.md",
+    "bytes": 35124,
+    "blob": "8429af280ccac02d9253d44750a2f4b26cb9a1f7",
+    "sha256": "ea23c276f5ec09a500db9851fdcee9bab4e10b40f9ddfd9e4c944baa73988d38"
+  },
+  "source/docs/he-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/07-building-chat-applications/README.md",
+    "bytes": 26357,
+    "blob": "24f20bf4030a1885ae5cec5126ad0f3bae1ae3e7",
+    "sha256": "862b7748b5ab531d8f98c2a913e4363cc8d2668e18f3fb950f2b514feb4fc5d2"
+  },
+  "source/docs/he-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/08-building-search-applications/README.md",
+    "bytes": 15891,
+    "blob": "2ca7cb76afed8297bc564ee7808320507056b6f4",
+    "sha256": "6a64a1b5a9fe8fe720876664732858f936e01f6ada8c79a0372e3bd515541127"
+  },
+  "source/docs/he-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/09-building-image-applications/README.md",
+    "bytes": 11560,
+    "blob": "0a58d836ef2821ce8fae30d68dc79ac3440da49d",
+    "sha256": "ebc1d05d4f32913fd3c6fb5fe4a83be2afb2c1102b94ce0cda49a6ec0e73dede"
+  },
+  "source/docs/he-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/10-building-low-code-ai-applications/README.md",
+    "bytes": 37335,
+    "blob": "a66430026ef7a228eadee1e7604f09181500a541",
+    "sha256": "5a3ea31b2b40a8081b4741424547c5f120256cd52e2885f3de04b160a1c705d6"
+  },
+  "source/docs/he-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/11-integrating-with-function-calling/README.md",
+    "bytes": 26686,
+    "blob": "842323fadfd04f06bef4752916525e6849a5edb5",
+    "sha256": "308c2ced150aa479723b44fa81138021a05353ff4b8b33e49efd1cca87d9148f"
+  },
+  "source/docs/he-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 15902,
+    "blob": "6a6d3a986424719302e4b51dcb5a8a0ca59dcee0",
+    "sha256": "57d3a7338a78b196490920531499b1e4b81a6827606db2d24fc668bcd5e29032"
+  },
+  "source/docs/he-14.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/14-the-generative-ai-application-lifecycle/README.md",
+    "bytes": 20223,
+    "blob": "607df1450f31a4df7965aba848f1b83c7f97b0f6",
+    "sha256": "0586a4e15aea30101a65d0d554cb79a905751874a632ee0e748a0fe5b6107cef"
+  },
+  "source/docs/he-15.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/15-rag-and-vector-databases/README.md",
+    "bytes": 22354,
+    "blob": "36c7edd63203ba2727595ac91a9b70895430ddd3",
+    "sha256": "1156e0ab0dbeb68bfcb53a003ded8efaeb0b214a6c4c23ebe0f8bc2063c2f8cd"
+  },
+  "source/docs/he-16.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/16-open-source-models/README.md",
+    "bytes": 9906,
+    "blob": "3e081740c7268943dde7ba406bedcfc4271b6517",
+    "sha256": "34074a2fc0135985d867ab17b7be6b49d26236821e1e389aeeb535d0dfca847b"
+  },
+  "source/docs/he-17.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/17-ai-agents/README.md",
+    "bytes": 37727,
+    "blob": "ce1280bd533ec3cddc2d938956e469b838ca3613",
+    "sha256": "e367ae5ab8dc8c0e75357d2bc1070d2449d5b13a6d5b92f545c23dbbdda0df34"
+  },
+  "source/docs/he-18.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/18-fine-tuning/README.md",
+    "bytes": 24355,
+    "blob": "2ec98987ed2f3f0e8e99908cfb61776cd32b1a04",
+    "sha256": "565bd218024bea4fc52cbb4243b1b2c173ee351c1514b4e337faa6e81ee7971b"
+  },
+  "source/docs/he-19.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/he/19-slm/README.md",
+    "bytes": 30979,
+    "blob": "52ed26d63a80649ead092eb12b5de03c946c2913",
+    "sha256": "e37ceb00a0e11b32a1c26b140cc2654b226e0895216b199654c940ae0becaf40"
+  },
+  "source/docs/hi-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/00-course-setup/README.md",
+    "bytes": 27922,
+    "blob": "f48542ddf9ce7c95a506de79a7aa16ccdf368c7a",
+    "sha256": "3925aa34157df499787435d4c9db49da707739661b65406a609ef0bda582f90f"
+  },
+  "source/docs/hi-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/01-introduction-to-genai/README.md",
+    "bytes": 32338,
+    "blob": "e7e9427e42c1a4bd9d42f182969f4513153d9f32",
+    "sha256": "bad0c2dc3a3bc4814f58d401204ead099c524f42a64172caafff01afe9cf4b5e"
+  },
+  "source/docs/hi-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 51137,
+    "blob": "978fd9080ac9b756f5eb07c8d1d5bbadd0cd1f1a",
+    "sha256": "dc5b2b126680829e1d783a9e04d0a594830ddc5f4f90dd9ce7fdc21d5d79d8e7"
+  },
+  "source/docs/hi-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/06-text-generation-apps/README.md",
+    "bytes": 53207,
+    "blob": "81ad2f37d57b588fa32fce25631a1e8b64ab350a",
+    "sha256": "cdd8e93c68df7397c0c29a995c54d329fc9caf3121db72957d728c8a5457b970"
+  },
+  "source/docs/hi-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/07-building-chat-applications/README.md",
+    "bytes": 45162,
+    "blob": "c0b7c54f16b0f8901b49aae6295aac99d41d00dd",
+    "sha256": "accb6badd7e9fe0f7448eb8bc6af5d7dc0b16783fc4792240a845f8e6c56d4ac"
+  },
+  "source/docs/hi-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/08-building-search-applications/README.md",
+    "bytes": 25161,
+    "blob": "c5bb41cb001983f4234a99d1cefe1aef9e5bdedd",
+    "sha256": "f860ea661d3a19dae0a402f4446caa27a5664db487a2d8592e0b65407dae9050"
+  },
+  "source/docs/hi-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/09-building-image-applications/README.md",
+    "bytes": 17330,
+    "blob": "36b0d7e18799524e45ef7ee0c0479df2c56a6ec8",
+    "sha256": "6396a7f1ea43b3e04eccc2ee18186bee0d9a7148ab636ae42f4098afba55deb4"
+  },
+  "source/docs/hi-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/10-building-low-code-ai-applications/README.md",
+    "bytes": 66097,
+    "blob": "0e2e1ce34088ad41ab7fc48a1e6aff0f0359e845",
+    "sha256": "7acecf6d8690ffd4c8daeff339b47e961d2b12373b76d6c87f3a4a11ffeed470"
+  },
+  "source/docs/hi-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/11-integrating-with-function-calling/README.md",
+    "bytes": 39632,
+    "blob": "3f2f700f753717acec87753b92677044e0369624",
+    "sha256": "0e4bc59de0182b8fe562029ab0ad77c5c464ba1f97d62b1f20d5aa6c8e8c7a2e"
+  },
+  "source/docs/hi-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/hi/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 26258,
+    "blob": "af6e2939af1b5abac9a1b80e733c6c04c041722d",
+    "sha256": "8b8f655fd642f65fe16949fcd091772e223d0b9cba269ad226372b8201c70155"
+  },
+  "source/docs/ja-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/00-course-setup/README.md",
+    "bytes": 18433,
+    "blob": "8ba4cc54894b2f9a52d9c2ef2a75beceac7313bc",
+    "sha256": "74dbc685d76e26fee4c13436920a61570d31b4e6dc81c2be7e13a2bda5c70479"
+  },
+  "source/docs/ja-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/01-introduction-to-genai/README.md",
+    "bytes": 15689,
+    "blob": "fcff8570db2040ca7924530afa632af415b8cc12",
+    "sha256": "f836680ce2e94ac4527d60ffaa968d36521eea7759a1d444d8f6888f3d5187e1"
+  },
+  "source/docs/ja-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 28726,
+    "blob": "892ac1b73a2902dd1e588e10249cf57c6ee62c48",
+    "sha256": "a1336dd674f7f0f74fe9ba41096c1e870998acfbe0fcf34173f6623ad062db6d"
+  },
+  "source/docs/ja-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/06-text-generation-apps/README.md",
+    "bytes": 35038,
+    "blob": "ae10f21925e90ee05307c9b24933640e7676e05a",
+    "sha256": "0709a8c8391613c8a3b788c27a7e22d0ab1a743700a16c189ac6a93c07c93919"
+  },
+  "source/docs/ja-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/07-building-chat-applications/README.md",
+    "bytes": 23149,
+    "blob": "9632bfc0260afdd16a831d49d0e3ede1a644f1e3",
+    "sha256": "875a341da56d777210253f91a0321735b43bae36870ed10a1155251430add1f9"
+  },
+  "source/docs/ja-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/08-building-search-applications/README.md",
+    "bytes": 15966,
+    "blob": "9498bf28dd1d77783a1cc47dd08945e1968f8292",
+    "sha256": "0a5da27db1a076a757df3106ab4557ad62c4b83ba07d7cf49ced052bccf4d401"
+  },
+  "source/docs/ja-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/09-building-image-applications/README.md",
+    "bytes": 11505,
+    "blob": "48e072fd8e24a11b02b8b739ccb360d0cd359bee",
+    "sha256": "a0aff508fe4b40f9d4df928a7fb529232024cf80c796c0510465bb18c4dbce99"
+  },
+  "source/docs/ja-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/10-building-low-code-ai-applications/README.md",
+    "bytes": 32657,
+    "blob": "7385e60bb6baf69e98afae4ab5861114044a6d8b",
+    "sha256": "6529af4e020105fd3eee73ab9b86e89c5fc13e6e815d8cf5eb3f49930b99d44e"
+  },
+  "source/docs/ja-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/11-integrating-with-function-calling/README.md",
+    "bytes": 25294,
+    "blob": "8effb6a03ba7d2105fa6c02ddb82ec414ba1923b",
+    "sha256": "6bf68e674bec863dfd2c418fa48f89c288cc95573c152c43c081d653d06bfa13"
+  },
+  "source/docs/ja-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 14009,
+    "blob": "7c6e65d7aa5d654e5acd10dcdc18838580119e04",
+    "sha256": "552645d5a6cf9f47fa50c2007465af771fdcb213c03b50d9eeb07bd07b1b0cd2"
+  },
+  "source/docs/ja-14.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/14-the-generative-ai-application-lifecycle/README.md",
+    "bytes": 19026,
+    "blob": "4632c989b51e6ded7ceefe093514e29f940f82f5",
+    "sha256": "b5d64fc877646dbaa0ace27491f4897d80fe3839eae485c09ad05e324b57c998"
+  },
+  "source/docs/ja-15.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/15-rag-and-vector-databases/README.md",
+    "bytes": 21602,
+    "blob": "e0f25a78a76b0b2f0006d18c0e3db719c4136177",
+    "sha256": "539a38f826ba9a086224fbef73dfdbe81ae63d344e5a3f58084bab2c75f4a3ee"
+  },
+  "source/docs/ja-16.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/16-open-source-models/README.md",
+    "bytes": 8547,
+    "blob": "f1b0e97937bcf340926fff15f2b692601ede613d",
+    "sha256": "439e484eca18597a8a1777a1a07eeaf8ab39f735a9f285ce2d82c62beb3f5973"
+  },
+  "source/docs/ja-17.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/17-ai-agents/README.md",
+    "bytes": 38010,
+    "blob": "d5067b3d4ee5e71e874785c6125e78b152e4864c",
+    "sha256": "86d958dae3be07555b34c445276933c0796dba56b4c37e728bdf6cf0e12f921a"
+  },
+  "source/docs/ja-18.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/18-fine-tuning/README.md",
+    "bytes": 23626,
+    "blob": "91fa99c1671f644693fef6a22c5e7636f28af998",
+    "sha256": "43a56136f45799460d8a9a9f3e4810a1ed612f4b9a028ac247a8bfb35f888b60"
+  },
+  "source/docs/ja-19.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ja/19-slm/README.md",
+    "bytes": 29868,
+    "blob": "7bf3f8a3511b08a8d3684dbda9591df83df2d1f9",
+    "sha256": "df6c2bff56ab012a3c9333d2b56adaafa00a7d104e734597f49b0ecb177b8cf3"
+  },
+  "source/docs/ko-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/00-course-setup/README.md",
+    "bytes": 16596,
+    "blob": "527f48180ee88a77cb8178e82fff6d53c3bebc35",
+    "sha256": "d3f7bbc56546c0e0d658d7a3f6271dd09ee5ac28fe762ccf6183df39b1adea89"
+  },
+  "source/docs/ko-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/01-introduction-to-genai/README.md",
+    "bytes": 15165,
+    "blob": "352196beb442229166f4e9ec95d1862b2fb66230",
+    "sha256": "f88ce454553644bc55ef5dc23804ff6e786c2c7f63fd83957648d934cffeef0b"
+  },
+  "source/docs/ko-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 25701,
+    "blob": "dfde15ae983c59c5810256b1784347e632d09064",
+    "sha256": "5a82981173dc38a1f71a337dde0376b5e43137d7ba3d99bc63edadd4c70adba9"
+  },
+  "source/docs/ko-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/06-text-generation-apps/README.md",
+    "bytes": 32746,
+    "blob": "7561c44acec7d2f66bfd702159dbb901afe0f0b0",
+    "sha256": "d8bb00de90ec2e5053776a2ec1b6c465e649c863e732d4e9a1caa0ea8faca67d"
+  },
+  "source/docs/ko-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/07-building-chat-applications/README.md",
+    "bytes": 21933,
+    "blob": "6c61b0b8a1dc8632b803ebfbff3e8fa58353f8fd",
+    "sha256": "b2388578ae1aba317209527b3b89e952b114f0af618679df0644a1290d3a0451"
+  },
+  "source/docs/ko-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/08-building-search-applications/README.md",
+    "bytes": 14572,
+    "blob": "4eae7c82fec05b98f167958c23f2e9e758e371b2",
+    "sha256": "9619d00a7acb6e0ce97611a1e6fe4e95d908a60ac75ca0c9411b715381e8e1a2"
+  },
+  "source/docs/ko-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/09-building-image-applications/README.md",
+    "bytes": 11208,
+    "blob": "a70c2a9d4b39c88a236aaaa4a84fe914225ca768",
+    "sha256": "6501759dd8802699fffcffb9f1f39b58c679df427bc5d6e77eb69a588d1e66e4"
+  },
+  "source/docs/ko-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/10-building-low-code-ai-applications/README.md",
+    "bytes": 31249,
+    "blob": "20e218936f144b3a7a2d8b70db454b64af13b16f",
+    "sha256": "5b8d22e4b7d143e3d778d0a83d92e6045e2831c852bf67e124cfd912f37e252f"
+  },
+  "source/docs/ko-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/11-integrating-with-function-calling/README.md",
+    "bytes": 24682,
+    "blob": "be8095efab307683a7d26a1f248e690e1a4948c3",
+    "sha256": "9a8f98a3090c6d0492c7627577d8a6c553513c6f829d89f89c85cd197c6d4f14"
+  },
+  "source/docs/ko-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 12790,
+    "blob": "5854b22e7e8e189ab9d835c87d228a8b63646f49",
+    "sha256": "9c6b552bd35b58d453c59c84f9a32a9788f826de073376ff2a1b6e06d63e5436"
+  },
+  "source/docs/ko-14.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/14-the-generative-ai-application-lifecycle/README.md",
+    "bytes": 17367,
+    "blob": "c8ba8d7fe5e78d4b03446ec6843b78693f1f5dd3",
+    "sha256": "b735a2d285264175193a3b73236f3161731945cdea86a7b4677cf34c1239c19e"
+  },
+  "source/docs/ko-15.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/15-rag-and-vector-databases/README.md",
+    "bytes": 19184,
+    "blob": "323154b37a43e3c2f1bd0ca8464f45d929d62115",
+    "sha256": "2be609b60dcd7b9c448fbbc7b79585c20279c7d50c2016756b968d8358fc87fb"
+  },
+  "source/docs/ko-16.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/16-open-source-models/README.md",
+    "bytes": 8254,
+    "blob": "40a74b50d7495a2bb7702a1faab0e0cca20ffaff",
+    "sha256": "85c6464cba135e2cafce8a36da69bec47f3ab822e43db7a30a53bb7d939e13ce"
+  },
+  "source/docs/ko-17.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/17-ai-agents/README.md",
+    "bytes": 33388,
+    "blob": "9fdbfed065603cabca08e76f925a732b384c628d",
+    "sha256": "a39dcdfa5cf30d060d80aa1bad829d066441a4cb6d16f55c2d7dd63a748dbf85"
+  },
+  "source/docs/ko-18.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/18-fine-tuning/README.md",
+    "bytes": 20527,
+    "blob": "de8e93fb955c9cf931040a0f9064c3e280a7b460",
+    "sha256": "7c4dce66232ef837232f8ad1b12ad750e987c77b5344eeef631262c2e03a83c1"
+  },
+  "source/docs/ko-19.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/ko/19-slm/README.md",
+    "bytes": 27041,
+    "blob": "3cc9c6e2ba5f4c2b059d88325ed526763e591458",
+    "sha256": "99080bc7e28dfe58b2b35929622cf1e71b1e7904415bc309b6ba66cac355c0d0"
+  },
+  "source/docs/th-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/00-course-setup/README.md",
+    "bytes": 26769,
+    "blob": "0c1d1e364cd72ce1f79400a041023305f020ddd4",
+    "sha256": "34bd0db9ff1433436f3dd8d39cf0d9dd719ed9055d9baa0dd8db3d19f2326a6e"
+  },
+  "source/docs/th-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/01-introduction-to-genai/README.md",
+    "bytes": 26420,
+    "blob": "a65156001fcd721500456b999f871dd35eac6ac8",
+    "sha256": "cb749cce4dbfe214549bb08b5771de2e15dc199630ef49c7c49a18ec7f2d9a84"
+  },
+  "source/docs/th-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 44734,
+    "blob": "3ad2f32329bc31950dcdc26b18c25c06fb919b18",
+    "sha256": "47f9ed01d8ec0c0d63a8973b0b61fd634985fa667de59c3a1647a8cc7bac9c61"
+  },
+  "source/docs/th-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/06-text-generation-apps/README.md",
+    "bytes": 49886,
+    "blob": "d6d3635719c9d862efb8a0205755097c81d72849",
+    "sha256": "c260fe41e2b1fcf68381fcff7736dd12aa5cd5a5ee112dfaae45951dcb5f2b47"
+  },
+  "source/docs/th-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/07-building-chat-applications/README.md",
+    "bytes": 41967,
+    "blob": "948d496371d9f40328deb16bf44e692043ba71d3",
+    "sha256": "f0e8db1e1ff80ce0b1534973ecfe116fdc08612514f3899a959073cb26707910"
+  },
+  "source/docs/th-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/08-building-search-applications/README.md",
+    "bytes": 24166,
+    "blob": "bf0a2135452f8aa0f7730d4c77235fbd5b242c83",
+    "sha256": "2b11bd43a8e3e9951a0e6d8b520644e287d49a100451f4d5f1254b20dbcfd7bd"
+  },
+  "source/docs/th-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/09-building-image-applications/README.md",
+    "bytes": 16652,
+    "blob": "4bdde0cab1e3a900a85dc6d7d4166827b095e97b",
+    "sha256": "2d414e683d87e99b0ab086ad2e89de5e5cfd9778f8bffd08708bc418e2e162ee"
+  },
+  "source/docs/th-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/10-building-low-code-ai-applications/README.md",
+    "bytes": 56771,
+    "blob": "b86239aa7c85499199776b90e1ddea47085633f2",
+    "sha256": "4c4d57231a25279780c1b5c22e221638d9122154370b95d640ed34ce5d403b12"
+  },
+  "source/docs/th-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/11-integrating-with-function-calling/README.md",
+    "bytes": 38523,
+    "blob": "b3e39d426f2285abc3c0e37386736e12297f4523",
+    "sha256": "11bcebcecc2ff6a17c155b2e08755a2d3dc37671c86e75788ae1de3550bc4ed3"
+  },
+  "source/docs/th-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/th/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 24688,
+    "blob": "4370a49a7359aa6f5390906e29bdea205e83713b",
+    "sha256": "1d63557e7d17fb9e2da7b1830c85e77cc9bb00d605282101fc7c20aefe1fb82e"
+  },
+  "source/docs/zh-CN-00.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/00-course-setup/README.md",
+    "bytes": 14266,
+    "blob": "1652ad6f0246b79ee226c0ba8cb6ecf8458b506c",
+    "sha256": "560a8fa1c172583b5e3ccd77ef13fb9159967cd904c37f4d677af9aedcd75de1"
+  },
+  "source/docs/zh-CN-01.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/01-introduction-to-genai/README.md",
+    "bytes": 11692,
+    "blob": "3ad042138304bb2e9f9451d73796e96f583c130d",
+    "sha256": "f6465ac7686113a3e0e9796cff01072e0eb3debd8fe22266d78108644dc03db5"
+  },
+  "source/docs/zh-CN-02.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/02-exploring-and-comparing-different-llms/README.md",
+    "bytes": 20174,
+    "blob": "c7a6102ae77c0c7e9553e299b490aa30c6e265c9",
+    "sha256": "fdfab18859b4c3672ca3a2a8247fc1b43cf8485e7a2cd4c54e122553a25ee677"
+  },
+  "source/docs/zh-CN-06.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/06-text-generation-apps/README.md",
+    "bytes": 28416,
+    "blob": "222341ea9a7fcfb2a2cf8528326a38984f3b1bbd",
+    "sha256": "a4301bee4109dd1c18700f65b8e31498b0c49ed846c924dc60c7e0e0648d350a"
+  },
+  "source/docs/zh-CN-07.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/07-building-chat-applications/README.md",
+    "bytes": 17507,
+    "blob": "54780bb17b09a5287568fa76829804bf2c9e499e",
+    "sha256": "afa74ea76457db89673b0d0e39621bab07309b474d50e8768ec5cc4fb3895d5f"
+  },
+  "source/docs/zh-CN-08.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/08-building-search-applications/README.md",
+    "bytes": 11630,
+    "blob": "5b97c60b555432686ebe5bd80e71d74a165611dd",
+    "sha256": "5f6ef0f13a44e036bf8d6871997c02d7d24c11ad23beb7a966f284ae1a3f4061"
+  },
+  "source/docs/zh-CN-09.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/09-building-image-applications/README.md",
+    "bytes": 9350,
+    "blob": "e7f4c2d7d079d6a2b7229235cb7786a5e68f21b7",
+    "sha256": "902a7cb3706cdc68ccdd388de6c36c84887b4cf88f3b9fb2e14ad1131c4bb157"
+  },
+  "source/docs/zh-CN-10.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/10-building-low-code-ai-applications/README.md",
+    "bytes": 25250,
+    "blob": "96d750d9a09d19218f536ca93bbd7b334880a4da",
+    "sha256": "5314f321b1f08ecc8a118c18c714691e285ceb993e4007da8ba7ef47361cf442"
+  },
+  "source/docs/zh-CN-11.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/11-integrating-with-function-calling/README.md",
+    "bytes": 21062,
+    "blob": "87978d17e2c55a9be2453c29f0636bf00fe89af0",
+    "sha256": "7a4d9be02b574a3439d9a2023e889f107622bc5f04c5569aeb3fbe6fe0147130"
+  },
+  "source/docs/zh-CN-12.md": {
+    "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/899f0de456385848e639b37ec639ad6ea097f97a/translations/zh-CN/12-designing-ux-for-ai-applications/README.md",
+    "bytes": 8470,
+    "blob": "02222535b6242ac39817e6f8d07d001c1300ccda",
+    "sha256": "2eb2d31622bdb4f83dc70785f195febeaa3a6ae8b3da0d0cc1c3eb632d0e2f8e"
+  }
+}

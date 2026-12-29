@@ -1,0 +1,56 @@
+{
+  "scope": "CJK CTC-only fitting inputs with first 48 rows reserved per 5,000. See run manifests for sample counts.",
+  "family": "cjk",
+  "renderer": "FreeType",
+  "labels": "NFC logical. Center loss and style mixing disabled.",
+  "sources": "Training-only UI labels, Common Voice sentences, Microsoft technical excerpts and authored patterns.",
+  "locale_groups": {
+    "zh": "Simplified Chinese",
+    "tw": "Traditional Chinese",
+    "ja": "Japanese",
+    "ko": "Korean"
+  },
+  "training_rows": 148560,
+  "reserved_rows": 1440,
+  "groups": {
+    "cjkft": {
+      "first": 53100,
+      "last": 53129,
+      "rows": 150000,
+      "training": 148560,
+      "reserved": 1440,
+      "bytes": 1335940848,
+      "distinct_symbols": 5863,
+      "alphabet_symbols": 8191
+    }
+  },
+  "training_by_locale": {
+    "ko": 44570,
+    "zh": 37138,
+    "tw": 22284,
+    "ja": 44568
+  },
+  "distinct_normalized_labels": 150000,
+  "distinct_normalized_rasters": 150000,
+  "normalization": "NFKC and casefold, then remove non-word characters and underscore.",
+  "manifest_sha256": "6e9698d1316f067e9e6eeeeb0fc7c7a3523ca4b5a8ef4d6039f27577f4cdc5f2",
+  "receipt_sha256": "475e152e75041fbe64c5123a79ad1301ca9478790d16e4a9362ebbf255012863",
+  "source_helpers": {
+    "gen.py": "a3ecccc07e27b7abaaa150b665201fab6586a3ba726b1b82311a7d156b8da3e0",
+    "alphabet.json": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+    "render_windows.py": "aa891cdab6a897edd30a2ee823a5932be8f01ffbd1d1099000b47aa4286ac305",
+    "windows_fonts.py": "09417dd849a3192671d9d092183a19f10f85517a6b69211e84fb55c37071ea7b"
+  },
+  "notices": {
+    "APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "CHROMIUM_LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "NOTICE": "40c5193a37b8bbc17439c5c1cb44f46a144c0fe41fce23d03d970b96daaadb98",
+    "NOTICE-cjk": "8fe56387a4976c0d4103088a886af40a619b7b6d49cb9fbc4dc406e3c9de3a2f",
+    "UNICODE_LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6",
+    "supplement/CC0-1.0": "bf474cdfd02e162603358e4e3615182018cad27593d2bf5e75ca13e4a5a6af0c",
+    "supplement/MIT-Microsoft": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "supplement/NOTICE": "e1c160c254243a88232db69321dcccb829aba0060001f8fe0e5d38f176a2be53",
+    "supplement/sources.json": "7607824bce352d5193b242fa5580fa44f32737f4ef19b97ee97967260a13cb99"
+  }
+}

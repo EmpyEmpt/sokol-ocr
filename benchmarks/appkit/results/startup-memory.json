@@ -1,0 +1,70 @@
+{
+  "sha256": "48abdf7968df664ef92370fde9aa1bb94a18e282fd66f9694e2fd4c9b32bf6d1",
+  "os": "macOS 27.2.1",
+  "chip": "Apple M4",
+  "mix24": {
+    "size": [
+      1152,
+      768
+    ],
+    "sha256": "ab6632a4f726fd4947cf915e93377d6fddbc2229f126ed0ca2cf1a105adb7f27",
+    "previous": {
+      "step": "311500",
+      "backend": "cpu",
+      "device": "auto",
+      "lines": 74,
+      "timing": {
+        "init_ms": 15.07,
+        "read_ms": 5.42,
+        "runs_ms": [
+          9427.6
+        ],
+        "language_ms": 2.286,
+        "total_ms": 9450.391
+      },
+      "expert_us": 9382801,
+      "ocr_us": 9427415
+    },
+    "auto": {
+      "step": "311500",
+      "backend": "cpu",
+      "device": "auto",
+      "lines": 74,
+      "timing": {
+        "init_ms": 2.336,
+        "read_ms": 2.166,
+        "runs_ms": [
+          167.763
+        ],
+        "language_ms": 0.174,
+        "total_ms": 172.443
+      },
+      "expert_us": 163494,
+      "ocr_us": 167762
+    },
+    "prepared_coreml": {
+      "step": "311500",
+      "backend": "coreml",
+      "device": "coreml",
+      "lines": 74,
+      "timing": {
+        "init_ms": 29.71,
+        "read_ms": 1.36,
+        "runs_ms": [
+          41.336
+        ],
+        "language_ms": 0.216,
+        "total_ms": 72.627
+      },
+      "expert_us": 38370,
+      "ocr_us": 41334
+    },
+    "prepare_wall_seconds": 1.2
+  },
+  "screen_memory": {
+    "count": 96,
+    "freeze_sha256": "f9f47b88c13c4f9abbd59ccc67c34babf9ea2e5c6b93deefceaca8f7e7e2e394",
+    "max_rss_bytes": 47726592,
+    "peak_footprint_bytes": 33030840
+  }
+}

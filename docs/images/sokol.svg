@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="232" viewBox="0 0 1160 232" role="img" aria-labelledby="name description">
+  <title id="name">Sokol OCR</title>
+  <desc id="description">A folded falcon and a line recognized in the example screenshot. The words Copy the link occupy 85 by 14 pixels at 445,322.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#0b1628"/><stop offset="1" stop-color="#0c2532"/>
+    </linearGradient>
+    <linearGradient id="wing" x2="1" y2="1">
+      <stop stop-color="#e2fff9"/><stop offset=".76" stop-color="#59e8d2"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7ab6c9" stroke-opacity=".14"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".4" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="f"><path fill="url(#fade)" d="M520 0H1160V232H520z"/></mask>
+    <clipPath id="frame"><rect width="1160" height="232" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1160V232H0z"/>
+    <path fill="url(#grid)" mask="url(#f)" d="M520 0H1160V232H520z"/>
+    <g transform="translate(49 39)">
+      <path fill="#268f9c" d="M52 119 11 133 92 77 163 8 122 86z"/>
+      <path fill="url(#wing)" d="M0 10 101 40 127 71 142 62 174 68 182 83 159 80 135 100 76 112 108 84 54 74 40 59 82 66 27 44z"/>
+      <path fill="#24beaf" d="m0 10 101 30 26 31-59-25zM76 112l59-12-47 15-49 37z"/>
+      <path fill="#0b2936" d="m136 70 21 3-10 5z"/>
+      <path fill="#ffc15f" d="m174 68 11 7-3 15-5-9-13-4z"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="271" y="126" font-size="82" font-weight="700" letter-spacing="-3.6" fill="#f3f8fc">Sokol <tspan fill="#78e6d5">OCR</tspan></text>
+      <text x="275" y="171" font-size="25" letter-spacing=".1" fill="#c6d6e5">Local text recognition for Mac</text>
+      <g transform="translate(742 72)">
+        <path d="M-65 0H433M-65 88H433M0-72V160M337-72V160" stroke="#68e5d4" stroke-opacity=".24" stroke-dasharray="4 5"/>
+        <rect width="337" height="88" fill="#174348" fill-opacity=".72" stroke="#60d9c6" stroke-width="1.5"/>
+        <path d="M-5-5h10V5H-5zm337 0h10V5h-10zM-5 83H5v10H-5zm337 0h10v10h-10z" fill="#7cede0"/>
+        <text x="168.5" y="59" font-size="46" text-anchor="middle" font-weight="500" fill="#f3f8fc">Copy the link</text>
+        <g fill="#9fe7df" font-size="18" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace">
+          <text x="0" y="-19">445, 322</text><text x="337" y="121" text-anchor="end">85 × 14 px</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

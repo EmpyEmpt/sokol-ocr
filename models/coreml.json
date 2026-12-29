@@ -1,0 +1,9 @@
+{
+  "step": 311500,
+  "checkpoint_sha256": "1d368ac4dfa94a818076ecaa19f25ca6d43f157f14a08d2010d868c287496771",
+  "files": {
+    "models/sokol.mlpackage/Manifest.json": "6d05b511b4878c407cd8c8dcfa04f67d6e06160de614d6ac94e90b8866967728",
+    "models/sokol.mlpackage/Data/com.apple.CoreML/model.mlmodel": "b12a12d7e9ec071117f4152432440737847b382d64d871e1a22105e2baf4a1b4",
+    "models/sokol.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "12f16b876946215db21f88ee81df2e05b4a18b70c2e5251ece68810514b55e7f"
+  }
+}

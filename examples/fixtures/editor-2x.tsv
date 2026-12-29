@@ -1,0 +1,30 @@
+x	y	width	height	text
+536	20	157	32	Survey.swift
+52	106	16	30	1
+120	104	284	32	import Foundation
+52	148	16	30	2
+52	190	16	30	3
+120	188	334	32	struct SurveyPoint {
+52	232	16	30	4
+184	230	268	32	let name: String
+52	274	16	30	5
+184	272	301	32	let altitude: Int?
+52	316	16	30	6
+52	358	16	30	7
+184	356	351	32	var caption: String {
+52	400	16	30	8
+248	398	418	32	guard let altitude else {
+52	442	16	30	9
+312	440	434	32	return "Высота не указана"
+37	484	31	30	10
+248	482	17	32	}
+37	526	31	30	11
+248	524	518	32	return "\(name): \(altitude) м"
+37	568	31	30	12
+184	566	17	32	}
+37	610	31	30	13
+120	608	17	32	}
+28	660	58	30	Swift
+774	660	202	30	Line 9, Column 13
+1016	660	113	30	Spaces: 4
+1166	660	74	30	UTF-8

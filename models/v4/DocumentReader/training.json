@@ -1,0 +1,109 @@
+{
+  "branch": "lineMix1",
+  "checkpoint_sha256": "d70a9c176429252f559da7bc791f8ba09c208ee959a731e5b3830c3e3143a2cc",
+  "licenses_sha256": {
+    "APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "BABEL_LICENSE": "7801a84fe811279cb350bdb4fb18f94c36b18ef813fa6aac043b6c6d39484d0d",
+    "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "CHROMIUM_LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "NOTICE": "246d3a36d68e0c4c11581b391c0a82689807d23e84fd04c91ab2750ba59ff72f",
+    "NOTICE-web": "cde4a0c714dcf9785642ad433543da8ff3df1dd01165a5ac829fb07d0130bfef",
+    "NOTICE-win2": "0042d759fd7fac61332e9fe6807774255f884a43e5f2160cd9224f4d3b912321",
+    "NOTICE-win3": "fe55157a1032b7358796e250737657f9fa4aeccdb4f18ef0fe3eae5405c6cfff",
+    "PHOTOS.txt": "ae59e269906355cb4ac23222bc16ec95b9e82e2884a6d0b39f4cc572c41c2ba8",
+    "UNICODE_LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6",
+    "css-LICENSE": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+    "en-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "ja-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "ko-LICENSE": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54",
+    "web-sources.json": "93011f613e872d7ef165040562bd94412820b15b47cb985983e6762546161076",
+    "win3-sources.json": "c7de8d04abb4144361af70f07a6c7a892c8a89dc8a50118a683f38fefe6101d3"
+  },
+  "parents": [
+    {
+      "branch": "realFull",
+      "checkpoint_sha256": "e1b15ec29268bff058dc1137a9a1474e5ff0f19845f9a9a9fb9046702e50ca43",
+      "step": 315700
+    }
+  ],
+  "step": 322100,
+  "training": {
+    "alphabet_sha256": "5b3d101cdb80bc925367eee810a71b1f93108a3e8eec2b28e70985f5ee36416c",
+    "command": "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True SOKOL_NVRTC_CACHE=$PWD/cache/sm80 SOKOL_FAST_SHARDS=1 python3 -u -B training/train_coverage.py --host-stage --tail-padding 24 --packed-muon --auxiliary none --head standard --fused-stem --fast-conv3 --fast-context --fast-residual --context-moments --augmenter fused --pool --bucket-step 16 --log 400 --fast-bn --ctc auto --capture-after 1 --direct-capture --batch 1504 --max-columns 385024 --alphabet training/alphabet-v2.json --shared-prefix 197 --init models/training/web-315700.pt --out runs/lineMix1 --data data/web data/bpages data/nlines --replay data/mac data/style data/win data/hard data/short --replay-fraction 0.58 --steps 6400 --snapshot 1600 --warmup 160 --lr 0.000063 --new-lr-mult 1.15 --muon-lr-mult 0.5 --augment 0.77 --scene-aug 0.019 --dev-lines 3072 --seed 1711",
+    "coverage": {
+      "current_stop": 6400,
+      "ordered_sha256": "e6669bef7d7d8557d8f0ff9e19f8d2ad1dbba9baeeae1b1b1240a854e7c1fafa",
+      "planned_distinct": 631220,
+      "planned_exposures": 7382496,
+      "planned_replay": 4282019,
+      "planned_steps": 6400,
+      "required_steps": 565
+    },
+    "inputs": {
+      "data/bpages": {
+        "bytes": 277676449,
+        "files_sha256": "10232629e8716635998ef1fa1dd8bfbe8d176b386cce0ec5076d7dc5af2d8cec",
+        "first": 23000,
+        "last": 23009,
+        "pairs": 10
+      },
+      "data/hard": {
+        "bytes": 435677531,
+        "files_sha256": "4444413053206b2aaabeccb6ff9fddc6d577ba5b3d98204c93da6db300f1d4e9",
+        "first": 24000,
+        "last": 24009,
+        "pairs": 10
+      },
+      "data/mac": {
+        "bytes": 662679793,
+        "files_sha256": "d0cbdb2ed295b12fe1df13d46b7d064d8fe216a70858fb2c0b23b152e5734d18",
+        "first": 130,
+        "last": 141,
+        "pairs": 12
+      },
+      "data/nlines": {
+        "bytes": 1962162626,
+        "files_sha256": "977973836c3653372292e2dbed6f6355bd1fc05a7a5596c4c30069c41d8bd181",
+        "first": 22000,
+        "last": 22038,
+        "pairs": 39
+      },
+      "data/short": {
+        "bytes": 178488022,
+        "files_sha256": "2706bfc745fa92ae6b53f7e76e4d83a5fc92a3bb9063f8b35dacd8bc4420e5c2",
+        "first": 4400,
+        "last": 4407,
+        "pairs": 8
+      },
+      "data/style": {
+        "bytes": 258251712,
+        "files_sha256": "1d02ab3542cf7a3b61a1c5aeb10dc311e3536dfb3ccb8927e73cded4a68af39f",
+        "first": 1000,
+        "last": 1006,
+        "pairs": 7
+      },
+      "data/web": {
+        "bytes": 1145276169,
+        "files_sha256": "e527a7d9cdb4cb8b6c481f73766d5386cc75cc99d6c058948c1c958304b25b7f",
+        "first": 30000,
+        "last": 30027,
+        "pairs": 28
+      },
+      "data/win": {
+        "bytes": 686505059,
+        "files_sha256": "12f46efbdefff233533a716b58af0df0a7f554f79ca65e41e8b145dca93740aa",
+        "first": 2000,
+        "last": 2013,
+        "pairs": 14
+      }
+    },
+    "receipts_sha256": {
+      "training/real/crops.json": "54cb4b3aad1be29f2ceebf49ac3053df00a5e4a9e7f9b98d6e7d997778501476",
+      "training/real/receipt.json": "20742c892886bfe924c9bb580dc96d8c9667ced6c999c427977c00d159deeccf",
+      "training/receipts/late-runs.json": "41a2821a645dab85de2e5c6d2d621888de08198ee1c4a990a54916fca126f963",
+      "training/scene_lines_receipt.json": "e896b5b570fc2fd7b3403a61a2e6935fba6751777674cfefc878a5fe6abd4ca3",
+      "training/web/receipt.json": "46e2b696f53022a390c8b458f5591f90e7465de620df7bbd0602c57579a056a8"
+    }
+  }
+}

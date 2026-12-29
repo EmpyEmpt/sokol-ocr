@@ -1,0 +1,25 @@
+Sokol browser training captures
+
+The HTML layouts, interface and sample transactions are project-authored.
+No live accounts, external scripts, personal content or evaluation files were used.
+Keep this notice, PHOTOS.txt, sources.json and the license files with the captures.
+
+Chromium localized text, copyright 2015 The Chromium Authors. See CHROMIUM_LICENSE.
+The 24 localized generated_resources files supply standalone strings. Placeholders
+and markup are omitted. Labels are recombined, normalized and typeset in new layouts.
+https://github.com/chromium/chromium/tree/8cc288e2bdcdb38809035e51f624c27d39556d2d
+
+Vite documentation, copyright 2019-present VoidZero Inc. and Vite contributors.
+See en-LICENSE, ja-LICENSE and ko-LICENSE (MIT). Paragraph excerpts are stripped
+of markup and wrapped in original article layouts. No upstream scripts execute.
+https://github.com/vitejs/vite/tree/v6.2.0/docs/guide
+https://github.com/vitejs/docs-ja/tree/694781aa0af98f78eaa04c374166830f950ba793/guide
+https://github.com/vitejs/docs-ko/tree/793c0c135a0bd8630708f8c705688ea1aaf28f5c/guide
+
+Bootstrap Grid v5.3.8, copyright 2011-2025 The Bootstrap Authors.
+See css-LICENSE (MIT). The local stylesheet provides responsive rows and columns.
+https://github.com/twbs/bootstrap/tree/v5.3.8/dist/css
+
+Wikimedia Commons photographs were published under CC0 1.0. See PHOTOS.txt,
+CC0-1.0 and sources.json for creator credits, pages and source file digests.
+Images are displayed with CSS crops. No image library or font files are distributed.

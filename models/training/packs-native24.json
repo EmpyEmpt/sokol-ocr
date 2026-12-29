@@ -1,0 +1,26 @@
+{
+  "files": {
+    "NOTICE": "192621e19bc8aefd6f53f9e5ed4c12610655042ac84fae97ea98cc59e71926c6",
+    "licenses/APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "licenses/CHROMIUM_LICENSE": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b",
+    "licenses/NOTICE-cjk": "8fe56387a4976c0d4103088a886af40a619b7b6d49cb9fbc4dc406e3c9de3a2f",
+    "licenses/NOTICE-indic": "38879fd4c1f4e5857ee58c29b4b4bf81d0abf99a095b084da3743c16b6c3ea48",
+    "licenses/NOTICE-rtl": "806881b627df3ddc4fcbdf290322cefc6e9a478bac2b1ade4607a7dd5b4f159e",
+    "licenses/UNICODE_LICENSE": "743308f92225393665b0722b73418b4d4061fd2163e8e9c38b3368904acf19d6",
+    "sokol-cjk.json": "6d4fdce24504832cf8b6be5f2b7a24831bf6bb5be38c41984a803cd1c2c76c3c",
+    "sokol-cjk.mlpackage/Data/com.apple.CoreML/model.mlmodel": "dd508adc6fac5044e215ef9a8fdf7d74abed3e60f6c26319720d4abce1bcc766",
+    "sokol-cjk.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "afda8c6bb225d52fa05272542a5127f51fa38379d7e5fc2c73ee00ac7ea484c0",
+    "sokol-cjk.mlpackage/Manifest.json": "96e3f80d68c803e0bbfd65aeaad8960264a43a15148a057ff1d530058562f6ae",
+    "sokol-indic.json": "0d717bbeee7d7634d4cefeeddc7059a6cb2fd9d76bf2a60f7fa63e7a75e0fb98",
+    "sokol-indic.mlpackage/Data/com.apple.CoreML/model.mlmodel": "77110fbc1be11431b5d79040cca21d6ee53b5541d1e955ddc52b92b42a4acbe8",
+    "sokol-indic.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "23657c39ccc002db4d171e9d2b441b27cbb62a9a6b3aebc29dce8d41b6a2fecf",
+    "sokol-indic.mlpackage/Manifest.json": "2cc47c890a7376735a82a478bac4b594a004064be70b49b5313a95282c9349f7",
+    "sokol-rtl.json": "68409531efcfbb122bd183167969d0c16adbe693c7529b6fd4d14094929c67ee",
+    "sokol-rtl.mlpackage/Data/com.apple.CoreML/model.mlmodel": "2ad59996529da4c30e8d604d30b97832981f9c13b2d0c785429ef85d834bcff6",
+    "sokol-rtl.mlpackage/Data/com.apple.CoreML/weights/weight.bin": "e3095c84ef5296a66d8eadfb9ec75ff6de9a04b7aae959704cfbb7024e586df4",
+    "sokol-rtl.mlpackage/Manifest.json": "7b698a574547563ea533e02765bdbf6fe3d85598c55303c8fbc893d94de6a907",
+    "sources.json": "0d25d6b83e348578600261baa6f5db942d37d254a60ea652e454f6475ba7c938"
+  },
+  "sha256": "a6d8500ba83932ef372d1f33ee4a616c1b9816de6487e3eb259c6ed410d13bcb"
+}

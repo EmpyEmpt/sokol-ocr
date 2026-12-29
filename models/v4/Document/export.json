@@ -1,0 +1,11 @@
+{
+  "step": 100000,
+  "width": 16,
+  "size": 1536,
+  "checkpoint_sha256": "ab1e3c84564830d35054c87eb308e718dcdc42527382746833c729079a62d77d",
+  "files": {
+    "Manifest.json": "ecc39be6e1368e7002106cfc7a276a570ac58ee6143af6672fc681063b904252",
+    "Data/com.apple.CoreML/model.mlmodel": "523746d97da051784068a092eb8de830511494b7b364abcec67aa0ec4393724a",
+    "Data/com.apple.CoreML/weights/weight.bin": "cb04a63692965de739b07e730c57d141d86eaf1903401982d922be37b828e009"
+  }
+}

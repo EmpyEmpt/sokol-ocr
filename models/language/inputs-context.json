@@ -1,0 +1,506 @@
+{
+  "Camera2-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "83aaa1e830a269edec88f897b305537c35d979c02ebb819de9bc89cd5f03c63a"
+  },
+  "Camera2-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "aa1ed841edfe210a951d28358e379e7871b67ad9422f77f440cebab03350abb5"
+  },
+  "Camera2-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "762edb093753472f2b3aafb3eeb810e4c205f12ccdd2d4cd3b8ee181b3020d7a"
+  },
+  "Camera2-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "0a3fb82e8caaa643a8d68b072984b8dd47e672c3879f9eb6414f46576bb4437d"
+  },
+  "Camera2-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "75711f6226e711f9c10a1ea26a7a1356ef1744b3ebc14e0e164a82c5c9b2976d"
+  },
+  "Camera2-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "d083983fcbb06f0dfca0f226ff33d4155114eb13a3d63b156ad5cdb24ae39568"
+  },
+  "Camera2-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "402d4d4f651272f59e9c6d982a8a718355132872a1008113045e3f08665ba534"
+  },
+  "Camera2-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "7714b16f053c2aafd360a0e1e94b8126a75c52ae04a89243e69f338037bf6a37"
+  },
+  "Camera2-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "d76468219e45ae80b0fc66222b2afad2d6d22ce8e6b35afb1be4f00139309096"
+  },
+  "Camera2-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "a43f2d3d7bda080a5e9469ff59f1052b6e6d2cc275b27815d64c6b4603b9ca20"
+  },
+  "Camera2-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-pt/strings.xml?format=TEXT",
+    "sha256": "c33113cb2e491f3ec149ed4fa843f48e223b20a572df503a94e959f2e1cfa776"
+  },
+  "Camera2-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "84531e0ced4166bafe7a44a457d16d78982a8a709831a4ad66512bd470019825"
+  },
+  "Camera2-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "50c8300e3657dd7e94f32719814a1c64b490f0b56ed0b7d17773d910ad96169b"
+  },
+  "Camera2-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "2e2bef749128fd130df8947e5a12ecce4c94228d6dd58ca7039429c52b1af3e6"
+  },
+  "Camera2-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "b191458f35cac5b20bde5e4c0bc873c92ded87680b4530eff76e8b4f137dbd53"
+  },
+  "Camera2-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "0e712494aea9e2e146f1a85532f1ffe500be0d167e5dad248502ac0298488512"
+  },
+  "Camera2-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "3a8ae2583b0fd689f8318ad36236b1689f0386ab87eb5332bca3c8e21cc33660"
+  },
+  "Camera2-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Camera2/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "94a0632a2cae65af85a6b5ef8e01281db15df6ce59cf04ecff20c3a08f6c0107"
+  },
+  "DeskClock-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "9980369e0e8bf74c2c65f067302ccbd8a5cadfebdf91299887ee36fbce72b432"
+  },
+  "DeskClock-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "27d1751d9f6d83256d64450daeb923a544aca29f6efbc7b6b14f7febde526f2a"
+  },
+  "DeskClock-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "f1bfa6b27f6a7f2c5e8103f71c9b0b84c9182bc6b43b09802144216d251718cd"
+  },
+  "DeskClock-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "34dd75d4102db4580c32d31689ae4f9b8a7f174b6bb9d2bb66997dded5f1f10c"
+  },
+  "DeskClock-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "b45185ee5dbb991f2330466bf851c1e3f672d5ad95e21e55de6f1e1a736add75"
+  },
+  "DeskClock-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "a2607971b5b4fea94831a5d7178c0fc5990bbde6fdd49bd7f6f18150c10b4335"
+  },
+  "DeskClock-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "cea03b172f4e3225445e832705e42cdc4240b98a9a6f2b4ca016fc6261d26456"
+  },
+  "DeskClock-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "cb259ad17da6a9a40bc68ef448cf7f5d177b7b9f15101a6074f68644fa89c696"
+  },
+  "DeskClock-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "f2529c7d566998b993240329fc8f3c0bd746828b8f9c3bc5ae509820b3ff4023"
+  },
+  "DeskClock-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "d9e56d46bedc960c50835f676271bc5fb1635c4332cd105a2b9c152c40ea5958"
+  },
+  "DeskClock-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-pt/strings.xml?format=TEXT",
+    "sha256": "53dfd1518fb176992912d2f9ca57d8aea0050db6205874aecb070ca9290cdb9f"
+  },
+  "DeskClock-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "3e7db2568448cdbf80934474a73e29e284131e40171ed0470ec653120bca5a0c"
+  },
+  "DeskClock-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "e6b1b7a39b5bf3dd0e66d9cf0915f2ce667b8671910ef5987e3c45e1b5ecde29"
+  },
+  "DeskClock-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "92379972fe92e121764555c6013201968803da131072f16c5f1cc8c7300e1750"
+  },
+  "DeskClock-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "81df8e25cae7259b7f0dd13707ef90bd76ba6d00edc7b31043301bab3c071f45"
+  },
+  "DeskClock-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "4bc12b047967c4745047c190505d7ce0cd2b85136e504692500bb938a4423a27"
+  },
+  "DeskClock-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "eae8e34caeee41ce50262d94f3bc3689262110521ede95bf6ba68f734a04d03b"
+  },
+  "DeskClock-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DeskClock/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "660e501f87fd51c8890e7b53d83e2c55e9645ee2157eab27c6c0eae93eca7937"
+  },
+  "DocumentsUI-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "d7eb203579de67c3a81c7fe82344685d5ff554210b038effe3b86e9d1bd15e30"
+  },
+  "DocumentsUI-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "9682f10978623e68748b9be103b0da12aa789fe215cccba9ce63366b0b23cdaa"
+  },
+  "DocumentsUI-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "208fd4ce0fcdf48a15f2e32096473f14ce7c55422aa5fc0037b15bd2ae0b3739"
+  },
+  "DocumentsUI-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "a62cb428493a1111a7bb3d511e672a9b4ab0540fee8775290315dcaf2702288e"
+  },
+  "DocumentsUI-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "45bfdf8e291d7b803f9bc09a6ef2899f63167720e893f23073a0b04ac2aff088"
+  },
+  "DocumentsUI-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "bdf5c2b17b95559b52d52546d82c247215341cc10c55ade65698c7485b4aa280"
+  },
+  "DocumentsUI-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "a64bde89a50258fce5a2bef40be018734613fe508b4a0891eff46ac748048645"
+  },
+  "DocumentsUI-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "69962e39601ba01c83c2684a398bd16a2a318712af5fd7590598e082f63873ca"
+  },
+  "DocumentsUI-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "11a93b5e2b4c325fd388a8efea0eafc5e2aeef5355123a8f425363b4c3e6a0d1"
+  },
+  "DocumentsUI-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "8b66600aab019c72a16d22ad7e70e8fa0e53135be632d63f3f90226e974b3911"
+  },
+  "DocumentsUI-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-pt-rBR/strings.xml?format=TEXT",
+    "sha256": "7197e1c93d4527c69a52382cea1a97c2376ddae9b42f8c9a5add6a74dea8d996"
+  },
+  "DocumentsUI-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "db6e47fe8ae55388b5b0d32e3c0e63bcdaa96f964eccd740d51d1fcf04029c5f"
+  },
+  "DocumentsUI-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "18de4111b63a799f14f0b28651e9432f2f8799f28e6b8416055801f618ef8557"
+  },
+  "DocumentsUI-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "3546e140762c33520218ece3fe6defa43a1a5ae62e69dbdacbec2de0826d967c"
+  },
+  "DocumentsUI-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "28d7ff3e8566324e883fe2cd4f8bf4040da3a68102a0fdabeb95f4bdb92768db"
+  },
+  "DocumentsUI-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "dce344d39038589afff5a48079fb1418cf763885ca6dad00afdc90e8095f6476"
+  },
+  "DocumentsUI-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "7ae8466b4720427754787fda6f4baa4d13c9abf4df4f47e472d82e8ee313f950"
+  },
+  "DocumentsUI-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "1a30ef0b26422cfe030983d8410aa310d71291ab33dc16a527b9e4a70b202f27"
+  },
+  "Gallery2-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "b13a1925a444d7dcc530ac38d31f306425c95427f937cabf2f1956ec9ffaebe1"
+  },
+  "Gallery2-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "7e5da9bc2bf7b0aae0334eb89ae856888468c454ecb059faef9759590f194ec1"
+  },
+  "Gallery2-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "6dd4606186f7ae3b18de3f75af77caf3ad6ed058e28fa6d91ecb23b48876565a"
+  },
+  "Gallery2-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "71fe2578a4e6021e0083dbc764504d655e7790d0a207e2d46238404fbaec4bbe"
+  },
+  "Gallery2-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "b512a06be7526a023f1e2acf70e6e8da25b8579d9b8c5f29cff6acd795ef6f51"
+  },
+  "Gallery2-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "9e3d5fa9490fde2e0790971435559d425bf031f7e8fa4dfe5510afaefc3d92ef"
+  },
+  "Gallery2-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "5ab2bb7eafb096d142bd54c1a7e148841e75629d9d6b5b08e6c3e33e551d8817"
+  },
+  "Gallery2-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "1108b52dec4cbcd6c27da3a963fcacb70b82f37756537a2cc621c9209109c72e"
+  },
+  "Gallery2-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "8288396d8919331e8201c0ad5c16378e53917799c51b917370e02d5537f34d3a"
+  },
+  "Gallery2-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "3d0efd09b6b0401c4d005aa1038d950e5e585d3eb46311bdacf8ec2b14eda658"
+  },
+  "Gallery2-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-pt/strings.xml?format=TEXT",
+    "sha256": "9fbf4ac495eff3b027335732a60bc937f9bf44b3f8951fc2fae2d8248ec16398"
+  },
+  "Gallery2-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "17651acdab3da86df51003d571154b8fc680c3e523df94b67b542716d95be013"
+  },
+  "Gallery2-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "10df8942d270231ec363c1d2d7ce5a4e7d6654a2fe6ce01dc7fca9907ac5d0eb"
+  },
+  "Gallery2-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "adcb74d46ae6e5df5eef6d8384666f55c7a33bb4a3fa25fdaeb2bd86efc99294"
+  },
+  "Gallery2-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "11415a6b096cea1d2dce0768c3c96abb145705254e02e0d3d5ccf3b860c232ce"
+  },
+  "Gallery2-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "bb1c12520d5167251371859ec1bdcbc4c770cb11c7137489b1efb242ab231798"
+  },
+  "Gallery2-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "68b8920c087b19ad2b97b6661f8bc64d6f205d2240c8d14977cb73d2e8d58f76"
+  },
+  "Gallery2-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Gallery2/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "743c8cf59d0d0e3a140dc6fe24178875ad7d9f28795e38a3bdbdb0dd3fc36e58"
+  },
+  "Launcher3-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "1091e54a010feccde53f83dbca4629168beb1e3895ab657f721bd9ad64662344"
+  },
+  "Launcher3-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "6cda30d5af135e59f6cc88edf3e3d469c1d041349870110ac5f76220e5118b30"
+  },
+  "Launcher3-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "9ca15ee37ded141848ba2e70b747de852adf47ec4ac4fc693afe55ae395677c0"
+  },
+  "Launcher3-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "519755adbb4c76d205cfe76ab312934fb3505d790d70c57abf730e4edcf7f45c"
+  },
+  "Launcher3-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "61fc67322831650b83d0be0f3ac97a5be34d1c8e1a52eace65a1a5cacf27d5ee"
+  },
+  "Launcher3-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "c7580200cddaed6c65deba37e98931ed5d89689986ccc33691699841780e8ed4"
+  },
+  "Launcher3-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "4e747ca95aef1e533cdec87dce3d5d1f4d076337c9968768aeddaea48be36c3c"
+  },
+  "Launcher3-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "38dcc521b817a9c4d995c21d3eec9787f0d6ef6ea7475cb9d4adf88c0b0b4091"
+  },
+  "Launcher3-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "e882c47c2983c35047043a27591443eb905c92af17d628f46cdd715a5a63c42a"
+  },
+  "Launcher3-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "727c610844a0cb5fe65054fb62ba6dbbb8a4f522d1289a57cdef1c9c190e8da1"
+  },
+  "Launcher3-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-pt/strings.xml?format=TEXT",
+    "sha256": "ba006a40167585f33de57667467d47497f27f5fcf94aa7b30ac750097833a248"
+  },
+  "Launcher3-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "9c8d4708044a93f260f5204cdcb2388040705ed10c10219a9051aaa539f4ecd6"
+  },
+  "Launcher3-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "9ce1de6dfef3726181ee4b704e02d2c2166519cf8751fe6b1787686b716a6014"
+  },
+  "Launcher3-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "313a0b54b8007b4a966cc9d72150157c50b85ab0b865c73cb81f5a337a8d3d8c"
+  },
+  "Launcher3-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "78b07d0a21bfe1b1a0c91027b24162fe0782ef6c65100e160c62a490fd611e21"
+  },
+  "Launcher3-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "cf891e5a20a0c9094fb58010c6b767f0142b90d4d1e94b5a655ea45516bdfc54"
+  },
+  "Launcher3-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "5830e835aeab3514386e1319a04e7f15b9d702360e7306cf7c5d35f40235022c"
+  },
+  "Launcher3-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Launcher3/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "8472bd9c025b1e24ae260520f35b63328d94ffe5324b7c1e04382371a3399693"
+  },
+  "Messaging-cs.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-cs/strings.xml?format=TEXT",
+    "sha256": "a89182119dddacc5d3319d6eeee29353d35cd70e9a53d3c6f681e9696ff7035c"
+  },
+  "Messaging-de.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-de/strings.xml?format=TEXT",
+    "sha256": "27e0fdf44d30d8e75f7f02c63ceff167aa34dab065ac1c9814326f1fedfaaa06"
+  },
+  "Messaging-en.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values/strings.xml?format=TEXT",
+    "sha256": "3f21acf4d19e8d85907ae12c765d4add9f562c7e3519ddfee2aa09ac5eb21b61"
+  },
+  "Messaging-es.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-es/strings.xml?format=TEXT",
+    "sha256": "0cda95e68c8e85226cb4adc7e6302a27c6989e8400c2e4951e5e01b55f31404f"
+  },
+  "Messaging-fr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-fr/strings.xml?format=TEXT",
+    "sha256": "9a4097c45e5a53d7d0c5976a647cdc91c015a731e9cef938b299704beddc946e"
+  },
+  "Messaging-id.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-in/strings.xml?format=TEXT",
+    "sha256": "cc8c9ecd0c61ef50091af5ae62541754767f1672bd2484c23621521194fb2102"
+  },
+  "Messaging-it.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-it/strings.xml?format=TEXT",
+    "sha256": "0a790fb9e7aa88d094c7ca09fcdd3f5761df16e8c50df84769503e23026fb4ea"
+  },
+  "Messaging-ja.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-ja/strings.xml?format=TEXT",
+    "sha256": "ab73fc805106f2985dc8737148686e13b88a3652f04da7f53a6ff64522eb3e28"
+  },
+  "Messaging-nl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-nl/strings.xml?format=TEXT",
+    "sha256": "13e9f6c6a146a9575ead91ea785955ab855c3babe7b33de02068b8f4cb953d89"
+  },
+  "Messaging-pl.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-pl/strings.xml?format=TEXT",
+    "sha256": "b895093f4ab0a83c1ab6799afcdeb1b3f1cfd56f774b595fa260530ba5cdfcda"
+  },
+  "Messaging-pt.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-pt/strings.xml?format=TEXT",
+    "sha256": "89b34245548a0454ce75533611c14699321ba82bf6da7b0c1e13be48fda2e9b9"
+  },
+  "Messaging-ro.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-ro/strings.xml?format=TEXT",
+    "sha256": "a4bba240febc31fa1cce9383a2251af687a32da014566584bd448362746e6760"
+  },
+  "Messaging-ru.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-ru/strings.xml?format=TEXT",
+    "sha256": "a161ab1ddeb9222d41c1a50d7e304c4e68ba576b88f8be211a3fa7de59800510"
+  },
+  "Messaging-sv.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-sv/strings.xml?format=TEXT",
+    "sha256": "5f7611112837cd6938d243de23d757aa90a3624abc442e46f15ab6649883a6f1"
+  },
+  "Messaging-tr.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-tr/strings.xml?format=TEXT",
+    "sha256": "d25eaf89add71d2324647910c4deb29534262ddf3916397ac91d5860dc2a6e2c"
+  },
+  "Messaging-uk.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-uk/strings.xml?format=TEXT",
+    "sha256": "97f6075e60f20566b32f9d7d1a11fecbf062ae333a19e0ae77396eabc14d173f"
+  },
+  "Messaging-vi.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-vi/strings.xml?format=TEXT",
+    "sha256": "fd2d36f64f2df5dbde50211a7c4a83f4d7df52e322e95cb030103fd00806d179"
+  },
+  "Messaging-zh.xml": {
+    "url": "https://android.googlesource.com/platform/packages/apps/Messaging/+/android-15.0.0_r1/res/values-zh-rCN/strings.xml?format=TEXT",
+    "sha256": "2cd203ac299da7443c00b40fc33c2f1889db33d869b3c010ff2a980972c8838e"
+  },
+  "cldr-cs.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/cs.xml",
+    "sha256": "6ef449cdd275e1934c5c60bae12e2547bc3751a896e4f90582bf3868015f968f"
+  },
+  "cldr-de.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/de.xml",
+    "sha256": "4cf875e5487f8d542d1c8634edd3a83d3020f15fa7c9d64d98c7b0e265edbb67"
+  },
+  "cldr-en.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/en.xml",
+    "sha256": "7d491f1782480d50ee953d3943e8a65eacaa4394b41af9e9f89c9be418256ade"
+  },
+  "cldr-es.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/es.xml",
+    "sha256": "baeb76f846321d3838a93bf63126ea52a35240987f555c6cd87651a01f734955"
+  },
+  "cldr-fr.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/fr.xml",
+    "sha256": "03a8f16c52ef592eb77d56bf9407bb166837cf3ba9d87e53f59e0a963e00bbd9"
+  },
+  "cldr-id.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/id.xml",
+    "sha256": "9caa8fe620c8b1a8f9b5dcd9174e739dfb48eaa2732ec773fc4085fd7cdde310"
+  },
+  "cldr-it.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/it.xml",
+    "sha256": "08c7220fb41c122ac7ea6583012e53a1538a1acb545dfcbe6d2b4f83493f3c81"
+  },
+  "cldr-ja.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/ja.xml",
+    "sha256": "ba0fc62bf90b7ab33b47593825aee3745cfabdcee3d6d322cef89100c409ca1e"
+  },
+  "cldr-nl.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/nl.xml",
+    "sha256": "4775217aa854c0a43faf95db74462d7111d4269c4ed519888493ecee8fbdcda7"
+  },
+  "cldr-pl.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/pl.xml",
+    "sha256": "31e672b533293ab15949be7d097578167635876bd4c2430bad492bc78ab9f276"
+  },
+  "cldr-pt.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/pt.xml",
+    "sha256": "84b5dbbd6d25857d7b0d593ebd936af2e8df26404a65000918ffcca0ab3a5a70"
+  },
+  "cldr-ro.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/ro.xml",
+    "sha256": "4015ec1eb2aa39d5d28d85aac65c1aab6d536bd4a4210c6443665ae29b14c027"
+  },
+  "cldr-ru.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/ru.xml",
+    "sha256": "4f41046217ab82526cbfda2aea9d174bb19010546b090af12498d667108405f7"
+  },
+  "cldr-sv.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/sv.xml",
+    "sha256": "0de2392699f34252945b132cb492686942bc8488bf4d7bc5cb7d40d6c2a8efe0"
+  },
+  "cldr-tr.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/tr.xml",
+    "sha256": "721353e7322dc8c4b40815de38d25a1bdb7dcaa3af3baeeda16df079ee0bd517"
+  },
+  "cldr-uk.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/uk.xml",
+    "sha256": "7f1a5754aa269f89c204db0d4bbe7872127a9a90b8aa20b2ccb6a381e478cb60"
+  },
+  "cldr-vi.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/vi.xml",
+    "sha256": "76c891279647566f243fd3d2f8433479269fc561106821b55e7028a022508f58"
+  },
+  "cldr-zh.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-46/common/annotations/zh.xml",
+    "sha256": "487e16c5e64b6ac1cb38a91b5f2dc25349ded224bcd78ec1f14a92bba3ef3147"
+  }
+}
