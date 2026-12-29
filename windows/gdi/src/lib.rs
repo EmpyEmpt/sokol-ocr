@@ -12,7 +12,21 @@ pub fn repair(data: &[u8], width: u32, stride: usize) -> Option<Vec<u8>> {
         return None;
     }
     let mut repaired: Option<Vec<u8>> = None;
-    let mut first = Vec::new();
+    // Lossy video and JPEG can produce the same colour gradient, but chroma
+    // subsampling bleeds into the paper around each stroke. Only correct groups
+    // with consistent evidence of lossless rendering. Bound scratch memory
+    // independently of the size of the image.
+    let mut spans = Vec::new();
+    let mut candidates = 0;
+    let mut apply = |spans: &mut Vec<Span>, candidates: usize| {
+        if spans.len() >= 4 && spans.len() * 4 >= candidates * 3 {
+            let out = repaired.get_or_insert_with(|| data.to_vec());
+            for span in spans.drain(..) {
+                recover(out, span);
+            }
+        }
+        spans.clear();
+    };
     for (y, bytes) in data.chunks(stride).enumerate() {
         let row = bytes.get(..row_bytes)?.as_chunks::<4>().0;
         let mut x = 1;
@@ -44,30 +58,27 @@ pub fn repair(data: &[u8], width: u32, stride: usize) -> Option<Vec<u8>> {
             if blue(a) - blue(b) < 4 || peak < 17 || peak - a[1].min(b[1]) < 6 {
                 continue;
             }
-            let span = (y * stride + start * 4..y * stride + x * 4, left[1], peak);
-            if let Some(ref mut out) = repaired {
-                recover(out, span);
-            } else {
-                // A lone colour transition might just be an icon.
-                first.push(span);
-                if first.len() == 4 {
-                    let mut out = data.to_vec();
-                    for span in first.drain(..) {
-                        recover(&mut out, span);
-                    }
-                    repaired = Some(out);
-                }
+            candidates += 1;
+            if left == right {
+                spans.push((y * stride + start * 4..y * stride + x * 4, left[1], peak));
+            }
+            if candidates == 64 {
+                apply(&mut spans, candidates);
+                candidates = 0;
             }
         }
     }
+    apply(&mut spans, candidates);
     repaired
 }
+
+type Span = (std::ops::Range<usize>, u8, u8);
 
 fn dark([r, g, b, a]: [u8; 4]) -> bool {
     g < 110 && r < 110 && b < 110 && a == 255
 }
 
-fn recover(out: &mut [u8], (range, paper, ink): (std::ops::Range<usize>, u8, u8)) {
+fn recover(out: &mut [u8], (range, paper, ink): Span) {
     // The central (green) subpixel gives coverage between GDI's near-black
     // floor and the local ink peak. Composite it onto the actual background.
     for p in out[range].chunks_exact_mut(4) {

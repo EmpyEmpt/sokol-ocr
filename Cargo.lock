@@ -505,11 +505,11 @@ dependencies = [
 
 [[package]]
 name = "sokol-gdi"
-version = "0.1.1"
+version = "0.1.2"
 
 [[package]]
 name = "sokol-ocr"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "cc",
  "clap",

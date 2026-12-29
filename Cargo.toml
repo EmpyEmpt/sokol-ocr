@@ -1,6 +1,6 @@
 [package]
 name = "sokol-ocr"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.95"
 description = "Local OCR for Windows and Mac screens with line, word and language metadata"
